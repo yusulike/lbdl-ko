@@ -1,0 +1,104 @@
+# The Little Book of Deep Learning (lbdl-ko) 영-한 용어집
+# 단일 기준(Single Source of Truth)
+
+style:
+  tone: "간결한 평서체 (~다.)"
+  first_mention: "핵심 개념 최초 등장 시 한글(영문) 병기"
+
+keep_as_is:
+  - softargmax
+  - ReLU
+  - Leaky ReLU
+  - GELU
+  - Tanh
+  - BPE
+  - Adam
+  - SGD
+  - DDP
+  - FSDP
+  - ResNet-50
+  - GPT
+  - ViT
+  - SSD
+  - CLIP
+  - DQN
+  - RLHF
+  - RAG
+  - LoRA
+  - QLoRA
+  - RNN
+  - LSTM
+  - GRU
+  - VAE
+  - GAN
+  - GNN
+
+terms:
+  # 1장: Machine Learning 기초
+  machine learning: 기계학습
+  deep learning: 딥러닝
+  artificial intelligence: 인공지능
+  supervised learning: 지도 학습
+  unsupervised learning: 비지도 학습
+  self-supervised learning: 자기 지도 학습
+  reinforcement learning: 강화 학습
+  training set: 훈련 집합
+  test set: 테스트 집합
+  validation set: 검증 집합
+  training sample: 훈련 샘플
+  data point: 데이터 포인트
+  label: 레이블
+  ground truth: 정답
+  feature: 특징
+  representation: 표현
+  parameter: 파라미터
+  hyper-parameter: 하이퍼파라미터
+  hyperparameter: 하이퍼파라미터
+  weight: 가중치
+  bias: 편향
+  loss: 손실
+  loss function: 손실 함수
+  empirical risk: 경험적 위험
+  regression: 회귀
+  classification: 분류
+  overfitting: 과대적합
+  underfitting: 과소적합
+  generalization: 일반화
+  regularization: 정규화
+  capacity: 용량
+  inductive bias: 귀납 편향
+  cross-validation: 교차 검증
+  basis function: 기저 함수
+  polynomial: 다항식
+  parametric model: 모수적 모델
+  non-parametric model: 비모수적 모델
+  nearest neighbor: 최근접 이웃
+  decision tree: 결정 트리
+  kernel: 커널
+  gradient: 기울기
+  gradient descent: 경사 하강법
+  stochastic gradient descent: 확률적 경사 하강법
+  backpropagation: 역전파
+  neural network: 신경망
+  deep neural network: 심층 신경망
+  multi-layer perceptron: 다층 퍼셉트론
+  layer: 계층
+  activation function: 활성화 함수
+  receptive field: 수용장
+  convolution: 합성곱
+  attention: 어텐션
+  self-attention: 자기 어텐션
+  embedding: 임베딩
+  token: 토큰
+  batch: 배치
+  mini-batch: 미니배치
+  epoch: 에폭
+  learning rate: 학습률
+  inference: 추론
+  latent space: 잠재 공간
+  distribution: 분포
+  probability: 확률
+  likelihood: 가능도
+  entropy: 엔트로피
+  cross-entropy: 교차 엔트로피
+  tensor: 텐서

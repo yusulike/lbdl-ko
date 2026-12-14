@@ -1,0 +1,803 @@
+[
+  {
+    "id": "p11-b0",
+    "page": 11,
+    "bbox": [
+      8.24,
+      54.3,
+      185.54,
+      103.32
+    ],
+    "font_size": 20.73,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Chapter 1 Machine Learning",
+    "target": "1장 기계학습"
+  },
+  {
+    "id": "p11-b1",
+    "page": 11,
+    "bbox": [
+      7.69,
+      151.9,
+      220.29,
+      257.65
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Deep learn learn ing ing belongs historically to the larger field of statistical ma ma chine learn learn ing , as it fundamentally concerns methods that are able to learn representations from data. The techniques involved come originally from ar arar tititititititititititififififififififififificial neu ral net works , and the “deep” qualifier highlights that models are long compositions of mappings, now known to achieve greater performance.",
+    "target": "<u>딥러닝(deep learning)</u>은 데이터로부터 표현을 학습하는 방법을 다룬다는 점에서 역사적으로 통계적 <u>기계학습(machine learning)</u>이라는 더 넓은 분야에 속한다. 관련 기법은 원래 <u>인공 신경망(artificial neural network)</u>에서 비롯되었으며, '심층(deep)'이라는 수식어는 모델이 사상(mapping)을 길게 합성한 구조이며 이를 통해 더 높은 성능을 달성한다는 점을 강조한다."
+  },
+  {
+    "id": "p11-b2",
+    "page": 11,
+    "bbox": [
+      7.91,
+      269.68,
+      220.3,
+      334.79
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The modularity, versatility, and scalability of deep models have resulted in a plethora of specific mathematical methods and software development tools, establishing deep learning as a distinct and vast technical field.",
+    "target": "심층 모델의 모듈성, 범용성, 확장성은 수많은 전용 수학적 방법론과 소프트웨어 개발 도구로 이어졌으며, 딥러닝을 독자적이고 방대한 기술 분야로 자리매김하게 했다."
+  },
+  {
+    "id": "p11-b3",
+    "page": 11,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "11",
+    "target": ""
+  },
+  {
+    "id": "p12-b0",
+    "page": 12,
+    "bbox": [
+      8.24,
+      14.2,
+      147.96,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "1.1 Learning from data",
+    "target": "1.1 데이터로부터 학습하기"
+  },
+  {
+    "id": "p12-b1",
+    "page": 12,
+    "bbox": [
+      7.84,
+      39.89,
+      219.65,
+      105.0
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The simplest use case for a model trained from data is when a signal x is accessible, for instance, the picture of a license plate, from which one wants to predict a quantity y, such as the string of characters written on the plate.",
+    "target": "데이터로부터 학습된 모델의 가장 단순한 활용 사례는 어떤 신호 <i>x</i>(예: 자동차 번호판 사진)가 주어졌을 때, 그로부터 어떤 양 <i>y</i>(예: 번호판에 적힌 문자열)를 예측하고자 하는 경우이다."
+  },
+  {
+    "id": "p12-b2",
+    "page": 12,
+    "bbox": [
+      7.84,
+      117.03,
+      220.29,
+      168.79
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "In many real-world situations where x is a high-dimensional signal captured in an uncontrolled environment, it is too complicated to come up with an analytical recipe that relates x and y.",
+    "target": "<i>x</i>가 통제되지 않은 환경에서 포착된 고차원 신호인 많은 현실 상황에서는 <i>x</i>와 <i>y</i>를 연결하는 해석적 공식을 직접 만들어 내기가 지나치게 복잡하다."
+  },
+  {
+    "id": "p12-b3",
+    "page": 12,
+    "bbox": [
+      7.69,
+      180.62,
+      220.29,
+      327.02
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "What one can do is to collect a large train ing set 𝒟of pairs (xn,yn), and devise a para met ric model f. This is a piece of computer code that incorporates train able pa ram eters ters w that modulate its behavior, and such that, with the proper values w∗, it is a good predictor. “Good” here means that if an x is given to this piece of code, the value ˆy = f(x;w∗) it computes is a good estimate of the y that would have been associated with x in the training set had it been there.",
+    "target": "이때 취할 수 있는 방법은 쌍 (<i>x</i><sub>n</sub>, <i>y</i><sub>n</sub>)으로 이루어진 대규모 <u>훈련 집합(training set)</u> <i>D</i>를 수집하고, <u>모수적 모델(parametric model)</u> <i>f</i>를 설계하는 것이다. 이는 동작을 조절하는 <u>학습 가능한 파라미터(trainable parameters)</u> <i>w</i>를 포함한 컴퓨터 코드이며, 적절한 값 <i>w</i><sup>*</sup>를 갖추면 훌륭한 예측기가 된다. 여기서 '훌륭하다'는 것은 어떤 <i>x</i>를 이 코드에 입력했을 때 계산되는 값 <i>ŷ</i> = <i>f</i>(<i>x</i>; <i>w</i><sup>*</sup>)가, 만약 <i>x</i>가 훈련 집합에 있었다면 짝지어졌을 <i>y</i>에 대한 좋은 추정치임을 뜻한다."
+  },
+  {
+    "id": "p12-b4",
+    "page": 12,
+    "bbox": [
+      7.84,
+      339.05,
+      220.13,
+      391.05
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "This notion of goodness is usually formalized with a loss loss ℒ(w) which is small when f(·;w) is good on 𝒟. Then, train train ing the model consists of computing a value w∗that minimizes ℒ(w∗).",
+    "target": "이러한 적합도의 개념은 보통 <i>f</i>(·; <i>w</i>)가 <i>D</i>에서 뛰어날수록 작은 값을 갖는 <u>손실(loss)</u> <i>L</i>(<i>w</i>)로 정식화된다. 그러면 모델을 <u>훈련(training)</u>한다는 것은 <i>L</i>(<i>w</i><sup>*</sup>)를 최소화하는 값 <i>w</i><sup>*</sup>를 계산하는 과정을 뜻한다."
+  },
+  {
+    "id": "p12-b5",
+    "page": 12,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "12",
+    "target": ""
+  },
+  {
+    "id": "p13-b0",
+    "page": 13,
+    "bbox": [
+      8.24,
+      16.18,
+      220.29,
+      54.19
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Most of the content of this book is about the definition of f, which, in realistic scenarios, is a complex combination of pre-defined sub-modules.",
+    "target": "이 책의 내용 대부분은 <i>f</i>의 정의에 관한 것이며, 현실적인 시나리오에서 <i>f</i>는 미리 정의된 하위 모듈들의 복잡한 결합으로 이루어진다."
+  },
+  {
+    "id": "p13-b1",
+    "page": 13,
+    "bbox": [
+      7.84,
+      66.22,
+      220.3,
+      185.72
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The trainable parameters that compose w are often called weights weights , by analogy with the synaptic weights of biological neural networks. In addition to these parameters, models usually depend on hy hy per -pa ram eters ters , which are set according to domain prior knowledge, best practices, or resource constraints. They may also be optimized in some way, but with techniques different from those used to optimize w.",
+    "target": "<i>w</i>를 구성하는 학습 가능한 파라미터는 생물학적 신경망의 시냅스 가중치에 빗대어 종종 <u>가중치(weights)</u>라 불린다. 모델은 이러한 파라미터 외에도 <u>하이퍼파라미터(hyper-parameters)</u>에 의존하는 경우가 많으며, 이는 도메인 사전 지식, 모범 사례, 또는 자원 제약에 따라 설정된다. 하이퍼파라미터 역시 어떤 방식으로 최적화될 수 있지만, <i>w</i>를 최적화하는 기법과는 다른 방법이 사용된다."
+  },
+  {
+    "id": "p13-b2",
+    "page": 13,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "13",
+    "target": ""
+  },
+  {
+    "id": "p14-b0",
+    "page": 14,
+    "bbox": [
+      8.24,
+      14.2,
+      179.72,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "1.2 Basis function regression",
+    "target": "1.2 기저 함수 회귀"
+  },
+  {
+    "id": "p14-b1",
+    "page": 14,
+    "bbox": [
+      7.72,
+      39.89,
+      220.29,
+      77.9
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "We can illustrate the training of a model in a sim-",
+    "target": "<i>x</i><sub>n</sub>과 <i>y</i><sub>n</sub>이 두 실수이고 손실이 <u>평균 제곱 오차(mean squared error)</u>인 단순한 경우를 통해 모델의 훈련 과정을 살펴볼 수 있다:",
+    "protected_reason": "split_sentence_with_math_block"
+  },
+  {
+    "id": "p14-b2",
+    "page": 14,
+    "bbox": [
+      8.24,
+      53.44,
+      219.66,
+      77.9
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ple case where xn and yn are two real numbers, the loss is the mean mean squared squared erer error ror:",
+    "target": ""
+  },
+  {
+    "id": "p14-b3",
+    "page": 14,
+    "bbox": [
+      31.11,
+      94.5,
+      80.14,
+      113.04
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ℒ(w) = 1",
+    "target": ""
+  },
+  {
+    "id": "p14-b4",
+    "page": 14,
+    "bbox": [
+      72.44,
+      109.37,
+      81.21,
+      120.28
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N",
+    "target": ""
+  },
+  {
+    "id": "p14-b5",
+    "page": 14,
+    "bbox": [
+      84.6,
+      90.54,
+      100.35,
+      110.27
+    ],
+    "font_size": 9.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N X",
+    "target": ""
+  },
+  {
+    "id": "p14-b6",
+    "page": 14,
+    "bbox": [
+      84.5,
+      117.13,
+      100.45,
+      125.1
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "n=1",
+    "target": ""
+  },
+  {
+    "id": "p14-b7",
+    "page": 14,
+    "bbox": [
+      100.45,
+      99.15,
+      219.11,
+      114.29
+    ],
+    "font_size": 10.45,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "(yn −f(xn;w))2, (1.1)",
+    "target": ""
+  },
+  {
+    "id": "p14-b8",
+    "page": 14,
+    "bbox": [
+      6.96,
+      135.86,
+      220.3,
+      175.12
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "and f(·;w) is a linear combination of a predefined basis of functions f1,...,fK, with w = (w1,...,wK):",
+    "target": "여기서 <i>f</i>(·; <i>w</i>)는 미리 정의된 기저 함수 <i>f</i><sub>1</sub>, …, <i>f</i><sub>K</sub>의 선형 결합이며, <i>w</i> = (<i>w</i><sub>1</sub>, …, <i>w</i><sub>K</sub>)이다:"
+  },
+  {
+    "id": "p14-b9",
+    "page": 14,
+    "bbox": [
+      61.44,
+      198.02,
+      105.32,
+      208.93
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f(x;w) =",
+    "target": ""
+  },
+  {
+    "id": "p14-b10",
+    "page": 14,
+    "bbox": [
+      107.44,
+      186.68,
+      123.2,
+      206.41
+    ],
+    "font_size": 9.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "K X",
+    "target": ""
+  },
+  {
+    "id": "p14-b11",
+    "page": 14,
+    "bbox": [
+      107.6,
+      213.67,
+      123.04,
+      221.64
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "k=1",
+    "target": ""
+  },
+  {
+    "id": "p14-b12",
+    "page": 14,
+    "bbox": [
+      124.11,
+      198.02,
+      165.25,
+      210.06
+    ],
+    "font_size": 10.17,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "wkfk(x).",
+    "target": ""
+  },
+  {
+    "id": "p14-b13",
+    "page": 14,
+    "bbox": [
+      8.24,
+      241.79,
+      219.65,
+      267.44
+    ],
+    "font_size": 10.77,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Since f(xn;w) is linear with respect to the wks and ℒ(w) is quadratic with respect to f(xn;w),",
+    "target": "<i>f</i>(<i>x</i><sub>n</sub>; <i>w</i>)는 <i>w</i><sub>k</sub>에 대해 선형이고 <i>L</i>(<i>w</i>)는 <i>f</i>(<i>x</i><sub>n</sub>; <i>w</i>)에 대해 이차 함수이므로,"
+  },
+  {
+    "id": "p14-b14",
+    "page": 14,
+    "bbox": [
+      8.24,
+      353.25,
+      219.08,
+      399.59
+    ],
+    "font_size": 10.03,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 1.1: Given a basis of functions (blue curves) and a training set (black dots), we can compute an optimal linear combination of the former (red curve) to approximate the latter for the mean squared error.",
+    "target": "그림 1.1: 기저 함수(파란 곡선)와 훈련 집합(검은 점)이 주어지면, 평균 제곱 오차 기준으로 훈련 집합을 근사하는 기저 함수의 최적 선형 결합(빨간 곡선)을 계산할 수 있다."
+  },
+  {
+    "id": "p14-b15",
+    "page": 14,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "14",
+    "target": ""
+  },
+  {
+    "id": "p15-b0",
+    "page": 15,
+    "bbox": [
+      8.24,
+      16.18,
+      218.45,
+      69.07
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "the loss ℒ(w) is quadratic with respect to the wks, and finding w∗that minimizes it boils down to solving a linear system. See Figure 1.1 for an example with Gaussian kernels as fk.",
+    "target": "손실 <i>L</i>(<i>w</i>)는 <i>w</i><sub>k</sub>에 대해 이차 함수이며, 이를 최소화하는 <i>w</i><sup>*</sup>를 찾는 문제는 선형 방정식계를 푸는 것으로 귀결된다. 가우시안 커널을 <i>f</i><sub>k</sub>로 사용한 예시는 그림 1.1을 참고하라."
+  },
+  {
+    "id": "p15-b1",
+    "page": 15,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "15",
+    "target": ""
+  },
+  {
+    "id": "p16-b0",
+    "page": 16,
+    "bbox": [
+      8.24,
+      14.2,
+      159.96,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "1.3 Under and overfitting",
+    "target": "1.3 과소적합과 과대적합"
+  },
+  {
+    "id": "p16-b1",
+    "page": 16,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      132.09
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A key element is the interplay between the ca ca caca pac ity of the model, that is its flexibility and ability to fit diverse data, and the amount and quality of the training data. When the capacity is insufficient, the model cannot fit the data, resulting in a high error during training. This is referred to as un un der fit fitfit ting ting.",
+    "target": "핵심 요소는 모델의 <u>용량(capacity)</u>, 즉 다양한 데이터에 적합할 수 있는 유연성과 능력, 그리고 훈련 데이터의 양과 질 사이의 상호작용이다. 용량이 부족하면 모델이 데이터에 적합하지 못해 훈련 중 높은 오차가 발생한다. 이를 <u>과소적합(underfitting)</u>이라 한다."
+  },
+  {
+    "id": "p16-b2",
+    "page": 16,
+    "bbox": [
+      7.84,
+      144.13,
+      220.29,
+      209.23
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "On the contrary, when the amount of data is insufficient, as illustrated in Figure 1.2, the model will often learn characteristics specific to the training examples, resulting in excellent performance during training, at the cost of a worse",
+    "target": "반대로 그림 1.2에서 보듯 데이터의 양이 부족하면 모델은 훈련 예제에만 특화된 성질을 학습하는 경향이 있어, 훈련 중에는 뛰어난 성능을 보이지만 그 대가로"
+  },
+  {
+    "id": "p16-b3",
+    "page": 16,
+    "bbox": [
+      7.63,
+      323.67,
+      219.45,
+      370.02
+    ],
+    "font_size": 9.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 1.2: If the amount of training data (black dots) is small compared to the capacity of the model, the empirical performance of the fitted model during training (red curve) reflects poorly its actual fit to the underly-",
+    "target": "그림 1.2: 모델의 용량에 비해 훈련 데이터(검은 점)의 양이 적으면, 훈련 중 적합된 모델(빨간 곡선)의 경험적 성능은 데이터의 근본적"
+  },
+  {
+    "id": "p16-b4",
+    "page": 16,
+    "bbox": [
+      8.24,
+      372.08,
+      218.45,
+      393.92
+    ],
+    "font_size": 9.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "ing data structure (thin black curve), and consequently its usefulness for prediction.",
+    "target": "구조(가는 검은 곡선)에 대한 실제 적합도를 잘 반영하지 못하며, 결과적으로 예측 유용성도 떨어진다."
+  },
+  {
+    "id": "p16-b5",
+    "page": 16,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "16",
+    "target": ""
+  },
+  {
+    "id": "p17-b0",
+    "page": 17,
+    "bbox": [
+      8.24,
+      16.18,
+      218.66,
+      54.19
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "fit to the global structure of the data, and poor performance on new inputs. This phenomenon is referred to as over over fit fitfit ting ting.",
+    "target": "데이터의 전역 구조에 대한 적합도가 낮아지고 새로운 입력에 대해 저조한 성능을 보인다. 이러한 현상을 <u>과대적합(overfitting)</u>이라 한다."
+  },
+  {
+    "id": "p17-b1",
+    "page": 17,
+    "bbox": [
+      7.69,
+      66.22,
+      219.65,
+      144.87
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "So, a large part of the art of applied ma chine learn ing is to design models that are not too flexible yet still able to fit the data. This is done by crafting the right inin induc tive bias bias in a model, which means that its structure corresponds to the underlying structure of the data at hand.",
+    "target": "따라서 응용 <u>기계학습(machine learning)</u>의 핵심 기법 중 상당 부분은 지나치게 유연하지 않으면서도 데이터에 적합할 수 있는 모델을 설계하는 데 있다. 이는 모델에 적절한 <u>귀납 편향(inductive bias)</u>을 부여함으로써 이루어지며, 모델의 구조가 다루는 데이터의 근본 구조와 부합하도록 만드는 것을 뜻한다."
+  },
+  {
+    "id": "p17-b2",
+    "page": 17,
+    "bbox": [
+      7.84,
+      156.91,
+      220.29,
+      235.56
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Even though this classical perspective is relevant for reasonably-sized deep models, things get confusing with large ones that have a very large number of trainable parameters and extreme capacity yet still perform well on prediction. We will come back to this in § 3.6 and § 3.7.",
+    "target": "이러한 고전적 관점은 적당한 크기의 심층 모델에서는 여전히 유효하지만, 학습 가능한 파라미터 수가 매우 많고 용량이 극도로 큰 대형 모델이 여전히 뛰어난 예측 성능을 보이는 현상 앞에서는 혼란스러워진다. 이 주제는 § 3.6과 § 3.7에서 다시 다룬다."
+  },
+  {
+    "id": "p17-b3",
+    "page": 17,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "17",
+    "target": ""
+  },
+  {
+    "id": "p18-b0",
+    "page": 18,
+    "bbox": [
+      8.24,
+      14.2,
+      157.76,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "1.4 Categories of models",
+    "target": "1.4 모델의 범주"
+  },
+  {
+    "id": "p18-b1",
+    "page": 18,
+    "bbox": [
+      7.72,
+      39.89,
+      219.0,
+      64.35
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "We can organize the use of ma chine learn ing models into three broad categories:",
+    "target": "<u>기계학습(machine learning)</u> 모델의 활용은 크게 세 가지 범주로 나눌 수 있다."
+  },
+  {
+    "id": "p18-b2",
+    "page": 18,
+    "bbox": [
+      8.24,
+      76.38,
+      219.65,
+      168.58
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "• Re gres sion consists of predicting a continuous-valued vector y ∈RK, for instance, a geometrical position of an object, given an input signal X. This is a multi-dimensional generalization of the setup we saw in § 1.2. The training set is composed of pairs of an input signal and a ground ground ground-truth truth value.",
+    "target": "• <u>회귀(regression)</u>는 입력 신호 <i>X</i>가 주어졌을 때 연속값 벡터 <i>y</i> ∈ ℝ<sup>K</sup>(예: 물체의 기하학적 위치)를 예측하는 작업이다. 이는 § 1.2에서 본 설정을 다차원으로 일반화한 것이다. 훈련 집합은 입력 신호와 <u>정답(ground-truth)</u> 값의 쌍으로 구성된다."
+  },
+  {
+    "id": "p18-b3",
+    "page": 18,
+    "bbox": [
+      8.24,
+      180.58,
+      220.29,
+      286.34
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "• Clas sisisisisisisisisisisifififififififififififica caca tion aims at predicting a value from a finite set {1,...,C}, for instance, the label Y of an image X. As with regression, the training set is composed of pairs of input signal, and ground-truth quantity, here a label from that set. The standard way of tackling this is to predict one score per potential class, such that the correct class has the maximum score.",
+    "target": "• <u>분류(classification)</u>는 유한 집합 {1, …, <i>C</i>}에서 하나의 값(예: 이미지 <i>X</i>의 레이블 <i>Y</i>)을 예측하는 것을 목표로 한다. 회귀와 마찬가지로 훈련 집합은 입력 신호와 정답(여기서는 해당 집합의 레이블)의 쌍으로 구성된다. 이를 다루는 표준 방식은 각 후보 클래스마다 점수를 하나씩 예측해 정답 클래스가 최고 점수를 갖도록 하는 것이다."
+  },
+  {
+    "id": "p18-b4",
+    "page": 18,
+    "bbox": [
+      8.24,
+      298.34,
+      220.3,
+      404.09
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "• Den sity mod elelelelelelelel eleleling has as its objective to model the probability density function of the data µX itself, for instance, images. In that case, the training set is composed of values xn without associated quantities to predict, and the trained model should allow for the evaluation of the probability density function, or sampling from the distribution, or both.",
+    "target": "• <u>밀도 모델링(density modeling)</u>은 데이터 자체(예: 이미지)의 확률 밀도 함수 <i>μ</i><sub>X</sub>를 모델링하는 것을 목표로 한다. 이 경우 훈련 집합은 예측할 연관 값 없이 <i>x</i><sub>n</sub>만으로 구성되며, 학습된 모델은 확률 밀도 함수를 평가하거나 분포에서 샘플링하거나 둘 다 수행할 수 있어야 한다."
+  },
+  {
+    "id": "p18-b5",
+    "page": 18,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "18",
+    "target": ""
+  },
+  {
+    "id": "p19-b0",
+    "page": 19,
+    "bbox": [
+      7.69,
+      16.18,
+      220.3,
+      135.48
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Both regression and classification are generally referred to as su su per vised learn learn ing , since the value to be predicted, which is required as a target during training, has to be provided, for instance, by human experts. On the contrary, density modeling is usually seen as un su per vised learn ing , since it is sufficient to take existing data without the need for producing an associated ground-truth.",
+    "target": "회귀와 분류는 모두 일반적으로 <u>지도 학습(supervised learning)</u>이라 불린다. 훈련 중 목표값으로 필요한 예측 대상 값을 사람 전문가 등이 직접 제공해야 하기 때문이다. 반대로 밀도 모델링은 연관된 정답을 별도로 만들 필요 없이 기존 데이터만 있으면 충분하므로 보통 <u>비지도 학습(unsupervised learning)</u>으로 본다."
+  },
+  {
+    "id": "p19-b1",
+    "page": 19,
+    "bbox": [
+      7.91,
+      147.51,
+      220.3,
+      239.72
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "These three categories are not disjoint; for instance, classification can be cast as class-score regression, or discrete sequence density modeling as iterated classification. Furthermore, they do not cover all cases. One may want to predict compounded quantities, or multiple classes, or model a density conditional on a signal.",
+    "target": "이 세 범주는 서로 배타적이지 않다. 예를 들어 분류는 클래스 점수 회귀로, 이산 시퀀스 밀도 모델링은 반복 분류로 정식화할 수 있다. 또한 이 범주들이 모든 경우를 포괄하는 것도 아니다. 복합적인 양을 예측하거나 다중 클래스를 예측하거나, 특정 신호에 조건부인 밀도를 모델링해야 할 수도 있다."
+  },
+  {
+    "id": "p19-b2",
+    "page": 19,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "19",
+    "target": ""
+  }
+]
