@@ -13,9 +13,9 @@ from typing import Any
 
 import pymupdf
 
-ALLOWED_TAGS_RE = re.compile(r"<(/?)(u|b|i|sub|sup)>", re.IGNORECASE)
+ALLOWED_TAGS_RE = re.compile(r"<(/?)(u|b|i|sub|sup|br)(\s*/?)>", re.IGNORECASE)
 CITATION_RE = re.compile(r"\[([^\]]+)\]")
-REF_RE = re.compile(r"(§\s*\d+(?:\.\d+)?|(?:그림|표|식)\s*\d+\.\d+)(?!\s*:)")
+REF_RE = re.compile(r"(§\s*\d+(?:\.\d+)?|(?:그림|표|식)\s*\d+\.\d+)(?!\d|\s*:)")
 NUM_REF_RE = re.compile(r"^\d+(?:\.\d+)?$")
 
 
@@ -44,6 +44,11 @@ def build_link_search_queries(lk_text: str, prefix_text: str) -> list[str]:
         queries.append(clean)
         if raw != clean:
             queries.append(raw)
+        # Fallback for multi-word citations that wrap across lines in Korean
+        words = [w.strip(" .,;:()[]") for w in clean.split() if len(w.strip(" .,;:()[]")) >= 3]
+        if len(words) >= 2:
+            queries.append(words[0])
+            queries.append(words[-1])
     # Deduplicate preserving order
     return list(dict.fromkeys(queries))
 

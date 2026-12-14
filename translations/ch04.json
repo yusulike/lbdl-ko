@@ -1,0 +1,7058 @@
+[
+  {
+    "id": "p59-b0",
+    "page": 59,
+    "bbox": [
+      78.15,
+      158.6,
+      148.54,
+      183.39
+    ],
+    "font_size": 24.79,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Part II",
+    "target": "제2부"
+  },
+  {
+    "id": "p59-b1",
+    "page": 59,
+    "bbox": [
+      43.74,
+      208.42,
+      182.95,
+      233.2
+    ],
+    "font_size": 24.79,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Deep Models",
+    "target": "심층 모델"
+  },
+  {
+    "id": "p59-b2",
+    "page": 59,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "59",
+    "target": ""
+  },
+  {
+    "id": "p60-b0",
+    "page": 60,
+    "bbox": [
+      8.24,
+      54.3,
+      200.59,
+      103.32
+    ],
+    "font_size": 20.73,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Chapter 4 Model Components",
+    "target": "4장 모델 구성 요소"
+  },
+  {
+    "id": "p60-b1",
+    "page": 60,
+    "bbox": [
+      7.84,
+      151.9,
+      220.3,
+      271.2
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A deep model is nothing more than a complex tensorial computation that can ultimately be decomposed into standard mathematical operations from linear algebra and analysis. Over the years, the field has developed a large collection of high-level modules with a clear semantic, and complex models combining these modules, which have proven to be effective in specific application domains.",
+    "target": "심층 모델은 궁극적으로 선형대수와 해석학의 표준 수학 연산으로 분해할 수 있는 복잡한 텐서 계산에 지나지 않는다. 수년에 걸쳐 이 분야는 명확한 의미를 지닌 고수준 모듈과 이를 결합한 복잡한 모델들을 방대하게 축적해 왔으며, 이들은 특정 응용 영역에서 뛰어난 효과가 입증되었다."
+  },
+  {
+    "id": "p60-b2",
+    "page": 60,
+    "bbox": [
+      8.24,
+      283.23,
+      220.29,
+      375.44
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Empirical evidence and theoretical results show that greater performance is achieved with deeper architectures, that is, long compositions of mappings. As we saw in § 3.4, training such a model is challenging due to the van ish ing gra didi dient , and multiple important technical contributions have mitigated this issue.",
+    "target": "경험적 증거와 이론적 결과에 따르면 더 깊은 아키텍처, 즉 사상의 긴 합성일수록 더 높은 성능을 달성한다. § 3.4에서 보았듯이 이러한 모델을 훈련하는 일은 <u>기울기 소실(vanishing gradient)</u> 때문에 어렵지만, 여러 중요한 기술적 기여가 이 문제를 완화해 왔다."
+  },
+  {
+    "id": "p60-b3",
+    "page": 60,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "60",
+    "target": ""
+  },
+  {
+    "id": "p61-b0",
+    "page": 61,
+    "bbox": [
+      8.24,
+      14.2,
+      147.28,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.1 The notion of layer",
+    "target": "4.1 층의 개념"
+  },
+  {
+    "id": "p61-b1",
+    "page": 61,
+    "bbox": [
+      7.72,
+      39.89,
+      220.3,
+      186.29
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "We call lay ers standard complex compounded tensor operations that have been designed and empirically identified as being generic and efficient. They often incorporate trainable parameters and correspond to a convenient level of granularity for designing and describing large deep models. The term is inherited from simple multi-layer neural networks, even though modern models may take the form of a complex graph of such modules, incorporating multiple parallel pathways.",
+    "target": "범용적이고 효율적이라고 설계되고 경험적으로 입증된 표준 복합 텐서 연산을 <u>층(layer)</u>이라 부른다. 층은 종종 훈련 가능한 파라미터를 포함하며, 대규모 심층 모델을 설계하고 기술하는 데 편리한 입도(granularity)를 제공한다. 현대 모델은 여러 병렬 경로를 포함한 복잡한 모듈 그래프 형태를 띠기도 하지만, 이 용어는 단순한 다층 신경망에서 유래했다."
+  },
+  {
+    "id": "p61-b2",
+    "page": 61,
+    "bbox": [
+      132.44,
+      250.03,
+      147.41,
+      259.11
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×K",
+    "target": ""
+  },
+  {
+    "id": "p61-b3",
+    "page": 61,
+    "bbox": [
+      99.29,
+      269.26,
+      106.9,
+      278.22
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p61-b4",
+    "page": 61,
+    "bbox": [
+      100.72,
+      244.35,
+      105.2,
+      253.32
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f",
+    "target": ""
+  },
+  {
+    "id": "p61-b5",
+    "page": 61,
+    "bbox": [
+      101.09,
+      221.04,
+      144.76,
+      233.01
+    ],
+    "font_size": 7.47,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "g n=4",
+    "target": ""
+  },
+  {
+    "id": "p61-b6",
+    "page": 61,
+    "bbox": [
+      99.75,
+      198.17,
+      105.1,
+      207.14
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p61-b7",
+    "page": 61,
+    "bbox": [
+      166.21,
+      264.74,
+      190.14,
+      271.8
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "32×32",
+    "target": ""
+  },
+  {
+    "id": "p61-b8",
+    "page": 61,
+    "bbox": [
+      170.18,
+      216.12,
+      186.16,
+      223.18
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "4×4",
+    "target": ""
+  },
+  {
+    "id": "p61-b9",
+    "page": 61,
+    "bbox": [
+      7.97,
+      292.47,
+      220.3,
+      316.93
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "In the following pages, I try to stick to the convention for model depiction illustrated above:",
+    "target": "이후 페이지에서는 위에 예시된 모델 도식 규칙을 따르고자 한다:"
+  },
+  {
+    "id": "p61-b10",
+    "page": 61,
+    "bbox": [
+      9.86,
+      328.96,
+      196.5,
+      339.87
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "• operators / layers are depicted as boxes,",
+    "target": "• 연산자/층은 상자로 표시하고,"
+  },
+  {
+    "id": "p61-b11",
+    "page": 61,
+    "bbox": [
+      8.24,
+      351.87,
+      218.45,
+      376.33
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "• darker coloring indicates that they embed trainable parameters,",
+    "target": "• 더 짙은 색상은 훈련 가능한 파라미터를 포함함을 나타내며,"
+  },
+  {
+    "id": "p61-b12",
+    "page": 61,
+    "bbox": [
+      9.87,
+      388.33,
+      218.45,
+      399.24
+    ],
+    "font_size": 11.01,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "• non-default valued hyper-parameters are",
+    "target": "• 기본값이 아닌 하이퍼파라미터는"
+  },
+  {
+    "id": "p61-b13",
+    "page": 61,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "61",
+    "target": ""
+  },
+  {
+    "id": "p62-b0",
+    "page": 62,
+    "bbox": [
+      8.24,
+      16.18,
+      132.97,
+      27.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "added in blue on their right,",
+    "target": "오른쪽에 파란색으로 표기하고,"
+  },
+  {
+    "id": "p62-b1",
+    "page": 62,
+    "bbox": [
+      8.24,
+      39.09,
+      220.29,
+      90.65
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "• a dashed outer frame with a multiplicative factor indicates that a group of layers is replicated in series, each with its own set of trainable parameters, if any, and",
+    "target": "• 곱셈 인자가 붙은 점선 외곽 테두리는 해당 층 그룹이 직렬로 반복됨을 나타내며, 훈련 가능한 파라미터가 있다면 각 반복마다 고유한 파라미터 집합을 갖고,"
+  },
+  {
+    "id": "p62-b2",
+    "page": 62,
+    "bbox": [
+      8.24,
+      102.65,
+      218.66,
+      140.65
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "• in some cases, the dimension of their output is specified on the right when it differs from their input.",
+    "target": "• 출력 차원이 입력과 다른 경우 오른쪽에 출력 차원을 명시한다."
+  },
+  {
+    "id": "p62-b3",
+    "page": 62,
+    "bbox": [
+      7.86,
+      152.68,
+      218.45,
+      177.14
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Additionally, layers that have a complex internal structure are depicted with a greater height.",
+    "target": "또한 내부 구조가 복잡한 층은 더 높은 높이로 표시한다."
+  },
+  {
+    "id": "p62-b4",
+    "page": 62,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "62",
+    "target": ""
+  },
+  {
+    "id": "p63-b0",
+    "page": 63,
+    "bbox": [
+      8.24,
+      14.2,
+      112.06,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.2 Linear layers",
+    "target": "4.2 선형 층"
+  },
+  {
+    "id": "p63-b1",
+    "page": 63,
+    "bbox": [
+      7.69,
+      39.89,
+      220.3,
+      105.0
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The most important modules in terms of computation and number of parameters are the Lin Lin ear lay ers . They benefit from decades of research and engineering in algorithmic and chip design for matrix operations.",
+    "target": "연산량과 파라미터 수 측면에서 가장 중요한 모듈은 <u>선형 층(linear layer)</u>이다. 이는 행렬 연산을 위한 알고리즘 및 칩 설계 분야에서 수십 년간 축적된 연구와 공학의 혜택을 받는다."
+  },
+  {
+    "id": "p63-b2",
+    "page": 63,
+    "bbox": [
+      7.84,
+      117.03,
+      220.29,
+      168.58
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Note that the term “linear” in deep learning generally refers improperly to an affine affine op op erer eration tion , which is the sum of a linear expression and a constant bias.",
+    "target": "딥러닝에서 '선형(linear)'이라는 용어는 대개 선형 식과 상수 편향의 합인 <u>아핀 연산(affine operation)</u>을 엄밀하지 않게 가리킨다는 점에 유의하라."
+  },
+  {
+    "id": "p63-b3",
+    "page": 63,
+    "bbox": [
+      8.24,
+      185.47,
+      113.49,
+      197.43
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Fully connected layers",
+    "target": "완전 연결 층"
+  },
+  {
+    "id": "p63-b4",
+    "page": 63,
+    "bbox": [
+      7.69,
+      208.03,
+      220.3,
+      329.08
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The most basic linear layer is the fully con nected layer , parameterized by a trainable weight weight ma ma trix W of size D′ ×D and bias vec tor b of dimension D′. It implements an affine transformation generalized to arbitrary tensor shapes, where the supplementary dimensions are interpreted as vector indexes. Formally, given an input X of dimension D1 ×···×DK ×D, it computes an output Y of dimension D1 ×···×DK ×D′ with",
+    "target": "가장 기본적인 선형 층은 <u>완전 연결 층(fully connected layer)</u>으로, 크기가 <i>D</i>′ × <i>D</i>인 훈련 가능한 <u>가중치 행렬(weight matrix)</u> <i>W</i>와 차원이 <i>D</i>′인 <u>편향 벡터(bias vector)</u> <i>b</i>로 파라미터화된다. 이는 임의의 텐서 형상으로 일반화된 아핀 변환을 구현하며, 추가 차원은 벡터 인덱스로 해석된다. 형식적으로 크기가 <i>D</i><sub>1</sub> × ··· × <i>D</i><sub><i>K</i></sub> × <i>D</i>인 입력 <i>X</i>가 주어지면, 크기가 <i>D</i><sub>1</sub> × ··· × <i>D</i><sub><i>K</i></sub> × <i>D</i>′인 출력 <i>Y</i>를 다음과 같이 계산한다:"
+  },
+  {
+    "id": "p63-b5",
+    "page": 63,
+    "bbox": [
+      18.2,
+      343.98,
+      71.28,
+      356.07
+    ],
+    "font_size": 10.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "∀d1,...,dK,",
+    "target": ""
+  },
+  {
+    "id": "p63-b6",
+    "page": 63,
+    "bbox": [
+      46.57,
+      360.66,
+      208.49,
+      372.61
+    ],
+    "font_size": 10.52,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y [d1,...,dK] = WX[d1,...,dK]+b.",
+    "target": ""
+  },
+  {
+    "id": "p63-b7",
+    "page": 63,
+    "bbox": [
+      7.72,
+      394.35,
+      218.45,
+      405.26
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "While at first sight such an affine operation",
+    "target": "언뜻 보기에 이러한 아핀 연산은"
+  },
+  {
+    "id": "p63-b8",
+    "page": 63,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "63",
+    "target": ""
+  },
+  {
+    "id": "p64-b0",
+    "page": 64,
+    "bbox": [
+      8.24,
+      16.18,
+      220.29,
+      149.03
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "seems limited to geometric transformations such as rotations, symmetries, and translations, it can in fact do more than that. In particular, projections for dimension reduction or signal filtering, but also, from the perspective of the dot product being a measure of similarity, a matrix-vector product can be interpreted as computing matching scores between the queries, as encoded by the input vectors, and keys, as encoded by the matrix rows.",
+    "target": "회전, 대칭, 평행 이동 같은 기하학적 변환에 국한된 것처럼 보이지만 실제로는 그 이상을 수행할 수 있다. 특히 차원 축소나 신호 필터링을 위한 사영(projection)뿐 아니라, 내적이 유사도의 척도라는 관점에서 보면 행렬-벡터 곱은 입력 벡터로 인코딩된 쿼리(query)와 행렬의 행으로 인코딩된 키(key) 사이의 일치 점수를 계산하는 것으로 해석할 수 있다."
+  },
+  {
+    "id": "p64-b1",
+    "page": 64,
+    "bbox": [
+      7.84,
+      161.06,
+      220.29,
+      307.46
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "As we saw in § 3.3, the gradient descent starts with the pa ram eters’ ters’ ran dom ini tial iza tion . If this is done too naively, as seen in § 3.4, the network may suffer from exploding or vanishing activations and gradients [Glorot and Bengio, 2010]. Deep learning frameworks implement initialization methods that in particular scale the random parameters according to the dimension of the input to keep the variance of the activations constant and prevent pathological behaviors.",
+    "target": "§ 3.3에서 보았듯이 경사 하강법은 <u>파라미터의 무작위 초기화(random initialization)</u>로 시작한다. § 3.4에서 본 것처럼 이를 너무 단순하게 수행하면 신경망이 활성화 및 기울기의 폭발이나 소실을 겪을 수 있다 [Glorot and Bengio, 2010]. 딥러닝 프레임워크는 활성화의 분산을 일정하게 유지하고 병리적 거동을 방지하기 위해 입력 차원에 따라 무작위 파라미터의 크기를 조정하는 초기화 기법을 구현한다."
+  },
+  {
+    "id": "p64-b2",
+    "page": 64,
+    "bbox": [
+      8.24,
+      324.35,
+      106.47,
+      336.31
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Convolutional layers",
+    "target": "합성곱 층"
+  },
+  {
+    "id": "p64-b3",
+    "page": 64,
+    "bbox": [
+      7.86,
+      346.91,
+      220.3,
+      398.46
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A linear layer can take as input an arbitrarilyshaped tensor by reshaping it into a vector, as long as it has the correct number of coefficients. However, such a layer is poorly adapted to deal-",
+    "target": "선형 층은 계수 개수만 맞으면 임의 형상의 텐서를 벡터로 변환해 입력으로 받을 수 있다. 그러나 이러한 층은 큰 텐서를 다루는 데는"
+  },
+  {
+    "id": "p64-b4",
+    "page": 64,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "64",
+    "target": ""
+  },
+  {
+    "id": "p65-b0",
+    "page": 65,
+    "bbox": [
+      88.26,
+      211.87,
+      93.75,
+      220.84
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ϕ",
+    "target": ""
+  },
+  {
+    "id": "p65-b1",
+    "page": 65,
+    "bbox": [
+      20.27,
+      231.54,
+      27.88,
+      240.51
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p65-b2",
+    "page": 65,
+    "bbox": [
+      32.52,
+      189.02,
+      37.87,
+      197.99
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p65-b3",
+    "page": 65,
+    "bbox": [
+      189.88,
+      211.87,
+      195.9,
+      220.84
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ψ",
+    "target": ""
+  },
+  {
+    "id": "p65-b4",
+    "page": 65,
+    "bbox": [
+      123.23,
+      189.02,
+      128.58,
+      197.99
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p65-b5",
+    "page": 65,
+    "bbox": [
+      133.65,
+      231.54,
+      141.26,
+      240.51
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p65-b6",
+    "page": 65,
+    "bbox": [
+      54.25,
+      129.67,
+      59.73,
+      138.63
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ϕ",
+    "target": ""
+  },
+  {
+    "id": "p65-b7",
+    "page": 65,
+    "bbox": [
+      20.27,
+      149.34,
+      27.88,
+      158.3
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p65-b8",
+    "page": 65,
+    "bbox": [
+      32.52,
+      106.82,
+      37.87,
+      115.78
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p65-b9",
+    "page": 65,
+    "bbox": [
+      155.87,
+      129.67,
+      161.88,
+      138.63
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ψ",
+    "target": ""
+  },
+  {
+    "id": "p65-b10",
+    "page": 65,
+    "bbox": [
+      123.23,
+      106.82,
+      128.58,
+      115.78
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p65-b11",
+    "page": 65,
+    "bbox": [
+      133.65,
+      149.34,
+      141.26,
+      158.3
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p65-b12",
+    "page": 65,
+    "bbox": [
+      48.58,
+      58.8,
+      54.06,
+      67.77
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ϕ",
+    "target": ""
+  },
+  {
+    "id": "p65-b13",
+    "page": 65,
+    "bbox": [
+      20.27,
+      78.47,
+      27.88,
+      87.44
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p65-b14",
+    "page": 65,
+    "bbox": [
+      32.52,
+      35.95,
+      37.87,
+      44.92
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p65-b15",
+    "page": 65,
+    "bbox": [
+      150.2,
+      58.8,
+      156.21,
+      67.77
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ψ",
+    "target": ""
+  },
+  {
+    "id": "p65-b16",
+    "page": 65,
+    "bbox": [
+      123.23,
+      35.95,
+      128.58,
+      44.92
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p65-b17",
+    "page": 65,
+    "bbox": [
+      133.65,
+      78.47,
+      141.26,
+      87.44
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p65-b18",
+    "page": 65,
+    "bbox": [
+      65.76,
+      165.86,
+      75.74,
+      175.83
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "...",
+    "target": ""
+  },
+  {
+    "id": "p65-b19",
+    "page": 65,
+    "bbox": [
+      41.47,
+      259.76,
+      100.86,
+      269.72
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "1D convolution",
+    "target": "1D 합성곱"
+  },
+  {
+    "id": "p65-b20",
+    "page": 65,
+    "bbox": [
+      167.81,
+      165.86,
+      177.78,
+      175.83
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "...",
+    "target": ""
+  },
+  {
+    "id": "p65-b21",
+    "page": 65,
+    "bbox": [
+      145.44,
+      254.28,
+      200.98,
+      275.2
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "1D transposed convolution",
+    "target": "1D 전치 합성곱"
+  },
+  {
+    "id": "p65-b22",
+    "page": 65,
+    "bbox": [
+      8.24,
+      283.67,
+      219.45,
+      389.79
+    ],
+    "font_size": 10.0,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 4.1: A 1D convolution (left) takes as input a D×T tensor X, applies the same affine mapping ϕ(·;w) to every sub-tensor of shape D×K, and stores the resulting D′ ×1 tensors into Y . A 1D transposed convolution (right) takes as input a D×T tensor, applies the same affine mapping ψ(·;w) to every subtensor of shape D×1, and sums the shifted resulting D′ ×K tensors. Both can process inputs of different sizes.",
+    "target": "그림 4.1: 1D 합성곱(왼쪽)은 <i>D</i> × <i>T</i> 텐서 <i>X</i>를 입력받아 크기가 <i>D</i> × <i>K</i>인 모든 부분 텐서에 동일한 아핀 사상 <i>ϕ</i>(·; <i>w</i>)를 적용하고 결과 <i>D</i>′ × 1 텐서를 <i>Y</i>에 저장한다. 1D 전치 합성곱(오른쪽)은 <i>D</i> × <i>T</i> 텐서를 입력받아 크기가 <i>D</i> × 1인 모든 부분 텐서에 동일한 아핀 사상 <i>ψ</i>(·; <i>w</i>)를 적용하고 이동된 결과 <i>D</i>′ × <i>K</i> 텐서들을 합산한다. 둘 다 다양한 크기의 입력을 처리할 수 있다."
+  },
+  {
+    "id": "p65-b23",
+    "page": 65,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "65",
+    "target": ""
+  },
+  {
+    "id": "p66-b0",
+    "page": 66,
+    "bbox": [
+      30.04,
+      105.02,
+      37.65,
+      113.98
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p66-b1",
+    "page": 66,
+    "bbox": [
+      85.77,
+      91.61,
+      91.13,
+      100.57
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p66-b2",
+    "page": 66,
+    "bbox": [
+      61.65,
+      71.75,
+      67.13,
+      80.72
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ϕ",
+    "target": ""
+  },
+  {
+    "id": "p66-b3",
+    "page": 66,
+    "bbox": [
+      38.52,
+      128.05,
+      97.91,
+      138.01
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "2D convolution",
+    "target": "2D 합성곱"
+  },
+  {
+    "id": "p66-b4",
+    "page": 66,
+    "bbox": [
+      7.55,
+      67.23,
+      15.17,
+      76.2
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "H",
+    "target": ""
+  },
+  {
+    "id": "p66-b5",
+    "page": 66,
+    "bbox": [
+      13.85,
+      19.8,
+      22.56,
+      28.76
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "W",
+    "target": ""
+  },
+  {
+    "id": "p66-b6",
+    "page": 66,
+    "bbox": [
+      41.47,
+      10.73,
+      49.08,
+      19.69
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "D",
+    "target": ""
+  },
+  {
+    "id": "p66-b7",
+    "page": 66,
+    "bbox": [
+      136.34,
+      91.61,
+      201.67,
+      113.98
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y X",
+    "target": ""
+  },
+  {
+    "id": "p66-b8",
+    "page": 66,
+    "bbox": [
+      170.07,
+      71.75,
+      176.08,
+      80.72
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ψ",
+    "target": ""
+  },
+  {
+    "id": "p66-b9",
+    "page": 66,
+    "bbox": [
+      142.49,
+      122.57,
+      198.03,
+      143.49
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "2D transposed convolution",
+    "target": "2D 전치 합성곱"
+  },
+  {
+    "id": "p66-b10",
+    "page": 66,
+    "bbox": [
+      8.24,
+      151.96,
+      219.62,
+      246.12
+    ],
+    "font_size": 9.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 4.2: A 2D convolution (left) takes as input a D×H ×W tensor X, applies the same affine mapping ϕ(·;w) to every sub-tensor of shape D×K ×L, and stores the resulting D′ ×1×1 tensors into Y . A 2D transposed convolution (right) takes as input a D× H ×W tensor, applies the same affine mapping ψ(·;w) to every D×1×1 sub-tensor, and sums the shifted resulting D′ ×K ×L tensors into Y .",
+    "target": "그림 4.2: 2D 합성곱(왼쪽)은 <i>D</i> × <i>H</i> × <i>W</i> 텐서 <i>X</i>를 입력받아 크기가 <i>D</i> × <i>K</i> × <i>L</i>인 모든 부분 텐서에 동일한 아핀 사상 <i>ϕ</i>(·; <i>w</i>)를 적용하고 결과 <i>D</i>′ × 1 × 1 텐서를 <i>Y</i>에 저장한다. 2D 전치 합성곱(오른쪽)은 <i>D</i> × <i>H</i> × <i>W</i> 텐서를 입력받아 크기가 <i>D</i> × 1 × 1인 모든 부분 텐서에 동일한 아핀 사상 <i>ψ</i>(·; <i>w</i>)를 적용하고 이동된 결과 <i>D</i>′ × <i>K</i> × <i>L</i> 텐서들을 <i>Y</i>에 합산한다."
+  },
+  {
+    "id": "p66-b11",
+    "page": 66,
+    "bbox": [
+      8.24,
+      269.36,
+      220.3,
+      361.77
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "ing with large tensors, since the number of parameters and number of operations are proportional to the product of the input and output dimensions. For instance, to process an RGB image of size 256×256 as input and compute a result of the same size, it would require approximately 4×1010 parameters and multiplications.",
+    "target": "적합하지 않다. 파라미터 수와 연산 횟수가 입력과 출력 차원의 곱에 비례하기 때문이다. 예를 들어 크기가 256 × 256인 RGB 이미지를 입력받아 같은 크기의 결과를 계산하려면 약 4 × 10<sup>10</sup>개의 파라미터와 곱셈 연산이 필요하다."
+  },
+  {
+    "id": "p66-b12",
+    "page": 66,
+    "bbox": [
+      8.24,
+      373.59,
+      220.29,
+      398.05
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Besides these practical issues, most of the highdimension signals are strongly structured. For",
+    "target": "이러한 실용적 문제 외에도 대부분의 고차원 신호는 강하게 구조화되어 있다. 예를"
+  },
+  {
+    "id": "p66-b13",
+    "page": 66,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "66",
+    "target": ""
+  },
+  {
+    "id": "p67-b0",
+    "page": 67,
+    "bbox": [
+      53.96,
+      179.51,
+      59.45,
+      188.48
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ϕ",
+    "target": ""
+  },
+  {
+    "id": "p67-b1",
+    "page": 67,
+    "bbox": [
+      35.35,
+      156.66,
+      40.71,
+      165.63
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p67-b2",
+    "page": 67,
+    "bbox": [
+      17.43,
+      199.18,
+      25.04,
+      208.15
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p67-b3",
+    "page": 67,
+    "bbox": [
+      45.17,
+      108.65,
+      50.66,
+      117.61
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ϕ",
+    "target": ""
+  },
+  {
+    "id": "p67-b4",
+    "page": 67,
+    "bbox": [
+      35.35,
+      85.8,
+      40.71,
+      94.76
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p67-b5",
+    "page": 67,
+    "bbox": [
+      17.43,
+      128.32,
+      25.04,
+      137.28
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p67-b6",
+    "page": 67,
+    "bbox": [
+      32.99,
+      221.96,
+      70.07,
+      237.01
+    ],
+    "font_size": 9.39,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "s = 2 ...",
+    "target": ""
+  },
+  {
+    "id": "p67-b7",
+    "page": 67,
+    "bbox": [
+      54.11,
+      244.46,
+      76.87,
+      254.42
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Stride",
+    "target": ""
+  },
+  {
+    "id": "p67-b8",
+    "page": 67,
+    "bbox": [
+      147.79,
+      196.52,
+      153.28,
+      205.49
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ϕ",
+    "target": ""
+  },
+  {
+    "id": "p67-b9",
+    "page": 67,
+    "bbox": [
+      131.73,
+      173.67,
+      137.08,
+      182.64
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p67-b10",
+    "page": 67,
+    "bbox": [
+      119.48,
+      216.19,
+      127.09,
+      225.15
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p67-b11",
+    "page": 67,
+    "bbox": [
+      134.79,
+      237.36,
+      154.93,
+      246.33
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "d = 2",
+    "target": ""
+  },
+  {
+    "id": "p67-b12",
+    "page": 67,
+    "bbox": [
+      151.38,
+      252.96,
+      183.69,
+      262.93
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Dilation",
+    "target": ""
+  },
+  {
+    "id": "p67-b13",
+    "page": 67,
+    "bbox": [
+      130.78,
+      83.14,
+      136.27,
+      92.1
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ϕ",
+    "target": ""
+  },
+  {
+    "id": "p67-b14",
+    "page": 67,
+    "bbox": [
+      114.72,
+      60.29,
+      120.08,
+      69.25
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p67-b15",
+    "page": 67,
+    "bbox": [
+      108.14,
+      102.8,
+      115.75,
+      111.77
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p67-b16",
+    "page": 67,
+    "bbox": [
+      120.69,
+      123.53,
+      140.68,
+      132.49
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "p = 2",
+    "target": ""
+  },
+  {
+    "id": "p67-b17",
+    "page": 67,
+    "bbox": [
+      151.43,
+      138.43,
+      183.65,
+      148.39
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Padding",
+    "target": ""
+  },
+  {
+    "id": "p67-b18",
+    "page": 67,
+    "bbox": [
+      7.63,
+      271.29,
+      219.45,
+      329.61
+    ],
+    "font_size": 10.04,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 4.3: Beside its kernel size and number of input / output channels, a convolution admits three hyper-parameters: the stride s (left) modulates the step size when going through the input tensor, the padding p (top right) specifies how many zero entries are added",
+    "target": "그림 4.3: 커널 크기와 입력/출력 채널 수 외에도 합성곱은 세 가지 하이퍼파라미터를 갖는다. 스트라이드 <i>s</i>(왼쪽)는 입력 텐서를 순회하는 보폭을 조절하고, 패딩 <i>p</i>(오른쪽 위)는 처리 전에 입력 텐서 주변에 추가되는"
+  },
+  {
+    "id": "p67-b19",
+    "page": 67,
+    "bbox": [
+      8.24,
+      331.51,
+      218.45,
+      365.46
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "around the input tensor before processing it, and the dilation d (bottom right) parameterizes the index count between coefficients of the filter.",
+    "target": "0 계수의 개수를 지정하며, 팽창 <i>d</i>(오른쪽 아래)는 필터 계수 사이의 인덱스 간격을 파라미터화한다."
+  },
+  {
+    "id": "p67-b20",
+    "page": 67,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "67",
+    "target": ""
+  },
+  {
+    "id": "p68-b0",
+    "page": 68,
+    "bbox": [
+      8.24,
+      16.18,
+      220.3,
+      94.83
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "instance, images exhibit short-term correlations and statistical stationarity with respect to translation, scaling, and certain symmetries. This is not reflected in the inin induc tive bias of a fully connected layer, which completely ignores the signal structure.",
+    "target": "들어 이미지는 단거리 상관관계와 평행 이동, 크기 변환, 특정 대칭에 대한 통계적 정상성을 보인다. 이는 신호 구조를 완전히 무시하는 완전 연결 층의 <u>귀납 편향(inductive bias)</u>에는 반영되지 않는다."
+  },
+  {
+    "id": "p68-b1",
+    "page": 68,
+    "bbox": [
+      7.91,
+      106.87,
+      218.46,
+      158.42
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "To leverage these regularities, the tool of choice is con vo lulu lutional lay ers , which are also affine, but process time-series or 2D signals locally, with the same operator everywhere.",
+    "target": "이러한 규칙성을 활용하는 대표적 도구가 <u>합성곱 층(convolutional layer)</u>이다. 이 역시 아핀 연산이지만 시계열이나 2D 신호를 모든 위치에서 동일한 연산자로 국소적으로 처리한다."
+  },
+  {
+    "id": "p68-b2",
+    "page": 68,
+    "bbox": [
+      7.69,
+      170.45,
+      220.29,
+      235.76
+    ],
+    "font_size": 10.77,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "A 1D 1D con con vo lulu lution is mainly defined by three hy hy per -pa ram eters ters : its ker ker nel size size K, its number of input channels D, its number of output channels D′, and by the trainable parameters w of an affine mapping ϕ(·;w) : RD×K →RD′×1.",
+    "target": "<u>1D 합성곱(1D convolution)</u>은 주로 세 가지 <u>하이퍼파라미터(hyper-parameter)</u>—<u>커널 크기(kernel size)</u> <i>K</i>, 입력 채널 수 <i>D</i>, 출력 채널 수 <i>D</i>′—와 아핀 사상 <i>ϕ</i>(·; <i>w</i>) : ℝ<sup><i>D</i>×<i>K</i></sup> → ℝ<sup><i>D</i>′×1</sup>의 훈련 가능한 파라미터 <i>w</i>로 정의된다."
+  },
+  {
+    "id": "p68-b3",
+    "page": 68,
+    "bbox": [
+      7.99,
+      247.59,
+      218.66,
+      312.7
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "It can process any tensor X of size D×T with T ≥K, and applies ϕ(·;w) to every sub-tensor of size D×K of X, storing the results in a tensor Y of size D′ ×(T −K +1), as pictured in Figure 4.1 (left).",
+    "target": "이는 <i>T</i> ≥ <i>K</i>인 임의의 <i>D</i> × <i>T</i> 텐서 <i>X</i>를 처리할 수 있으며, <i>X</i>의 크기가 <i>D</i> × <i>K</i>인 모든 부분 텐서에 <i>ϕ</i>(·; <i>w</i>)를 적용해 그림 4.1(왼쪽)과 같이 크기가 <i>D</i>′ × (<i>T</i> − <i>K</i> + 1)인 텐서 <i>Y</i>에 결과를 저장한다."
+  },
+  {
+    "id": "p68-b4",
+    "page": 68,
+    "bbox": [
+      7.86,
+      324.73,
+      220.29,
+      362.74
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "A 2D con vo lulu lution is similar but has a K ×L kernel and takes as input a D×H ×W tensor (see Figure 4.2, left).",
+    "target": "<u>2D 합성곱</u>도 유사하지만 <i>K</i> × <i>L</i> 커널을 가지며 <i>D</i> × <i>H</i> × <i>W</i> 텐서를 입력으로 받는다(그림 4.2, 왼쪽 참조)."
+  },
+  {
+    "id": "p68-b5",
+    "page": 68,
+    "bbox": [
+      8.24,
+      374.77,
+      219.0,
+      399.43
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Both operators have as trainable parameters those of ϕ that can be envisioned as D′ fil filfil ters",
+    "target": "두 연산자 모두 <i>ϕ</i>의 파라미터를 훈련 가능한 파라미터로 가지며, 이는 각각 크기가"
+  },
+  {
+    "id": "p68-b6",
+    "page": 68,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "68",
+    "target": ""
+  },
+  {
+    "id": "p69-b0",
+    "page": 69,
+    "bbox": [
+      7.69,
+      16.18,
+      218.45,
+      40.84
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "of size D×K or D×K ×L respectively, and a bias vec vec tor tor of dimension D′.",
+    "target": "<i>D</i> × <i>K</i> 또는 <i>D</i> × <i>K</i> × <i>L</i>인 <i>D</i>′개의 <u>필터(filter)</u>와 차원이 <i>D</i>′인 <u>편향 벡터</u>로 생각할 수 있다."
+  },
+  {
+    "id": "p69-b1",
+    "page": 69,
+    "bbox": [
+      7.84,
+      52.67,
+      220.3,
+      131.32
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Such a layer is equiv equiv ari ant to translation, meaning that if the input signal is translated, the output is similarly transformed. This property results in a desirable inin induc tive bias bias when dealing with a signal whose distribution is invariant to translation.",
+    "target": "이러한 층은 평행 이동에 대해 <u>등변(equivariant)</u>이다. 즉, 입력 신호가 평행 이동하면 출력도 동일하게 변환된다. 이 성질은 분포가 평행 이동에 불변인 신호를 다룰 때 바람직한 <u>귀납 편향</u>을 제공한다."
+  },
+  {
+    "id": "p69-b2",
+    "page": 69,
+    "bbox": [
+      7.69,
+      143.36,
+      220.29,
+      167.81
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "They also admit three additional hy hy per -pa ram eters ters, illustrated on Figure 4.3:",
+    "target": "또한 그림 4.3에 나타난 세 가지 추가 <u>하이퍼파라미터</u>를 갖는다:"
+  },
+  {
+    "id": "p69-b3",
+    "page": 69,
+    "bbox": [
+      8.24,
+      179.85,
+      220.29,
+      245.15
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "• The padding padding specifies how many zero coefficients should be added around the input tensor before processing it, particularly to maintain the tensor size when the kernel size is greater than one. Its default value is 0.",
+    "target": "• <u>패딩(padding)</u>은 처리 전에 입력 텐서 주변에 추가할 0 계수의 개수를 지정하며, 특히 커널 크기가 1보다 클 때 텐서 크기를 유지하는 데 쓰인다. 기본값은 0이다."
+  },
+  {
+    "id": "p69-b4",
+    "page": 69,
+    "bbox": [
+      8.24,
+      256.95,
+      220.3,
+      308.71
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "• The stride specifies the step size used when going through the input, allowing one to reduce the output size geometrically by using large steps. Its default value is 1.",
+    "target": "• <u>스트라이드(stride)</u>는 입력을 순회할 때 사용하는 보폭을 지정하며, 큰 보폭을 사용해 출력 크기를 기하급수적으로 줄일 수 있게 한다. 기본값은 1이다."
+  },
+  {
+    "id": "p69-b5",
+    "page": 69,
+    "bbox": [
+      7.84,
+      320.51,
+      220.3,
+      399.16
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "• The didi dilalalalalalalala lalalation specifies the index count between the filter coefficients of the local affine operator. Its default value is 1, and greater values correspond to inserting zeros between the coefficients, which increases the filter / kernel size while keeping the number of trainable parame-",
+    "target": "• <u>팽창(dilation)</u>은 국소 아핀 연산자의 필터 계수 사이 인덱스 간격을 지정한다. 기본값은 1이며, 값이 클수록 계수 사이에 0을 삽입하는 것과 같아 훈련 가능한 파라미터 수는 그대로 유지하면서"
+  },
+  {
+    "id": "p69-b6",
+    "page": 69,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "69",
+    "target": ""
+  },
+  {
+    "id": "p70-b0",
+    "page": 70,
+    "bbox": [
+      29.66,
+      90.39,
+      37.28,
+      99.36
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "H",
+    "target": ""
+  },
+  {
+    "id": "p70-b1",
+    "page": 70,
+    "bbox": [
+      42.82,
+      19.55,
+      51.52,
+      28.51
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "W",
+    "target": ""
+  },
+  {
+    "id": "p70-b2",
+    "page": 70,
+    "bbox": [
+      97.82,
+      150.48,
+      143.94,
+      159.45
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Model depth",
+    "target": "모델 깊이"
+  },
+  {
+    "id": "p70-b3",
+    "page": 70,
+    "bbox": [
+      8.24,
+      170.57,
+      219.45,
+      228.85
+    ],
+    "font_size": 9.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 4.4: Given an activation in a series of convolution layers, here in red, its rererererere rere recep tive field is the area in the input signal, in blue, that modulates its value. Each intermediate convolutional layer increases the width and height of that area by roughly those of the kernel.",
+    "target": "그림 4.4: 일련의 합성곱 층에서 특정 활성화(빨간색)의 <u>수용 영역(receptive field)</u>은 그 값에 영향을 미치는 입력 신호의 영역(파란색)이다. 각 중간 합성곱 층은 해당 영역의 너비와 높이를 대략 커널 크기만큼 넓힌다."
+  },
+  {
+    "id": "p70-b4",
+    "page": 70,
+    "bbox": [
+      8.24,
+      252.11,
+      79.07,
+      263.02
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "ters unchanged.",
+    "target": "필터/커널 크기를 키운다."
+  },
+  {
+    "id": "p70-b5",
+    "page": 70,
+    "bbox": [
+      8.24,
+      275.05,
+      220.29,
+      353.9
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Except for the number of channels, a convolution’s output is usually smaller than its input. In the 1D case without padding nor dilation, if the input is of size T, the kernel of size K, and the stride is S, the output is of size T ′ = (T −K)/S +1.",
+    "target": "채널 수를 제외하면 합성곱의 출력은 대개 입력보다 작다. 패딩과 팽창이 없는 1D의 경우 입력 크기가 <i>T</i>, 커널 크기가 <i>K</i>, 스트라이드가 <i>S</i>이면 출력 크기는 <i>T</i>′ = (<i>T</i> − <i>K</i>)/<i>S</i> + 1이다."
+  },
+  {
+    "id": "p70-b6",
+    "page": 70,
+    "bbox": [
+      8.24,
+      365.73,
+      218.46,
+      403.74
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Given an activation computed by a convolutional layer, or the vector of values for all the channels at a certain location, the portion of the input",
+    "target": "합성곱 층이 계산한 특정 활성화, 또는 특정 위치에서 모든 채널의 값 벡터가 주어졌을 때, 그 값에 영향을 미치는 입력 신호의"
+  },
+  {
+    "id": "p70-b7",
+    "page": 70,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "70",
+    "target": ""
+  },
+  {
+    "id": "p71-b0",
+    "page": 71,
+    "bbox": [
+      7.69,
+      16.18,
+      220.29,
+      81.29
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "signal that it depends on is called its rere recep tive field (see Figure 4.4). One of the H ×W subtensors corresponding to a single channel of a D×H ×W activation tensor is called an ac acac tititititititititititiva tion map map map.",
+    "target": "부분을 그 활성화의 <u>수용 영역(receptive field)</u>이라 한다(그림 4.4 참조). <i>D</i> × <i>H</i> × <i>W</i> 활성화 텐서의 단일 채널에 해당하는 <i>H</i> × <i>W</i> 부분 텐서 하나를 <u>활성화 맵(activation map)</u>이라 부른다."
+  },
+  {
+    "id": "p71-b1",
+    "page": 71,
+    "bbox": [
+      7.84,
+      93.32,
+      220.29,
+      253.27
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Convolutions are used to recombine information, generally to reduce the spatial size of the representation, in exchange for a greater number of channels, which translates into a richer local representation. They can implement differential operators such as edge-detectors, or template matching mechanisms. A succession of such layers can also be envisioned as a compositional and hierarchical representation [Zeiler and Fergus, 2014], or as a diffusion process in which information can be transported by half the kernel size when passing through a layer.",
+    "target": "합성곱은 정보를 재결합하는 데 쓰이며, 일반적으로 채널 수를 늘리는 대신 표현의 공간 크기를 줄여 더 풍부한 국소 표현을 얻는다. 이는 에지 검출기 같은 미분 연산자나 템플릿 매칭 메커니즘을 구현할 수 있다. 이러한 층의 연속은 구성적이고 계층적인 표현 [Zeiler and Fergus, 2014]으로 보거나, 층을 통과할 때마다 정보가 커널 크기의 절반만큼 전달되는 확산 과정으로 이해할 수도 있다."
+  },
+  {
+    "id": "p71-b2",
+    "page": 71,
+    "bbox": [
+      7.69,
+      265.3,
+      220.29,
+      398.15
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "A converse operation is the trans trans posed con con vo lulu lution that also consists of a localized affine operator, defined by similar hyper and trainable parameters as the convolution, but which, for instance, in the 1D case, applies an affine mapping ψ(·;w) : RD×1 →RD′×K, to every D×1 sub-tensor of the input, and sums the shifted D′ ×K resulting tensors to compute its output. Such an operator increases the size of the signal and can be understood intuitively as a synthe-",
+    "target": "반대 연산은 <u>전치 합성곱(transposed convolution)</u>으로, 이 역시 합성곱과 유사한 하이퍼파라미터 및 훈련 가능한 파라미터로 정의되는 국소 아핀 연산자다. 예를 들어 1D의 경우 입력의 모든 <i>D</i> × 1 부분 텐서에 아핀 사상 <i>ψ</i>(·; <i>w</i>) : ℝ<sup><i>D</i>×1</sup> → ℝ<sup><i>D</i>′×<i>K</i></sup>를 적용하고 이동된 결과 <i>D</i>′ × <i>K</i> 텐서들을 합산해 출력을 계산한다. 이러한 연산자는 신호의 크기를 키우며 직관적으로"
+  },
+  {
+    "id": "p71-b3",
+    "page": 71,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "71",
+    "target": ""
+  },
+  {
+    "id": "p72-b0",
+    "page": 72,
+    "bbox": [
+      8.24,
+      16.18,
+      219.65,
+      40.64
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "sis process (see Figure 4.1, right, and Figure 4.2, right).",
+    "target": "합성(synthesis) 과정으로 이해할 수 있다(그림 4.1 오른쪽 및 그림 4.2 오른쪽 참조)."
+  },
+  {
+    "id": "p72-b1",
+    "page": 72,
+    "bbox": [
+      7.86,
+      52.67,
+      220.3,
+      226.17
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A series of convolutional layers is the usual architecture for mapping a large-dimension signal, such as an image or a sound sample, to a lowdimension tensor. This can be used, for instance, to get class scores for classification or a compressed representation. Transposed convolution layers are used the opposite way to build a largedimension signal from a compressed representation, either to assess that the compressed representation contains enough information to reconstruct the signal or for synthesis, as it is easier to learn a density model over a low-dimension representation. We will revisit this in § 5.2.",
+    "target": "일련의 합성곱 층은 이미지나 음성 샘플 같은 고차원 신호를 저차원 텐서로 사상하는 표준 아키텍처다. 이는 예를 들어 분류를 위한 클래스 점수나 압축된 표현을 얻는 데 사용된다. 전치 합성곱 층은 반대로 압축된 표현으로부터 고차원 신호를 구성하는 데 쓰이며, 압축 표현이 신호를 복원할 충분한 정보를 담고 있는지 평가하거나 저차원 표현 위에서 밀도 모델을 학습하기가 더 쉬우므로 합성 용도로 활용된다. 이에 대해서는 § 5.2에서 다시 다룬다."
+  },
+  {
+    "id": "p72-b2",
+    "page": 72,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "72",
+    "target": ""
+  },
+  {
+    "id": "p73-b0",
+    "page": 73,
+    "bbox": [
+      8.24,
+      14.2,
+      152.52,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.3 Activation functions",
+    "target": "4.3 활성화 함수"
+  },
+  {
+    "id": "p73-b1",
+    "page": 73,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      145.64
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "If a network were combining only linear components, it would itself be a linear operator, so it is essential to have non non -lin ear op op erer erations tions . These are implemented in particular with ac acac tititititititititititiva tion func func tions , which are layers that transform each component of the input tensor individually through a mapping, resulting in a tensor of the same shape.",
+    "target": "신경망이 선형 구성 요소만 결합한다면 그 자체로 선형 연산자에 불과하므로 <u>비선형 연산(non-linear operation)</u>이 필수적이다. 이는 특히 <u>활성화 함수(activation function)</u>로 구현되는데, 입력 텐서의 각 성분을 개별적으로 사상해 동일한 형상의 텐서를 출력하는 층이다."
+  },
+  {
+    "id": "p73-b2",
+    "page": 73,
+    "bbox": [
+      7.91,
+      157.68,
+      220.29,
+      222.78
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "There are many different activation functions, but the most used is the Rec tititititititititititified Lin ear Unit (ReLU ) [Glorot et al., 2011], which sets negative values to zero and keeps positive values unchanged (see Figure 4.5, top right):",
+    "target": "다양한 활성화 함수가 있지만 가장 널리 쓰이는 것은 <u>정류 선형 유닛(Rectified Linear Unit, ReLU)</u> [Glorot et al., 2011]으로, 음수 값은 0으로 만들고 양수 값은 그대로 유지한다(그림 4.5 오른쪽 위 참조):"
+  },
+  {
+    "id": "p73-b3",
+    "page": 73,
+    "bbox": [
+      54.73,
+      245.68,
+      98.26,
+      256.59
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu(x) =",
+    "target": ""
+  },
+  {
+    "id": "p73-b4",
+    "page": 73,
+    "bbox": [
+      100.39,
+      234.87,
+      109.18,
+      245.78
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "(",
+    "target": ""
+  },
+  {
+    "id": "p73-b5",
+    "page": 73,
+    "bbox": [
+      112.68,
+      237.2,
+      162.83,
+      248.31
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "0 if x < 0,",
+    "target": ""
+  },
+  {
+    "id": "p73-b6",
+    "page": 73,
+    "bbox": [
+      111.9,
+      253.73,
+      170.77,
+      264.84
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "x otherwise.",
+    "target": ""
+  },
+  {
+    "id": "p73-b7",
+    "page": 73,
+    "bbox": [
+      8.24,
+      287.96,
+      220.29,
+      393.71
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Given that the core training strategy of deeplearning relies on the gradient, it may seem problematic to have a mapping that is not differentiable at zero and constant on half the real line. However, the main property gradient descent requires is that the gradient is informative on average. Parameter initialization and data normalization make half of the activations positive",
+    "target": "딥러닝의 핵심 훈련 전략이 기울기에 의존한다는 점을 고려하면, 0에서 미분 불가능하고 실수선의 절반에서 상수인 사상을 쓰는 것이 문제가 될 것처럼 보일 수 있다. 그러나 경사 하강법이 요구하는 핵심 성질은 기울기가 평균적으로 유용한 정보를 제공하는 것이다. 파라미터 초기화와 데이터 정규화 덕분에 훈련 시작 시 활성화의 절반이 양수가 되어"
+  },
+  {
+    "id": "p73-b8",
+    "page": 73,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "73",
+    "target": ""
+  },
+  {
+    "id": "p74-b0",
+    "page": 74,
+    "bbox": [
+      50.19,
+      86.33,
+      177.15,
+      96.29
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Tanh ReLU",
+    "target": ""
+  },
+  {
+    "id": "p74-b1",
+    "page": 74,
+    "bbox": [
+      36.66,
+      178.45,
+      178.32,
+      188.5
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Leaky ReLU GELU",
+    "target": ""
+  },
+  {
+    "id": "p74-b2",
+    "page": 74,
+    "bbox": [
+      49.73,
+      202.78,
+      176.96,
+      213.26
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 4.5: Activation functions.",
+    "target": "그림 4.5: 활성화 함수."
+  },
+  {
+    "id": "p74-b3",
+    "page": 74,
+    "bbox": [
+      7.84,
+      236.49,
+      218.45,
+      260.95
+    ],
+    "font_size": 10.81,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "when the training starts, ensuring that this is the case.",
+    "target": "이 조건이 충족된다."
+  },
+  {
+    "id": "p74-b4",
+    "page": 74,
+    "bbox": [
+      7.91,
+      272.98,
+      220.3,
+      338.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Before the generalization of ReLU, the standard activation function was the hy hy per bolic tan tan gent (Tanh , see Figure 4.5, top left) which saturates exponentially fast on both the negative and positive sides, aggravating the vanishing gradient.",
+    "target": "ReLU가 보편화되기 전 표준 활성화 함수는 <u>쌍곡탄젠트(hyperbolic tangent, Tanh</u>, 그림 4.5 왼쪽 위 참조)였으나, 음수와 양수 양쪽에서 지수적으로 빠르게 포화되어 기울기 소실을 악화시켰다."
+  },
+  {
+    "id": "p74-b5",
+    "page": 74,
+    "bbox": [
+      8.24,
+      350.12,
+      220.29,
+      401.68
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Other popular activation functions follow the same idea of keeping positive values unchanged and squashing the negative values. Leaky Leaky ReLU ReLU [Maas et al., 2013] applies a small positive multi-",
+    "target": "다른 인기 있는 활성화 함수들도 양수 값은 유지하고 음수 값을 압축하는 동일한 아이디어를 따른다. <u>Leaky ReLU</u> [Maas et al., 2013]는 음수 값에 작은 양의"
+  },
+  {
+    "id": "p74-b6",
+    "page": 74,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "74",
+    "target": ""
+  },
+  {
+    "id": "p75-b0",
+    "page": 75,
+    "bbox": [
+      7.99,
+      16.18,
+      218.46,
+      40.64
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "plying factor to the negative values (see Figure 4.5, bottom left):",
+    "target": "곱셈 인자를 적용한다(그림 4.5 왼쪽 아래 참조):"
+  },
+  {
+    "id": "p75-b1",
+    "page": 75,
+    "bbox": [
+      40.25,
+      63.18,
+      109.7,
+      74.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "leakyrelu(x) =",
+    "target": ""
+  },
+  {
+    "id": "p75-b2",
+    "page": 75,
+    "bbox": [
+      111.82,
+      52.37,
+      120.61,
+      63.28
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "(",
+    "target": ""
+  },
+  {
+    "id": "p75-b3",
+    "page": 75,
+    "bbox": [
+      123.33,
+      54.69,
+      174.58,
+      65.8
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ax if x < 0,",
+    "target": ""
+  },
+  {
+    "id": "p75-b4",
+    "page": 75,
+    "bbox": [
+      129.1,
+      71.23,
+      185.24,
+      82.34
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "x otherwise.",
+    "target": ""
+  },
+  {
+    "id": "p75-b5",
+    "page": 75,
+    "bbox": [
+      7.86,
+      96.27,
+      220.3,
+      134.27
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "And GELU GELU [Hendrycks and Gimpel, 2016] is defined using the cumulative distribution function of the Gaussian distribution, that is:",
+    "target": "그리고 <u>GELU</u> [Hendrycks and Gimpel, 2016]는 가우시안 분포의 누적 분포 함수를 이용해 다음과 같이 정의된다:"
+  },
+  {
+    "id": "p75-b6",
+    "page": 75,
+    "bbox": [
+      63.19,
+      147.93,
+      163.5,
+      158.98
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "gelu(x) = xP(Z ≤x),",
+    "target": ""
+  },
+  {
+    "id": "p75-b7",
+    "page": 75,
+    "bbox": [
+      7.84,
+      172.38,
+      218.45,
+      196.84
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "where Z ∼𝒩(0,1). It roughly behaves like a smooth ReLU (see Figure 4.5, bottom right).",
+    "target": "여기서 <i>Z</i> ∼ 𝒩(0, 1)이다. 이는 대략 매끄러운 ReLU처럼 동작한다(그림 4.5 오른쪽 아래 참조)."
+  },
+  {
+    "id": "p75-b8",
+    "page": 75,
+    "bbox": [
+      7.91,
+      208.87,
+      220.3,
+      246.88
+    ],
+    "font_size": 10.99,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The choice of an activation function, in particular among the variants of ReLU, is generally driven by empirical performance.",
+    "target": "활성화 함수의 선택, 특히 ReLU 변형들 사이의 선택은 일반적으로 경험적 성능에 따라 결정된다."
+  },
+  {
+    "id": "p75-b9",
+    "page": 75,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "75",
+    "target": ""
+  },
+  {
+    "id": "p76-b0",
+    "page": 76,
+    "bbox": [
+      8.24,
+      14.2,
+      81.52,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.4 Pooling",
+    "target": "4.4 풀링"
+  },
+  {
+    "id": "p76-b1",
+    "page": 76,
+    "bbox": [
+      7.86,
+      39.89,
+      218.73,
+      132.09
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A classical strategy to reduce the signal size is to use a pool pool ing ing operation that combines multiple activations into one that ideally summarizes the information. The most standard operation of this class is the max max pool pool ing layer, which, similarly to convolution, can operate in 1D and 2D and is defined by a ker ker nel size size size.",
+    "target": "신호 크기를 줄이는 고전적 전략은 여러 활성화를 하나로 결합해 정보를 이상적으로 요약하는 <u>풀링(pooling)</u> 연산을 사용하는 것이다. 이 부류에서 가장 표준적인 연산은 <u>최대 풀링(max pooling)</u> 층으로, 합성곱과 마찬가지로 1D 및 2D에서 동작하며 <u>커널 크기(kernel size)</u>로 정의된다."
+  },
+  {
+    "id": "p76-b2",
+    "page": 76,
+    "bbox": [
+      7.69,
+      144.13,
+      220.29,
+      304.08
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "In its standard form, this layer computes the maximum activation per channel, over nonoverlapping sub-tensors of spatial size equal to the kernel size. These values are stored in a result tensor with the same number of channels as the input, and whose spatial size is divided by the kernel size. As with the convolution, this operator has three hy hy per -pa ram eters ters : padding , stride , and didi dilalalalalalalala lalalation , with the stride being equal to the kernel size by default. A smaller stride results in a larger resulting tensor, following the same formula as for convolutions (see § 4.2).",
+    "target": "표준 형태에서 이 층은 커널 크기와 같은 공간 크기를 갖는 겹치지 않는 부분 텐서들 위에서 채널별 최대 활성화를 계산한다. 이 값들은 입력과 채널 수는 같고 공간 크기가 커널 크기로 나뉜 결과 텐서에 저장된다. 합성곱과 마찬가지로 이 연산자도 <u>패딩(padding)</u>, <u>스트라이드(stride)</u>, <u>팽창(dilation)</u>이라는 세 가지 <u>하이퍼파라미터</u>를 가지며, 스트라이드의 기본값은 커널 크기와 같다. 스트라이드가 작을수록 결과 텐서가 커지며, 합성곱과 동일한 공식을 따른다(§ 4.2 참조)."
+  },
+  {
+    "id": "p76-b3",
+    "page": 76,
+    "bbox": [
+      7.91,
+      316.11,
+      220.3,
+      394.76
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The max operation can be intuitively interpreted as a logical disjunction: when it follows a series of con con vo lulu lutional lay lay ers that compute local scores for the presence of parts, it encodes that at least one instance of a part is present. It loses precise location, making it inin invari ant to local de-",
+    "target": "최댓값 연산은 직관적으로 논리합(logical disjunction)으로 해석할 수 있다. 부품의 존재 여부에 대한 국소 점수를 계산하는 일련의 <u>합성곱 층</u> 뒤에 놓이면, 해당 부품의 인스턴스가 적어도 하나 존재함을 인코딩한다. 정확한 위치 정보는 잃어버리므로 국소 변형에 대해"
+  },
+  {
+    "id": "p76-b4",
+    "page": 76,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "76",
+    "target": ""
+  },
+  {
+    "id": "p77-b0",
+    "page": 77,
+    "bbox": [
+      94.88,
+      219.68,
+      100.23,
+      228.65
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p77-b1",
+    "page": 77,
+    "bbox": [
+      71.29,
+      259.36,
+      78.9,
+      268.33
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p77-b2",
+    "page": 77,
+    "bbox": [
+      128.61,
+      239.38,
+      145.76,
+      248.35
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "max",
+    "target": ""
+  },
+  {
+    "id": "p77-b3",
+    "page": 77,
+    "bbox": [
+      94.88,
+      134.64,
+      100.23,
+      143.61
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p77-b4",
+    "page": 77,
+    "bbox": [
+      71.29,
+      174.33,
+      78.9,
+      183.29
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p77-b5",
+    "page": 77,
+    "bbox": [
+      106.99,
+      154.35,
+      124.14,
+      163.31
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "max",
+    "target": ""
+  },
+  {
+    "id": "p77-b6",
+    "page": 77,
+    "bbox": [
+      94.88,
+      66.61,
+      100.23,
+      75.58
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p77-b7",
+    "page": 77,
+    "bbox": [
+      71.29,
+      106.3,
+      78.9,
+      115.26
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p77-b8",
+    "page": 77,
+    "bbox": [
+      93.74,
+      86.32,
+      110.9,
+      95.28
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "max",
+    "target": ""
+  },
+  {
+    "id": "p77-b9",
+    "page": 77,
+    "bbox": [
+      116.79,
+      193.69,
+      126.76,
+      203.65
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "...",
+    "target": ""
+  },
+  {
+    "id": "p77-b10",
+    "page": 77,
+    "bbox": [
+      90.86,
+      289.32,
+      153.51,
+      299.28
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "1D max pooling",
+    "target": "1D 최대 풀링"
+  },
+  {
+    "id": "p77-b11",
+    "page": 77,
+    "bbox": [
+      7.63,
+      309.95,
+      218.45,
+      356.3
+    ],
+    "font_size": 9.94,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 4.6: A 1D max pooling takes as input a D×T tensor X, computes the max over non-overlapping 1× L sub-tensors (in blue) and stores the resulting values (in red) in a D×(T/L) tensor Y .",
+    "target": "그림 4.6: 1D 최대 풀링은 <i>D</i> × <i>T</i> 텐서 <i>X</i>를 입력받아 겹치지 않는 1 × <i>L</i> 부분 텐서(파란색)의 최댓값을 계산하고 결과 값(빨간색)을 <i>D</i> × (<i>T</i>/<i>L</i>) 텐서 <i>Y</i>에 저장한다."
+  },
+  {
+    "id": "p77-b12",
+    "page": 77,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "77",
+    "target": ""
+  },
+  {
+    "id": "p78-b0",
+    "page": 78,
+    "bbox": [
+      8.24,
+      16.18,
+      59.25,
+      27.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "formations.",
+    "target": "<u>불변</u>이다."
+  },
+  {
+    "id": "p78-b1",
+    "page": 78,
+    "bbox": [
+      7.86,
+      39.12,
+      219.0,
+      90.68
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A standard alternative is the av erer erage pool ing layer that computes the average instead of the maximum over the sub-tensors. This is a linear operation, whereas max pooling is not.",
+    "target": "표준적인 대안은 부분 텐서 위에서 최댓값 대신 평균을 계산하는 <u>평균 풀링(average pooling)</u> 층이다. 최대 풀링과 달리 이는 선형 연산이다."
+  },
+  {
+    "id": "p78-b2",
+    "page": 78,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "78",
+    "target": ""
+  },
+  {
+    "id": "p79-b0",
+    "page": 79,
+    "bbox": [
+      8.24,
+      14.2,
+      86.25,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.5 Dropout",
+    "target": "4.5 드롭아웃"
+  },
+  {
+    "id": "p79-b1",
+    "page": 79,
+    "bbox": [
+      8.24,
+      39.89,
+      220.29,
+      77.9
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Some layers have been designed to explicitly facilitate training or improve the learned representations.",
+    "target": "일부 층은 훈련을 명시적으로 돕거나 학습된 표현을 개선하기 위해 설계되었다."
+  },
+  {
+    "id": "p79-b2",
+    "page": 79,
+    "bbox": [
+      7.69,
+      89.93,
+      220.3,
+      155.04
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "One of the main contributions of that sort was dropout [Srivastava et al., 2014]. Such a layer has no trainable parameters, but one hyper-parameter, p, and takes as input a tensor of arbitrary shape.",
+    "target": "그러한 종류의 주요 기여 중 하나가 <u>드롭아웃(dropout)</u> [Srivastava et al., 2014]이다. 이 층은 훈련 가능한 파라미터는 없지만 하나의 하이퍼파라미터 <i>p</i>를 가지며, 임의 형상의 텐서를 입력으로 받는다."
+  },
+  {
+    "id": "p79-b3",
+    "page": 79,
+    "bbox": [
+      8.24,
+      167.07,
+      220.29,
+      259.27
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "It is usually switched off during testing, in which case its output is equal to its input. When it is active, it has a probability p of setting to zero each activation of the input tensor independently, and it re-scales all the activations by a factor of 1 1−p to maintain the expected value unchanged (see Figure 4.7).",
+    "target": "대개 테스트 시에는 비활성화되며 이 경우 출력은 입력과 같다. 활성화되어 있을 때는 입력 텐서의 각 활성화를 독립적으로 확률 <i>p</i>로 0으로 만들고, 기댓값을 유지하기 위해 모든 활성화를 1/(1−<i>p</i>)배로 재조정한다(그림 4.7 참조)."
+  },
+  {
+    "id": "p79-b4",
+    "page": 79,
+    "bbox": [
+      7.91,
+      271.3,
+      220.29,
+      377.06
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The motivation behind dropout is to favor meaningful individual activation and discourage group representation. Since the probability that a group of k activations remains intact through a dropout layer is (1−p)k, joint representations become unreliable, making the training procedure avoid them. It can also be seen as a noise injection that makes the training more robust.",
+    "target": "드롭아웃의 동기는 개별 활성화가 유의미해지도록 장려하고 집단 표현을 억제하는 것이다. <i>k</i>개의 활성화 집단이 드롭아웃 층을 온전히 통과할 확률은 (1−<i>p</i>)<sup><i>k</i></sup>이므로, 결합 표현이 불안정해져 훈련 과정이 이를 피하게 된다. 이는 훈련을 더 강건하게 만드는 잡음 주입으로도 볼 수 있다."
+  },
+  {
+    "id": "p79-b5",
+    "page": 79,
+    "bbox": [
+      7.72,
+      389.09,
+      218.46,
+      400.0
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "When dealing with images and 2D tensors, the",
+    "target": "이미지와 2D 텐서를 다룰 때는 신호의"
+  },
+  {
+    "id": "p79-b6",
+    "page": 79,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "79",
+    "target": ""
+  },
+  {
+    "id": "p80-b0",
+    "page": 80,
+    "bbox": [
+      38.71,
+      61.07,
+      41.25,
+      88.67
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 1 1 1 1",
+    "target": ""
+  },
+  {
+    "id": "p80-b1",
+    "page": 80,
+    "bbox": [
+      44.38,
+      61.07,
+      46.92,
+      88.67
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 1 1 1 1",
+    "target": ""
+  },
+  {
+    "id": "p80-b2",
+    "page": 80,
+    "bbox": [
+      50.05,
+      61.07,
+      52.59,
+      88.67
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 1 1 1 1",
+    "target": ""
+  },
+  {
+    "id": "p80-b3",
+    "page": 80,
+    "bbox": [
+      55.72,
+      61.07,
+      58.26,
+      88.67
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 1 1 1 1",
+    "target": ""
+  },
+  {
+    "id": "p80-b4",
+    "page": 80,
+    "bbox": [
+      61.39,
+      61.07,
+      63.92,
+      88.67
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 1 1 1 1",
+    "target": ""
+  },
+  {
+    "id": "p80-b5",
+    "page": 80,
+    "bbox": [
+      67.06,
+      61.07,
+      69.59,
+      88.67
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 1 1 1 1",
+    "target": ""
+  },
+  {
+    "id": "p80-b6",
+    "page": 80,
+    "bbox": [
+      72.73,
+      61.07,
+      75.26,
+      88.67
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 1 1 1 1",
+    "target": ""
+  },
+  {
+    "id": "p80-b7",
+    "page": 80,
+    "bbox": [
+      78.4,
+      61.07,
+      80.93,
+      88.67
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 1 1 1 1",
+    "target": ""
+  },
+  {
+    "id": "p80-b8",
+    "page": 80,
+    "bbox": [
+      84.07,
+      61.07,
+      86.6,
+      88.67
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 1 1 1 1",
+    "target": ""
+  },
+  {
+    "id": "p80-b9",
+    "page": 80,
+    "bbox": [
+      44.38,
+      61.07,
+      92.27,
+      88.67
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 1 1 1 1 0 0",
+    "target": ""
+  },
+  {
+    "id": "p80-b10",
+    "page": 80,
+    "bbox": [
+      38.71,
+      83.74,
+      41.25,
+      88.67
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "0",
+    "target": ""
+  },
+  {
+    "id": "p80-b11",
+    "page": 80,
+    "bbox": [
+      38.71,
+      61.07,
+      92.27,
+      66.0
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "0 0",
+    "target": ""
+  },
+  {
+    "id": "p80-b12",
+    "page": 80,
+    "bbox": [
+      50.05,
+      66.74,
+      86.6,
+      83.01
+    ],
+    "font_size": 4.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "0 0 0 0",
+    "target": ""
+  },
+  {
+    "id": "p80-b13",
+    "page": 80,
+    "bbox": [
+      25.4,
+      67.99,
+      116.05,
+      88.67
+    ],
+    "font_size": 6.46,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "0 0 × × 1 1−p",
+    "target": ""
+  },
+  {
+    "id": "p80-b14",
+    "page": 80,
+    "bbox": [
+      54.73,
+      142.9,
+      186.56,
+      152.86
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Train Test",
+    "target": ""
+  },
+  {
+    "id": "p80-b15",
+    "page": 80,
+    "bbox": [
+      21.18,
+      25.37,
+      26.53,
+      34.34
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p80-b16",
+    "page": 80,
+    "bbox": [
+      20.26,
+      116.08,
+      27.88,
+      125.05
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p80-b17",
+    "page": 80,
+    "bbox": [
+      134.56,
+      25.37,
+      139.92,
+      34.34
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p80-b18",
+    "page": 80,
+    "bbox": [
+      133.65,
+      116.08,
+      141.26,
+      125.05
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p80-b19",
+    "page": 80,
+    "bbox": [
+      8.24,
+      157.59,
+      219.45,
+      215.88
+    ],
+    "font_size": 9.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 4.7: Dropout can process a tensor of arbitrary shape. During training (left), it sets activations at random to zero with probability p and applies a multiplying factor to keep the expected values unchanged. During test (right), it keeps all the activations unchanged.",
+    "target": "그림 4.7: 드롭아웃은 임의 형상의 텐서를 처리할 수 있다. 훈련 중(왼쪽)에는 확률 <i>p</i>로 활성화를 무작위로 0으로 만들고 기댓값을 유지하기 위해 곱셈 인자를 적용한다. 테스트 중(오른쪽)에는 모든 활성화를 그대로 유지한다."
+  },
+  {
+    "id": "p80-b20",
+    "page": 80,
+    "bbox": [
+      8.24,
+      239.12,
+      220.3,
+      317.78
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "short-term correlation of the signals and the resulting redundancy negate the effect of dropout, since activations set to zero can be inferred from their neighbors. Hence, dropout for 2D tensors sets entire channels to zero instead of individual activations (see Figure 4.8).",
+    "target": "단거리 상관관계와 그로 인한 중복성 때문에 0으로 만든 활성화를 이웃으로부터 추론할 수 있어 드롭아웃 효과가 상쇄된다. 따라서 2D 텐서용 드롭아웃은 개별 활성화 대신 채널 전체를 0으로 만든다(그림 4.8 참조)."
+  },
+  {
+    "id": "p80-b21",
+    "page": 80,
+    "bbox": [
+      7.86,
+      329.81,
+      218.73,
+      394.92
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Although dropout is generally used to improve training and is inactive during inference, it can be used in certain setups as a randomization strategy, for instance, to estimate empirically confidence scores [Gal and Ghahramani, 2015].",
+    "target": "드롭아웃은 일반적으로 훈련 개선에 쓰이고 추론 시에는 비활성화되지만, 특정 설정에서는 신뢰도 점수를 경험적으로 추정하는 등 무작위화 전략으로 사용되기도 한다 [Gal and Ghahramani, 2015]."
+  },
+  {
+    "id": "p80-b22",
+    "page": 80,
+    "bbox": [
+      109.17,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "80",
+    "target": ""
+  },
+  {
+    "id": "p81-b0",
+    "page": 81,
+    "bbox": [
+      22.33,
+      119.43,
+      29.31,
+      128.39
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "B",
+    "target": ""
+  },
+  {
+    "id": "p81-b1",
+    "page": 81,
+    "bbox": [
+      18.22,
+      82.35,
+      77.64,
+      101.32
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "D H,W",
+    "target": ""
+  },
+  {
+    "id": "p81-b2",
+    "page": 81,
+    "bbox": [
+      31.78,
+      158.67,
+      114.37,
+      171.36
+    ],
+    "font_size": 5.87,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 1 0 1 0 0 1 × × 1 1−p",
+    "target": ""
+  },
+  {
+    "id": "p81-b3",
+    "page": 81,
+    "bbox": [
+      56.58,
+      231.24,
+      167.03,
+      241.2
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Train Test",
+    "target": ""
+  },
+  {
+    "id": "p81-b4",
+    "page": 81,
+    "bbox": [
+      8.24,
+      249.57,
+      219.44,
+      319.82
+    ],
+    "font_size": 9.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 4.8: 2D signals such as images generally exhibit strong short-term correlation and individual activations can be inferred from their neighbors. This redundancy nullifies the effect of the standard unstructured dropout, so the usual dropout layer for 2D tensors drops entire channels instead of individual values.",
+    "target": "그림 4.8: 이미지 같은 2D 신호는 대개 강한 단거리 상관관계를 보이며 개별 활성화를 이웃으로부터 추론할 수 있다. 이러한 중복성은 표준 비구조적 드롭아웃의 효과를 상쇄하므로, 2D 텐서용 드롭아웃 층은 개별 값 대신 채널 전체를 제거한다."
+  },
+  {
+    "id": "p81-b5",
+    "page": 81,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "81",
+    "target": ""
+  },
+  {
+    "id": "p82-b0",
+    "page": 82,
+    "bbox": [
+      8.24,
+      14.2,
+      145.95,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.6 Normalizing layers",
+    "target": "4.6 정규화 층"
+  },
+  {
+    "id": "p82-b1",
+    "page": 82,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      91.45
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "An important class of operators to facilitate the training of deep architectures are the nor nor mal izizizizizizizizizizizing lay lay ers , which force the empirical mean and variance of groups of activations.",
+    "target": "심층 아키텍처의 훈련을 돕는 중요한 연산자 부류가 <u>정규화 층(normalizing layer)</u>으로, 활성화 그룹의 경험적 평균과 분산을 강제로 맞춘다."
+  },
+  {
+    "id": "p82-b2",
+    "page": 82,
+    "bbox": [
+      7.69,
+      103.48,
+      220.29,
+      183.82
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The main layer in that family is batch batch nor nor mal iza tion [Ioffe and Szegedy, 2015], which is the only standard layer to process batches instead of individual samples. It is parameterized by a hyper-parameter D and two series of trainable scalar parameters β1,...,βD and γ1,...,γD.",
+    "target": "이 계열의 대표적 층은 <u>배치 정규화(batch normalization)</u> [Ioffe and Szegedy, 2015]로, 개별 샘플 대신 배치를 처리하는 유일한 표준 층이다. 이는 하이퍼파라미터 <i>D</i>와 훈련 가능한 두 스칼라 파라미터 열 <i>β</i><sub>1</sub>, ..., <i>β</i><sub><i>D</i></sub> 및 <i>γ</i><sub>1</sub>, ..., <i>γ</i><sub><i>D</i></sub>로 파라미터화된다."
+  },
+  {
+    "id": "p82-b3",
+    "page": 82,
+    "bbox": [
+      8.24,
+      194.17,
+      220.29,
+      245.72
+    ],
+    "font_size": 10.79,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Given a batch of B samples x1,...,xB of dimension D, it first computes for each of the D components an empirical mean ˆmd and variance ˆvd across the batch:",
+    "target": "<i>D</i>차원 샘플 <i>B</i>개의 배치 <i>x</i><sub>1</sub>, ..., <i>x</i><sub><i>B</i></sub>가 주어지면, 먼저 <i>D</i>개 각 성분에 대해 배치 전체의 경험적 평균 <i>m̂</i><sub><i>d</i></sub>와 분산 <i>v̂</i><sub><i>d</i></sub>를 계산한다:"
+  },
+  {
+    "id": "p82-b4",
+    "page": 82,
+    "bbox": [
+      56.5,
+      259.89,
+      91.99,
+      279.96
+    ],
+    "font_size": 10.32,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ˆmd = 1",
+    "target": ""
+  },
+  {
+    "id": "p82-b5",
+    "page": 82,
+    "bbox": [
+      84.85,
+      274.75,
+      93.13,
+      285.66
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "B",
+    "target": ""
+  },
+  {
+    "id": "p82-b6",
+    "page": 82,
+    "bbox": [
+      95.78,
+      255.93,
+      111.53,
+      275.66
+    ],
+    "font_size": 9.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "B X",
+    "target": ""
+  },
+  {
+    "id": "p82-b7",
+    "page": 82,
+    "bbox": [
+      96.44,
+      282.92,
+      110.88,
+      290.89
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "b=1",
+    "target": ""
+  },
+  {
+    "id": "p82-b8",
+    "page": 82,
+    "bbox": [
+      112.45,
+      267.27,
+      129.02,
+      279.31
+    ],
+    "font_size": 8.7,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "xb,d",
+    "target": ""
+  },
+  {
+    "id": "p82-b9",
+    "page": 82,
+    "bbox": [
+      60.79,
+      298.49,
+      91.99,
+      318.56
+    ],
+    "font_size": 10.32,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ˆvd = 1",
+    "target": ""
+  },
+  {
+    "id": "p82-b10",
+    "page": 82,
+    "bbox": [
+      84.85,
+      313.35,
+      93.13,
+      324.26
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "B",
+    "target": ""
+  },
+  {
+    "id": "p82-b11",
+    "page": 82,
+    "bbox": [
+      95.78,
+      294.53,
+      111.53,
+      314.26
+    ],
+    "font_size": 9.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "B X",
+    "target": ""
+  },
+  {
+    "id": "p82-b12",
+    "page": 82,
+    "bbox": [
+      96.44,
+      321.52,
+      110.88,
+      329.49
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "b=1",
+    "target": ""
+  },
+  {
+    "id": "p82-b13",
+    "page": 82,
+    "bbox": [
+      111.54,
+      303.14,
+      170.2,
+      318.42
+    ],
+    "font_size": 9.68,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "(xb,d −ˆmd)2,",
+    "target": ""
+  },
+  {
+    "id": "p82-b14",
+    "page": 82,
+    "bbox": [
+      8.24,
+      339.56,
+      220.3,
+      392.9
+    ],
+    "font_size": 10.79,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "from which it computes for every component xb,d a normalized value zb,d, with empirical mean 0 and variance 1, and from it the final result value yb,d with mean βd and standard de-",
+    "target": "이를 통해 모든 성분 <i>x</i><sub><i>b</i>,<i>d</i></sub>에 대해 경험적 평균이 0이고 분산이 1인 정규화 값 <i>z</i><sub><i>b</i>,<i>d</i></sub>를 구하고, 여기서 평균이 <i>β</i><sub><i>d</i></sub>이고 표준편차가 <i>γ</i><sub><i>d</i></sub>인 최종 결과 값 <i>y</i><sub><i>b</i>,<i>d</i></sub>를 계산한다:"
+  },
+  {
+    "id": "p82-b15",
+    "page": 82,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "82",
+    "target": ""
+  },
+  {
+    "id": "p83-b0",
+    "page": 83,
+    "bbox": [
+      19.06,
+      48.75,
+      26.04,
+      57.72
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "B",
+    "target": ""
+  },
+  {
+    "id": "p83-b1",
+    "page": 83,
+    "bbox": [
+      14.95,
+      11.68,
+      74.37,
+      30.65
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "D H,W",
+    "target": ""
+  },
+  {
+    "id": "p83-b2",
+    "page": 83,
+    "bbox": [
+      30.59,
+      200.67,
+      97.57,
+      217.93
+    ],
+    "font_size": 8.57,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "(· −ˆmd)/√ˆvd +ϵ",
+    "target": ""
+  },
+  {
+    "id": "p83-b3",
+    "page": 83,
+    "bbox": [
+      48.11,
+      81.05,
+      79.55,
+      91.07
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "γd · +βd",
+    "target": ""
+  },
+  {
+    "id": "p83-b4",
+    "page": 83,
+    "bbox": [
+      130.25,
+      200.67,
+      196.1,
+      217.93
+    ],
+    "font_size": 8.57,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "(· −ˆmb)/√ˆvb +ϵ",
+    "target": ""
+  },
+  {
+    "id": "p83-b5",
+    "page": 83,
+    "bbox": [
+      132.82,
+      80.8,
+      192.86,
+      90.83
+    ],
+    "font_size": 6.83,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "γd,h,w · +βd,h,w",
+    "target": ""
+  },
+  {
+    "id": "p83-b6",
+    "page": 83,
+    "bbox": [
+      42.74,
+      275.75,
+      183.66,
+      285.71
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "batchnorm layernorm",
+    "target": ""
+  },
+  {
+    "id": "p83-b7",
+    "page": 83,
+    "bbox": [
+      7.63,
+      296.33,
+      219.44,
+      354.63
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 4.9: Batch normalization (left) normalizes in mean and variance each group of activations for a given d, and scales/shifts that same group of activations with learned parameters for each d. Layer normalization (right) normalizes each group of activations for a cer-",
+    "target": "그림 4.9: 배치 정규화(왼쪽)는 주어진 <i>d</i>에 대해 각 활성화 그룹을 평균과 분산으로 정규화하고, 각 <i>d</i>마다 학습된 파라미터로 해당 그룹의 크기와 이동을 조정한다. 층 정규화(오른쪽)는 주어진 <i>b</i>에 대해 각 활성화 그룹을 정규화하고,"
+  },
+  {
+    "id": "p83-b8",
+    "page": 83,
+    "bbox": [
+      8.24,
+      356.29,
+      218.45,
+      390.49
+    ],
+    "font_size": 9.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "tain b, and scales/shifts each group of activations for a given d,h,w with learned parameters indexed by the same.",
+    "target": "주어진 <i>d</i>, <i>h</i>, <i>w</i>에 대해 동일한 인덱스의 학습된 파라미터로 각 활성화 그룹의 크기와 이동을 조정한다."
+  },
+  {
+    "id": "p83-b9",
+    "page": 83,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "83",
+    "target": ""
+  },
+  {
+    "id": "p84-b0",
+    "page": 84,
+    "bbox": [
+      7.97,
+      16.18,
+      54.95,
+      28.43
+    ],
+    "font_size": 10.62,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "viation γd:",
+    "target": ""
+  },
+  {
+    "id": "p84-b1",
+    "page": 84,
+    "bbox": [
+      60.55,
+      37.89,
+      166.14,
+      81.92
+    ],
+    "font_size": 9.64,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "∀b, zb,d = xb,d −ˆmd √ˆvd +ϵ yb,d = γdzb,d +βd.",
+    "target": ""
+  },
+  {
+    "id": "p84-b2",
+    "page": 84,
+    "bbox": [
+      8.24,
+      102.93,
+      218.65,
+      195.13
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Because this normalization is defined across a batch, it is done only during training. During testing, the layer transforms individual samples according to the ˆmds and ˆvds estimated with a moving average over the full training set, which boils down to a fixed affine transformation per component.",
+    "target": "이 정규화는 배치 단위로 정의되므로 훈련 중에만 수행된다. 테스트 중에는 전체 훈련 집합에 대한 이동 평균으로 추정한 <i>m̂</i><sub><i>d</i></sub>와 <i>v̂</i><sub><i>d</i></sub>에 따라 개별 샘플을 변환하며, 이는 성분별 고정 아핀 변환으로 귀결된다."
+  },
+  {
+    "id": "p84-b3",
+    "page": 84,
+    "bbox": [
+      7.91,
+      207.16,
+      220.29,
+      326.47
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The motivation behind batch normalization was to prevent a change in scaling in an early layer of the network during training from impacting all the layers that follow, which then have to adapt their trainable parameters accordingly. Although the actual mode of action may be more complicated than this initial motivation, this layer considerably facilitates the training of deep models.",
+    "target": "배치 정규화의 동기는 훈련 중 신경망 초기 층의 스케일 변화가 뒤따르는 모든 층에 영향을 미쳐 후속 층들이 파라미터를 계속 재적응해야 하는 현상을 막는 것이었다. 실제 작동 원리는 초기 동기보다 더 복잡할 수 있으나, 이 층은 심층 모델의 훈련을 크게 용이하게 한다."
+  },
+  {
+    "id": "p84-b4",
+    "page": 84,
+    "bbox": [
+      8.24,
+      338.5,
+      220.29,
+      403.81
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "In the case of 2D tensors, to follow the principle of convolutional layers of processing all locations similarly, the normalization is done per-channel across all 2D positions, and β and γ remain vectors of dimension D so that the",
+    "target": "2D 텐서의 경우 모든 위치를 동일하게 처리하는 합성곱 층의 원칙을 따르기 위해 정규화는 모든 2D 위치에 걸쳐 채널별로 수행되며, <i>β</i>와 <i>γ</i>는 <i>D</i>차원 벡터로 유지되어"
+  },
+  {
+    "id": "p84-b5",
+    "page": 84,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "84",
+    "target": ""
+  },
+  {
+    "id": "p85-b0",
+    "page": 85,
+    "bbox": [
+      6.96,
+      16.18,
+      220.3,
+      69.07
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "scaling/shift does not depend on the 2D position. Hence, if the tensor to be processed is of shape B ×D×H ×W, the layer computes ( ˆmd,ˆvd), for d = 1,...,D from the correspond-",
+    "target": "크기 조정과 이동이 2D 위치에 의존하지 않도록 한다. 따라서 처리할 텐서의 형상이 <i>B</i> × <i>D</i> × <i>H</i> × <i>W</i>이면, 층은 <i>d</i> = 1, ..., <i>D</i>에 대해 해당하는"
+  },
+  {
+    "id": "p85-b1",
+    "page": 85,
+    "bbox": [
+      8.24,
+      70.38,
+      219.66,
+      110.16
+    ],
+    "font_size": 10.82,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "ing B ×H ×W slice, normalizes it accordingly, and finally scales and shifts its components with the trainable parameters βd and γd.",
+    "target": "<i>B</i> × <i>H</i> × <i>W</i> 슬라이스에서 (<i>m̂</i><sub><i>d</i></sub>, <i>v̂</i><sub><i>d</i></sub>)를 계산해 정규화하고, 마지막으로 훈련 가능한 파라미터 <i>β</i><sub><i>d</i></sub>와 <i>γ</i><sub><i>d</i></sub>로 성분의 크기와 이동을 조정한다."
+  },
+  {
+    "id": "p85-b2",
+    "page": 85,
+    "bbox": [
+      8.24,
+      120.42,
+      220.29,
+      212.82
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "So, given a B ×D tensor, batch normalization normalizes it across b and scales/shifts it according to d, which can be implemented as a component-wise product by γ and a sum with β. Given a B ×D×H ×W tensor, it normalizes across b,h,w and scales/shifts according to d (see Figure 4.9, left).",
+    "target": "즉 <i>B</i> × <i>D</i> 텐서가 주어지면 배치 정규화는 <i>b</i>에 걸쳐 정규화하고 <i>d</i>에 따라 크기/이동을 조정하며, 이는 <i>γ</i>와의 성분별 곱셈과 <i>β</i>의 덧셈으로 구현된다. <i>B</i> × <i>D</i> × <i>H</i> × <i>W</i> 텐서에서는 <i>b</i>, <i>h</i>, <i>w</i>에 걸쳐 정규화하고 <i>d</i>에 따라 크기/이동을 조정한다(그림 4.9 왼쪽 참조)."
+  },
+  {
+    "id": "p85-b3",
+    "page": 85,
+    "bbox": [
+      7.91,
+      224.65,
+      220.3,
+      357.5
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "This can be generalized depending on these dimensions. For instance, layer layer nor nor mal iza tion [Ba et al., 2016] computes moments and normalizes across all components of individual samples, and scales and shifts components individually (see Figure 4.9, right). So, given a B ×D tensor, it normalizes across d and scales/shifts also according to the same. Given a B ×D×H ×W tensor, it normalizes it across d,h,w and scales/shifts according to the same.",
+    "target": "이는 차원에 따라 일반화할 수 있다. 예를 들어 <u>층 정규화(layer normalization)</u> [Ba et al., 2016]는 개별 샘플의 모든 성분에 걸쳐 모멘트를 계산해 정규화하고 각 성분의 크기와 이동을 개별적으로 조정한다(그림 4.9 오른쪽 참조). 따라서 <i>B</i> × <i>D</i> 텐서에서는 <i>d</i>에 걸쳐 정규화하고 동일하게 <i>d</i>에 따라 크기/이동을 조정하며, <i>B</i> × <i>D</i> × <i>H</i> × <i>W</i> 텐서에서는 <i>d</i>, <i>h</i>, <i>w</i>에 걸쳐 정규화하고 동일하게 크기/이동을 조정한다."
+  },
+  {
+    "id": "p85-b4",
+    "page": 85,
+    "bbox": [
+      8.24,
+      369.53,
+      220.29,
+      393.99
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Contrary to batch normalization, since it processes samples individually, layer normalization",
+    "target": "배치 정규화와 달리 샘플을 개별적으로 처리하므로, 층 정규화는"
+  },
+  {
+    "id": "p85-b5",
+    "page": 85,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "85",
+    "target": ""
+  },
+  {
+    "id": "p86-b0",
+    "page": 86,
+    "bbox": [
+      8.24,
+      16.18,
+      211.76,
+      27.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "behaves the same during training and testing.",
+    "target": "훈련과 테스트 시 동일하게 동작한다."
+  },
+  {
+    "id": "p86-b1",
+    "page": 86,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "86",
+    "target": ""
+  },
+  {
+    "id": "p87-b0",
+    "page": 87,
+    "bbox": [
+      8.24,
+      14.2,
+      133.5,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.7 Skip connections",
+    "target": "4.7 스킵 연결"
+  },
+  {
+    "id": "p87-b1",
+    "page": 87,
+    "bbox": [
+      7.69,
+      39.89,
+      220.3,
+      226.94
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Another technique that mitigates the vanishing gradient and allows the training of deep architectures is skip skip con con nec tions [Long et al., 2014; Ronneberger et al., 2015]. They are not layers per se, but an architectural design in which outputs of some layers are transported as-is to other layers further in the model, bypassing processing in between. This unmodified signal can be concatenated or added to the input of the layer the connection branches into (see Figure 4.10). A particular type of skip connections are the resid resid ual con con nec tions tions which combine the signal with a sum, and usually skip only a few layers (see Figure 4.10, right).",
+    "target": "기울기 소실을 완화하고 심층 아키텍처 훈련을 가능하게 하는 또 다른 기법은 <u>스킵 연결(skip connection)</u> [Long et al., 2014; Ronneberger et al., 2015]이다. 이는 그 자체가 층이라기보다 일부 층의 출력을 중간 처리를 건너뛰어 모델 뒤쪽의 다른 층으로 그대로 전달하는 아키텍처 설계다. 이 수정되지 않은 신호는 연결이 합류하는 층의 입력에 이어붙이거나 더해질 수 있다(그림 4.10 참조). 스킵 연결의 특수한 형태인 <u>잔차 연결(residual connection)</u>은 신호를 덧셈으로 결합하며 보통 몇 개의 층만 건너뛴다(그림 4.10 오른쪽 참조)."
+  },
+  {
+    "id": "p87-b2",
+    "page": 87,
+    "bbox": [
+      7.69,
+      238.97,
+      220.29,
+      398.92
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The most desirable property of this design is to ensure that, even in the case of gradient-killing processing at a certain stage, the gradient will still propagate through the skip connections. Residual connections, in particular, allow for the building of deep models with up to several hundred layers, and key models, such as the resid ual net works [He et al., 2015] in computer vision (see § 5.2), and the Trans Trans form ers [Vaswani et al., 2017] in natural language processing (see § 5.3), are entirely composed of blocks of layers with residual connections.",
+    "target": "이 설계의 가장 바람직한 성질은 특정 단계에서 기울기를 소멸시키는 처리가 일어나더라도 스킵 연결을 통해 기울기가 계속 전파된다는 점이다. 특히 잔차 연결을 통해 수백 층에 이르는 심층 모델을 구축할 수 있으며, 컴퓨터 비전의 <u>잔차 신경망(residual network)</u> [He et al., 2015](§ 5.2 참조)과 자연어 처리의 <u>트랜스포머(Transformer)</u> [Vaswani et al., 2017](§ 5.3 참조) 같은 핵심 모델들은 전체가 잔차 연결을 갖춘 층 블록으로 구성된다."
+  },
+  {
+    "id": "p87-b3",
+    "page": 87,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "87",
+    "target": ""
+  },
+  {
+    "id": "p88-b0",
+    "page": 88,
+    "bbox": [
+      41.67,
+      238.08,
+      50.9,
+      247.05
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "···",
+    "target": ""
+  },
+  {
+    "id": "p88-b1",
+    "page": 88,
+    "bbox": [
+      38.98,
+      216.24,
+      53.85,
+      226.68
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (1)",
+    "target": ""
+  },
+  {
+    "id": "p88-b2",
+    "page": 88,
+    "bbox": [
+      38.98,
+      192.9,
+      53.85,
+      203.34
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (2)",
+    "target": ""
+  },
+  {
+    "id": "p88-b3",
+    "page": 88,
+    "bbox": [
+      38.98,
+      169.55,
+      53.85,
+      179.99
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (3)",
+    "target": ""
+  },
+  {
+    "id": "p88-b4",
+    "page": 88,
+    "bbox": [
+      38.98,
+      146.21,
+      53.85,
+      156.65
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (4)",
+    "target": ""
+  },
+  {
+    "id": "p88-b5",
+    "page": 88,
+    "bbox": [
+      38.98,
+      122.86,
+      53.85,
+      133.3
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (5)",
+    "target": ""
+  },
+  {
+    "id": "p88-b6",
+    "page": 88,
+    "bbox": [
+      38.98,
+      99.52,
+      53.85,
+      109.96
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (6)",
+    "target": ""
+  },
+  {
+    "id": "p88-b7",
+    "page": 88,
+    "bbox": [
+      38.98,
+      76.18,
+      53.85,
+      86.61
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (7)",
+    "target": ""
+  },
+  {
+    "id": "p88-b8",
+    "page": 88,
+    "bbox": [
+      38.98,
+      52.83,
+      53.85,
+      63.27
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (8)",
+    "target": ""
+  },
+  {
+    "id": "p88-b9",
+    "page": 88,
+    "bbox": [
+      41.67,
+      31.65,
+      50.9,
+      40.62
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "···",
+    "target": ""
+  },
+  {
+    "id": "p88-b10",
+    "page": 88,
+    "bbox": [
+      115.37,
+      223.91,
+      124.6,
+      232.88
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "···",
+    "target": ""
+  },
+  {
+    "id": "p88-b11",
+    "page": 88,
+    "bbox": [
+      112.69,
+      202.07,
+      127.55,
+      212.51
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (1)",
+    "target": ""
+  },
+  {
+    "id": "p88-b12",
+    "page": 88,
+    "bbox": [
+      112.69,
+      178.73,
+      127.55,
+      189.16
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (2)",
+    "target": ""
+  },
+  {
+    "id": "p88-b13",
+    "page": 88,
+    "bbox": [
+      112.69,
+      155.38,
+      127.55,
+      165.82
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (3)",
+    "target": ""
+  },
+  {
+    "id": "p88-b14",
+    "page": 88,
+    "bbox": [
+      112.69,
+      132.04,
+      127.55,
+      142.47
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (4)",
+    "target": ""
+  },
+  {
+    "id": "p88-b15",
+    "page": 88,
+    "bbox": [
+      112.69,
+      108.69,
+      127.55,
+      119.13
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (5)",
+    "target": ""
+  },
+  {
+    "id": "p88-b16",
+    "page": 88,
+    "bbox": [
+      112.69,
+      85.35,
+      127.55,
+      95.79
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (6)",
+    "target": ""
+  },
+  {
+    "id": "p88-b17",
+    "page": 88,
+    "bbox": [
+      115.37,
+      64.17,
+      124.6,
+      73.14
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "···",
+    "target": ""
+  },
+  {
+    "id": "p88-b18",
+    "page": 88,
+    "bbox": [
+      183.4,
+      223.91,
+      192.63,
+      232.88
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "···",
+    "target": ""
+  },
+  {
+    "id": "p88-b19",
+    "page": 88,
+    "bbox": [
+      180.72,
+      202.07,
+      195.58,
+      212.51
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (1)",
+    "target": ""
+  },
+  {
+    "id": "p88-b20",
+    "page": 88,
+    "bbox": [
+      180.72,
+      178.73,
+      195.58,
+      189.16
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (2)",
+    "target": ""
+  },
+  {
+    "id": "p88-b21",
+    "page": 88,
+    "bbox": [
+      184.81,
+      157.87,
+      191.98,
+      166.83
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "+",
+    "target": ""
+  },
+  {
+    "id": "p88-b22",
+    "page": 88,
+    "bbox": [
+      180.72,
+      135.06,
+      195.58,
+      145.5
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (3)",
+    "target": ""
+  },
+  {
+    "id": "p88-b23",
+    "page": 88,
+    "bbox": [
+      180.72,
+      111.71,
+      195.58,
+      122.15
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f (4)",
+    "target": ""
+  },
+  {
+    "id": "p88-b24",
+    "page": 88,
+    "bbox": [
+      184.81,
+      90.85,
+      191.98,
+      99.82
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "+",
+    "target": ""
+  },
+  {
+    "id": "p88-b25",
+    "page": 88,
+    "bbox": [
+      183.4,
+      70.21,
+      192.63,
+      79.18
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "···",
+    "target": ""
+  },
+  {
+    "id": "p88-b26",
+    "page": 88,
+    "bbox": [
+      8.24,
+      256.02,
+      219.53,
+      386.04
+    ],
+    "font_size": 9.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 4.10: Skip connections, highlighted in red on this figure, transport the signal unchanged across multiple layers. Some architectures (center) that downscale and re-upscale the representation size to operate at multiple scales, have skip connections to feed outputs from the early parts of the network to later layers operating at the same scales [Long et al., 2014; Ronneberger et al., 2015]. The residual connections (right) are a special type of skip connections that sum the original signal to the transformed one, and usually bypass at most a handful of layers [He et al., 2015].",
+    "target": "그림 4.10: 빨간색으로 강조된 스킵 연결은 여러 층을 건너뛰어 신호를 변형 없이 전달한다. 다중 스케일에서 동작하기 위해 표현 크기를 축소했다가 다시 확대하는 일부 아키텍처(가운데)는 신경망 초기 부분의 출력을 같은 스케일로 동작하는 후반 층에 전달하기 위해 스킵 연결을 사용한다 [Long et al., 2014; Ronneberger et al., 2015]. 잔차 연결(오른쪽)은 원래 신호를 변환된 신호에 더하는 특수한 스킵 연결로, 보통 많아야 몇 개의 층만 건너뛴다 [He et al., 2015]."
+  },
+  {
+    "id": "p88-b27",
+    "page": 88,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "88",
+    "target": ""
+  },
+  {
+    "id": "p89-b0",
+    "page": 89,
+    "bbox": [
+      7.69,
+      16.18,
+      220.3,
+      121.93
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Their role can also be to facilitate multi-scale reasoning in models that reduce the signal size before re-expanding it, by connecting layers with compatible sizes, for instance for se sese man tic seg seg men tata tation (see § 6.4). In the case of residual connections, they may also facilitate learning by simplifying the task to finding a differential improvement instead of a full update.",
+    "target": "또한 스킵 연결은 신호 크기를 줄였다가 다시 키우는 모델에서 호환되는 크기의 층들을 연결해 <u>의미론적 분할(semantic segmentation)</u>(§ 6.4 참조) 같은 다중 스케일 추론을 돕는 역할도 한다. 잔차 연결의 경우 전체 업데이트 대신 차분(differential) 개선을 찾도록 과제를 단순화해 학습을 촉진할 수도 있다."
+  },
+  {
+    "id": "p89-b1",
+    "page": 89,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "89",
+    "target": ""
+  },
+  {
+    "id": "p90-b0",
+    "page": 90,
+    "bbox": [
+      8.24,
+      14.2,
+      129.22,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.8 Attention layers",
+    "target": "4.8 어텐션 층"
+  },
+  {
+    "id": "p90-b1",
+    "page": 90,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      132.09
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "In many applications, there is a need for an operation able to combine local information at locations far apart in a tensor. For instance, this could be distant details for coherent and realistic im age syn syn the sis , or words at different positions in a paragraph to make a grammatical or semantic decision in Nat Nat ural ral Lan Lan guage Pro Pro cess ing ing.",
+    "target": "많은 응용에서 텐서 내 멀리 떨어진 위치의 국소 정보를 결합할 수 있는 연산이 필요하다. 예를 들어 일관되고 사실적인 <u>이미지 합성(image synthesis)</u>을 위한 원거리 세부 요소나, <u>자연어 처리(Natural Language Processing)</u>에서 문법적·의미론적 판단을 내리기 위해 문단 내 서로 다른 위치의 단어들을 결합하는 경우다."
+  },
+  {
+    "id": "p90-b2",
+    "page": 90,
+    "bbox": [
+      7.69,
+      144.13,
+      220.29,
+      249.88
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Fully con nected lay ers cannot process largedimension signals, nor signals of variable size, and con vo lulu lutional lay ers are not able to propagate information quickly. Strategies that aggregate the results of convolutions, for instance, by averaging them over large spatial areas, suffer from mixing multiple signals into a limited number of dimensions.",
+    "target": "<u>완전 연결 층</u>은 고차원 신호나 가변 크기 신호를 처리할 수 없고, <u>합성곱 층</u>은 정보를 빠르게 멀리 전파하지 못한다. 합성곱 결과를 넓은 공간 영역에 걸쳐 평균내는 등의 집계 전략은 여러 신호가 제한된 차원에 뒤섞이는 문제를 겪는다."
+  },
+  {
+    "id": "p90-b3",
+    "page": 90,
+    "bbox": [
+      7.69,
+      261.91,
+      220.3,
+      340.57
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "At ten tion lay lay ers specifically address this problem by computing an attention score for each component of the resulting tensor to each component of the input tensor, without locality constraints, and averaging the features across the full tensor accordingly [Vaswani et al., 2017].",
+    "target": "<u>어텐션 층(attention layer)</u>은 국소성 제약 없이 결과 텐서의 각 성분에서 입력 텐서의 각 성분까지의 어텐션 점수를 계산하고 이에 따라 전체 텐서의 특징을 가중 평균함으로써 이 문제를 정면으로 해결한다 [Vaswani et al., 2017]."
+  },
+  {
+    "id": "p90-b4",
+    "page": 90,
+    "bbox": [
+      8.24,
+      352.6,
+      220.29,
+      404.15
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Even though they are substantially more complicated than other layers, they have become a standard element in many recent models. They are, in particular, the key building block of Trans -",
+    "target": "다른 층보다 훨씬 복잡하지만 어텐션 층은 최근 많은 모델의 표준 구성 요소가 되었다. 특히 어텐션 층은"
+  },
+  {
+    "id": "p90-b5",
+    "page": 90,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "90",
+    "target": ""
+  },
+  {
+    "id": "p91-b0",
+    "page": 91,
+    "bbox": [
+      30.91,
+      22.47,
+      38.71,
+      31.44
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "K",
+    "target": ""
+  },
+  {
+    "id": "p91-b1",
+    "page": 91,
+    "bbox": [
+      90.98,
+      15.06,
+      98.25,
+      24.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q",
+    "target": ""
+  },
+  {
+    "id": "p91-b2",
+    "page": 91,
+    "bbox": [
+      61.42,
+      16.8,
+      206.82,
+      32.3
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "V Y A A",
+    "target": ""
+  },
+  {
+    "id": "p91-b3",
+    "page": 91,
+    "bbox": [
+      11.63,
+      84.72,
+      203.36,
+      95.72
+    ],
+    "font_size": 9.03,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Computes Aq,1,...,Aq,NKV Computes Yq",
+    "target": ""
+  },
+  {
+    "id": "p91-b4",
+    "page": 91,
+    "bbox": [
+      8.24,
+      102.73,
+      219.45,
+      174.48
+    ],
+    "font_size": 9.76,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 4.11: The attention operator can be interpreted as matching every query Qq with all the keys K1,...,KNKV to get normalized attention scores Aq,1,...,Aq,NKV (left, and Equation 4.1), and then averaging the values V1,...,VNKV with these scores to compute the resulting Yq (right, and Equation 4.2).",
+    "target": "그림 4.11: 어텐션 연산자는 각 쿼리 <i>Q</i><sub><i>q</i></sub>를 모든 키 <i>K</i><sub>1</sub>, ..., <i>K</i><sub><i>N</i><sub><i>KV</i></sub></sub>와 비교해 정규화된 어텐션 점수 <i>A</i><sub><i>q</i>,1</sub>, ..., <i>A</i><sub><i>q</i>,<i>N</i><sub><i>KV</i></sub></sub>를 구한 뒤(왼쪽 및 식 4.1), 이 점수로 값 <i>V</i><sub>1</sub>, ..., <i>V</i><sub><i>N</i><sub><i>KV</i></sub></sub>를 가중 평균해 결과 <i>Y</i><sub><i>q</i></sub>를 계산하는 것으로 해석할 수 있다(오른쪽 및 식 4.2)."
+  },
+  {
+    "id": "p91-b5",
+    "page": 91,
+    "bbox": [
+      7.69,
+      195.02,
+      219.0,
+      219.48
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "form ers , the dominant architecture for Large Lan guage Mod Mod els els. See § 5.3 and § 7.1.",
+    "target": "<u>대규모 언어 모델(Large Language Model)</u>의 지배적 아키텍처인 <u>트랜스포머(Transformer)</u>의 핵심 구성 요소다. § 5.3 및 § 7.1 참조."
+  },
+  {
+    "id": "p91-b6",
+    "page": 91,
+    "bbox": [
+      8.24,
+      236.37,
+      96.25,
+      248.32
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Attention operator",
+    "target": "어텐션 연산자"
+  },
+  {
+    "id": "p91-b7",
+    "page": 91,
+    "bbox": [
+      8.24,
+      258.92,
+      34.79,
+      269.83
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Given",
+    "target": ""
+  },
+  {
+    "id": "p91-b8",
+    "page": 91,
+    "bbox": [
+      9.86,
+      277.96,
+      204.75,
+      324.75
+    ],
+    "font_size": 10.49,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "• a tensor Q of queries queries queries of size N Q ×DQK, • a tensor K of keys keys keys of size N KV ×DQK, and • a tensor V of val val ues ues of size N KV ×DV,",
+    "target": "• 크기가 <i>N</i><sub><i>Q</i></sub> × <i>D</i><sub><i>QK</i></sub>인 <u>쿼리(query)</u> 텐서 <i>Q</i>,<br>• 크기가 <i>N</i><sub><i>KV</i></sub> × <i>D</i><sub><i>QK</i></sub>인 <u>키(key)</u> 텐서 <i>K</i>,<br>• 크기가 <i>N</i><sub><i>KV</i></sub> × <i>D</i><sub><i>V</i></sub>인 <u>값(value)</u> 텐서 <i>V</i>가 주어지면,"
+  },
+  {
+    "id": "p91-b9",
+    "page": 91,
+    "bbox": [
+      8.24,
+      336.58,
+      190.49,
+      347.49
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "the atat atten tion op op erer erator tor tor computes a tensor",
+    "target": "<u>어텐션 연산자</u>는 다음 텐서를 계산한다:"
+  },
+  {
+    "id": "p91-b10",
+    "page": 91,
+    "bbox": [
+      74.03,
+      359.5,
+      152.67,
+      370.41
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y = att(Q,K,V )",
+    "target": ""
+  },
+  {
+    "id": "p91-b11",
+    "page": 91,
+    "bbox": [
+      8.24,
+      378.11,
+      220.29,
+      406.67
+    ],
+    "font_size": 10.81,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "of dimension N Q ×DV. To do so, it first computes for every query index q and every key in-",
+    "target": "그 차원은 <i>N</i><sub><i>Q</i></sub> × <i>D</i><sub><i>V</i></sub>이다. 이를 위해 먼저 모든 쿼리 인덱스 <i>q</i>와 모든 키 인덱스"
+  },
+  {
+    "id": "p91-b12",
+    "page": 91,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "91",
+    "target": ""
+  },
+  {
+    "id": "p92-b0",
+    "page": 92,
+    "bbox": [
+      8.24,
+      16.18,
+      219.26,
+      54.19
+    ],
+    "font_size": 10.82,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "dex k an attention score Aq,k as the sof sof targmax argmax of the dot products between the query Qq and the keys:",
+    "target": "<i>k</i>에 대해 쿼리 <i>Q</i><sub><i>q</i></sub>와 키들의 내적에 대한 <u>소프트아그맥스(softargmax)</u>로 어텐션 점수 <i>A</i><sub><i>q</i>,<i>k</i></sub>를 계산한다:"
+  },
+  {
+    "id": "p92-b1",
+    "page": 92,
+    "bbox": [
+      34.68,
+      81.89,
+      65.01,
+      94.58
+    ],
+    "font_size": 9.15,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Aq,k =",
+    "target": ""
+  },
+  {
+    "id": "p92-b2",
+    "page": 92,
+    "bbox": [
+      75.1,
+      70.54,
+      91.77,
+      81.45
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "exp",
+    "target": ""
+  },
+  {
+    "id": "p92-b3",
+    "page": 92,
+    "bbox": [
+      91.76,
+      66.28,
+      98.27,
+      77.19
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0010",
+    "target": ""
+  },
+  {
+    "id": "p92-b4",
+    "page": 92,
+    "bbox": [
+      99.47,
+      68.55,
+      112.96,
+      79.35
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 √",
+    "target": ""
+  },
+  {
+    "id": "p92-b5",
+    "page": 92,
+    "bbox": [
+      106.53,
+      70.4,
+      155.72,
+      86.44
+    ],
+    "font_size": 8.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "DQK Qq·Kk",
+    "target": ""
+  },
+  {
+    "id": "p92-b6",
+    "page": 92,
+    "bbox": [
+      156.43,
+      66.28,
+      162.94,
+      77.19
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0011",
+    "target": ""
+  },
+  {
+    "id": "p92-b7",
+    "page": 92,
+    "bbox": [
+      68.32,
+      92.9,
+      79.84,
+      103.81
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "P",
+    "target": ""
+  },
+  {
+    "id": "p92-b8",
+    "page": 92,
+    "bbox": [
+      79.84,
+      93.24,
+      100.54,
+      106.73
+    ],
+    "font_size": 10.17,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "lexp",
+    "target": ""
+  },
+  {
+    "id": "p92-b9",
+    "page": 92,
+    "bbox": [
+      100.53,
+      88.97,
+      107.05,
+      99.88
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0010",
+    "target": ""
+  },
+  {
+    "id": "p92-b10",
+    "page": 92,
+    "bbox": [
+      108.25,
+      91.24,
+      121.73,
+      102.04
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1 √",
+    "target": ""
+  },
+  {
+    "id": "p92-b11",
+    "page": 92,
+    "bbox": [
+      115.3,
+      93.09,
+      162.61,
+      109.13
+    ],
+    "font_size": 8.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "DQK Qq·Kl",
+    "target": ""
+  },
+  {
+    "id": "p92-b12",
+    "page": 92,
+    "bbox": [
+      163.2,
+      81.69,
+      219.11,
+      99.88
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0011, (4.1)",
+    "target": ""
+  },
+  {
+    "id": "p92-b13",
+    "page": 92,
+    "bbox": [
+      7.84,
+      119.71,
+      134.02,
+      132.42
+    ],
+    "font_size": 10.76,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "where the scaling factor 1 √",
+    "target": ""
+  },
+  {
+    "id": "p92-b14",
+    "page": 92,
+    "bbox": [
+      8.24,
+      121.51,
+      220.13,
+      147.46
+    ],
+    "font_size": 10.47,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "DQK keeps the range of values roughly unchanged even for large DQK.",
+    "target": "<i>D</i><sub><i>QK</i></sub>가 커져도 값의 범위를 대략 일정하게 유지해 준다."
+  },
+  {
+    "id": "p92-b15",
+    "page": 92,
+    "bbox": [
+      7.91,
+      159.29,
+      218.46,
+      197.3
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Then a retrieved value is computed for each query by averaging the values according to the attention scores (see Figure 4.11):",
+    "target": "이어서 각 쿼리에 대해 어텐션 점수에 따라 값들을 가중 평균함으로써 검색된 값을 계산한다(그림 4.11 참조):"
+  },
+  {
+    "id": "p92-b16",
+    "page": 92,
+    "bbox": [
+      76.08,
+      212.57,
+      97.59,
+      225.11
+    ],
+    "font_size": 9.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Yq =",
+    "target": ""
+  },
+  {
+    "id": "p92-b17",
+    "page": 92,
+    "bbox": [
+      99.71,
+      210.05,
+      115.46,
+      220.96
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p92-b18",
+    "page": 92,
+    "bbox": [
+      105.28,
+      228.22,
+      109.68,
+      236.19
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "k",
+    "target": ""
+  },
+  {
+    "id": "p92-b19",
+    "page": 92,
+    "bbox": [
+      116.37,
+      212.36,
+      219.11,
+      224.61
+    ],
+    "font_size": 9.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Aq,kVk. (4.2)",
+    "target": ""
+  },
+  {
+    "id": "p92-b20",
+    "page": 92,
+    "bbox": [
+      7.97,
+      246.26,
+      218.46,
+      326.55
+    ],
+    "font_size": 10.77,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "So if a query Qn matches one key Km far more than all the others, the corresponding attention score An,m will be close to one, and the retrieved value Yn will be the value Vm associated to that key. But, if it matches several keys equally, then Yn will be the average of the associated values.",
+    "target": "따라서 쿼리 <i>Q</i><sub><i>n</i></sub>이 다른 모든 키보다 하나의 키 <i>K</i><sub><i>m</i></sub>과 훨씬 강하게 일치하면 해당 어텐션 점수 <i>A</i><sub><i>n</i>,<i>m</i></sub>은 1에 가까워지고, 검색된 값 <i>Y</i><sub><i>n</i></sub>은 그 키에 대응하는 값 <i>V</i><sub><i>m</i></sub>이 된다. 반면 여러 키와 동등하게 일치하면 <i>Y</i><sub><i>n</i></sub>은 해당 값들의 평균이 된다."
+  },
+  {
+    "id": "p92-b21",
+    "page": 92,
+    "bbox": [
+      7.91,
+      336.94,
+      131.9,
+      347.85
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "This can be implemented as",
+    "target": "이는 다음과 같이 구현할 수 있다:"
+  },
+  {
+    "id": "p92-b22",
+    "page": 92,
+    "bbox": [
+      19.76,
+      367.48,
+      142.47,
+      378.39
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "att(Q,K,V ) = softargmax",
+    "target": ""
+  },
+  {
+    "id": "p92-b23",
+    "page": 92,
+    "bbox": [
+      142.46,
+      352.1,
+      176.41,
+      371.01
+    ],
+    "font_size": 9.68,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0012 QKT",
+    "target": ""
+  },
+  {
+    "id": "p92-b24",
+    "page": 92,
+    "bbox": [
+      151.69,
+      367.01,
+      160.78,
+      377.92
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "√",
+    "target": ""
+  },
+  {
+    "id": "p92-b25",
+    "page": 92,
+    "bbox": [
+      160.78,
+      376.39,
+      178.11,
+      387.3
+    ],
+    "font_size": 7.27,
+    "is_bold": true,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "DQK",
+    "target": ""
+  },
+  {
+    "id": "p92-b26",
+    "page": 92,
+    "bbox": [
+      179.8,
+      359.95,
+      187.83,
+      370.86
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0013",
+    "target": ""
+  },
+  {
+    "id": "p92-b27",
+    "page": 92,
+    "bbox": [
+      89.64,
+      389.99,
+      187.84,
+      402.67
+    ],
+    "font_size": 10.32,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "| {z } A",
+    "target": ""
+  },
+  {
+    "id": "p92-b28",
+    "page": 92,
+    "bbox": [
+      188.74,
+      367.48,
+      198.75,
+      378.39
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "V.",
+    "target": ""
+  },
+  {
+    "id": "p92-b29",
+    "page": 92,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "92",
+    "target": ""
+  },
+  {
+    "id": "p93-b0",
+    "page": 93,
+    "bbox": [
+      106.32,
+      251.38,
+      192.86,
+      261.22
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q K V",
+    "target": ""
+  },
+  {
+    "id": "p93-b1",
+    "page": 93,
+    "bbox": [
+      148.48,
+      227.72,
+      152.1,
+      232.7
+    ],
+    "font_size": 4.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "T",
+    "target": ""
+  },
+  {
+    "id": "p93-b2",
+    "page": 93,
+    "bbox": [
+      126.66,
+      203.43,
+      133.82,
+      212.4
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×",
+    "target": ""
+  },
+  {
+    "id": "p93-b3",
+    "page": 93,
+    "bbox": [
+      123.2,
+      179.24,
+      137.28,
+      188.2
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "exp",
+    "target": ""
+  },
+  {
+    "id": "p93-b4",
+    "page": 93,
+    "bbox": [
+      126.66,
+      162.78,
+      133.82,
+      171.75
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "⊙",
+    "target": ""
+  },
+  {
+    "id": "p93-b5",
+    "page": 93,
+    "bbox": [
+      120.02,
+      146.56,
+      139.84,
+      155.94
+    ],
+    "font_size": 8.22,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1/Σk",
+    "target": ""
+  },
+  {
+    "id": "p93-b6",
+    "page": 93,
+    "bbox": [
+      114.23,
+      122.25,
+      146.25,
+      131.22
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "dropout",
+    "target": ""
+  },
+  {
+    "id": "p93-b7",
+    "page": 93,
+    "bbox": [
+      126.79,
+      99.38,
+      133.7,
+      108.35
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "A",
+    "target": ""
+  },
+  {
+    "id": "p93-b8",
+    "page": 93,
+    "bbox": [
+      93.82,
+      163.42,
+      102.73,
+      172.38
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "M",
+    "target": ""
+  },
+  {
+    "id": "p93-b9",
+    "page": 93,
+    "bbox": [
+      157.14,
+      81.54,
+      164.3,
+      90.5
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×",
+    "target": ""
+  },
+  {
+    "id": "p93-b10",
+    "page": 93,
+    "bbox": [
+      157.02,
+      54.8,
+      162.37,
+      63.77
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p93-b11",
+    "page": 93,
+    "bbox": [
+      33.42,
+      154.72,
+      78.11,
+      175.64
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Masked softargmax",
+    "target": "마스크드 소프트아그맥스"
+  },
+  {
+    "id": "p93-b12",
+    "page": 93,
+    "bbox": [
+      8.24,
+      269.3,
+      219.62,
+      363.46
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 4.12: The attention operator Y = att(Q,K,V ) computes first an attention matrix A as the per-query softargmax of QKT, which may be masked by a constant matrix M before the normalization. This attention matrix goes through a dropout layer before being multiplied by V to get the resulting Y . This operator can be made causal by taking M full of 1s below and on the diagonal and zeros above.",
+    "target": "그림 4.12: 어텐션 연산자 <i>Y</i> = att(<i>Q</i>, <i>K</i>, <i>V</i>)는 먼저 <i>QK</i><sup><i>T</i></sup>의 쿼리별 소프트아그맥스로 어텐션 행렬 <i>A</i>를 계산하며, 정규화 전에 상수 행렬 <i>M</i>으로 마스킹할 수 있다. 이 어텐션 행렬은 드롭아웃 층을 거친 뒤 <i>V</i>와 곱해져 결과 <i>Y</i>를 얻는다. <i>M</i>의 대각선 및 그 아래를 1로, 위를 0으로 채우면 연산자를 인과적(causal)으로 만들 수 있다."
+  },
+  {
+    "id": "p93-b13",
+    "page": 93,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "93",
+    "target": ""
+  },
+  {
+    "id": "p94-b0",
+    "page": 94,
+    "bbox": [
+      7.91,
+      16.18,
+      220.3,
+      176.13
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "This operator is usually extended in two ways, as depicted in Figure 4.12. First, the attention matrix can be masked by multiplying it before the softargmax normalization by a Boolean matrix M. This allows, for instance, to make the operator causal by taking M full of 1s below and on the diagonal and zero above, preventing Yq from depending on keys and values of indices k greater than q. Second, the attention matrix is processed by a dropout layer (see § 4.5) before being multiplied by V , providing the usual benefits during training.",
+    "target": "이 연산자는 그림 4.12처럼 보통 두 가지 방식으로 확장된다. 첫째, 소프트아그맥스 정규화 전에 어텐션 행렬에 불리언 행렬 <i>M</i>을 곱해 마스킹할 수 있다. 예를 들어 <i>M</i>의 대각선과 그 아래를 1로, 위를 0으로 두면 연산자를 인과적으로 만들어 <i>Y</i><sub><i>q</i></sub>가 <i>q</i>보다 큰 인덱스 <i>k</i>의 키와 값에 의존하지 않도록 한다. 둘째, 어텐션 행렬에 <i>V</i>를 곱하기 전에 드롭아웃 층(§ 4.5 참조)을 통과시켜 훈련 시 일반적인 이점을 얻는다."
+  },
+  {
+    "id": "p94-b1",
+    "page": 94,
+    "bbox": [
+      8.24,
+      188.16,
+      220.3,
+      375.21
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Since a dot product is computed for every query/key pair, the com com pu tata tational cost cost of the attention operator is quadratic with the sequence length. This happens to be problematic, as some of the applications of these methods require processing sequences of tens of thousands, or more tokens. Multiple attempts have been made at reducing this cost, for instance by combining a dense attention with a local window with a longrange sparse attention [Beltagy et al., 2020], or linearizing the operator to benefit from the associativity of the matrix product and compute the key-value product before multiplying with the queries [Katharopoulos et al., 2020].",
+    "target": "모든 쿼리/키 쌍에 대해 내적을 계산하므로 어텐션 연산자의 <u>계산 비용(computational cost)</u>은 시퀀스 길이의 제곱에 비례한다. 일부 응용은 수만 개 이상의 토큰 시퀀스를 처리해야 하므로 이는 문제가 된다. 이 비용을 줄이기 위해 국소 윈도우 밀집 어텐션과 장거리 희소 어텐션을 결합하거나 [Beltagy et al., 2020], 행렬 곱의 결합법칙을 활용해 쿼리와 곱하기 전에 키-값 곱을 먼저 계산하도록 연산자를 선형화하는 [Katharopoulos et al., 2020] 등 다양한 시도가 이루어졌다."
+  },
+  {
+    "id": "p94-b2",
+    "page": 94,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "94",
+    "target": ""
+  },
+  {
+    "id": "p95-b0",
+    "page": 95,
+    "bbox": [
+      54.58,
+      198.76,
+      70.45,
+      207.84
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b1",
+    "page": 95,
+    "bbox": [
+      70.45,
+      198.4,
+      104.45,
+      209.47
+    ],
+    "font_size": 7.1,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q 1 ×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b2",
+    "page": 95,
+    "bbox": [
+      104.45,
+      198.7,
+      138.55,
+      208.77
+    ],
+    "font_size": 7.1,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "K 1 ×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b3",
+    "page": 95,
+    "bbox": [
+      138.55,
+      198.7,
+      142.96,
+      208.81
+    ],
+    "font_size": 5.23,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "V 1",
+    "target": ""
+  },
+  {
+    "id": "p95-b4",
+    "page": 95,
+    "bbox": [
+      93.17,
+      163.55,
+      104.95,
+      172.52
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "att",
+    "target": ""
+  },
+  {
+    "id": "p95-b5",
+    "page": 95,
+    "bbox": [
+      62.67,
+      200.53,
+      78.55,
+      209.62
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b6",
+    "page": 95,
+    "bbox": [
+      78.54,
+      200.17,
+      112.55,
+      211.24
+    ],
+    "font_size": 7.1,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q 2 ×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b7",
+    "page": 95,
+    "bbox": [
+      112.55,
+      200.47,
+      146.65,
+      210.54
+    ],
+    "font_size": 7.1,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "K 2 ×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b8",
+    "page": 95,
+    "bbox": [
+      146.64,
+      200.47,
+      151.06,
+      210.58
+    ],
+    "font_size": 5.23,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "V 2",
+    "target": ""
+  },
+  {
+    "id": "p95-b9",
+    "page": 95,
+    "bbox": [
+      101.26,
+      165.33,
+      113.04,
+      174.29
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "att",
+    "target": ""
+  },
+  {
+    "id": "p95-b10",
+    "page": 95,
+    "bbox": [
+      70.77,
+      202.31,
+      86.65,
+      211.39
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b11",
+    "page": 95,
+    "bbox": [
+      86.64,
+      201.95,
+      120.65,
+      213.01
+    ],
+    "font_size": 7.1,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q 3 ×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b12",
+    "page": 95,
+    "bbox": [
+      120.64,
+      202.24,
+      154.74,
+      212.31
+    ],
+    "font_size": 7.1,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "K 3 ×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b13",
+    "page": 95,
+    "bbox": [
+      154.74,
+      202.24,
+      159.16,
+      212.36
+    ],
+    "font_size": 5.23,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "V 3",
+    "target": ""
+  },
+  {
+    "id": "p95-b14",
+    "page": 95,
+    "bbox": [
+      109.36,
+      167.1,
+      121.14,
+      176.06
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "att",
+    "target": ""
+  },
+  {
+    "id": "p95-b15",
+    "page": 95,
+    "bbox": [
+      78.87,
+      204.08,
+      94.74,
+      213.16
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b16",
+    "page": 95,
+    "bbox": [
+      94.74,
+      203.72,
+      128.75,
+      214.78
+    ],
+    "font_size": 7.1,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q 4 ×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b17",
+    "page": 95,
+    "bbox": [
+      128.74,
+      204.01,
+      162.84,
+      214.08
+    ],
+    "font_size": 7.1,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "K 4 ×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b18",
+    "page": 95,
+    "bbox": [
+      162.84,
+      204.01,
+      167.26,
+      214.13
+    ],
+    "font_size": 5.23,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "V 4",
+    "target": ""
+  },
+  {
+    "id": "p95-b19",
+    "page": 95,
+    "bbox": [
+      117.46,
+      168.87,
+      129.24,
+      177.83
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "att",
+    "target": ""
+  },
+  {
+    "id": "p95-b20",
+    "page": 95,
+    "bbox": [
+      86.03,
+      205.85,
+      101.9,
+      214.93
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b21",
+    "page": 95,
+    "bbox": [
+      101.9,
+      205.49,
+      135.92,
+      216.79
+    ],
+    "font_size": 7.1,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q H ×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b22",
+    "page": 95,
+    "bbox": [
+      135.91,
+      205.78,
+      169.94,
+      216.09
+    ],
+    "font_size": 7.1,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "K H ×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b23",
+    "page": 95,
+    "bbox": [
+      169.93,
+      205.78,
+      175.91,
+      216.13
+    ],
+    "font_size": 5.23,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "V H",
+    "target": ""
+  },
+  {
+    "id": "p95-b24",
+    "page": 95,
+    "bbox": [
+      125.56,
+      170.64,
+      137.34,
+      179.61
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "att",
+    "target": ""
+  },
+  {
+    "id": "p95-b25",
+    "page": 95,
+    "bbox": [
+      90.72,
+      124.33,
+      141.17,
+      134.29
+    ],
+    "font_size": 8.51,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "(Y1 | ··· | YH)",
+    "target": ""
+  },
+  {
+    "id": "p95-b26",
+    "page": 95,
+    "bbox": [
+      91.38,
+      244.25,
+      99.0,
+      253.21
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p95-b27",
+    "page": 95,
+    "bbox": [
+      99.7,
+      244.07,
+      133.0,
+      253.13
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q X",
+    "target": ""
+  },
+  {
+    "id": "p95-b28",
+    "page": 95,
+    "bbox": [
+      133.7,
+      243.98,
+      167.1,
+      253.13
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "K X",
+    "target": ""
+  },
+  {
+    "id": "p95-b29",
+    "page": 95,
+    "bbox": [
+      167.8,
+      243.98,
+      170.94,
+      248.47
+    ],
+    "font_size": 4.48,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "V",
+    "target": ""
+  },
+  {
+    "id": "p95-b30",
+    "page": 95,
+    "bbox": [
+      104.1,
+      94.47,
+      119.97,
+      103.55
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×W",
+    "target": ""
+  },
+  {
+    "id": "p95-b31",
+    "page": 95,
+    "bbox": [
+      121.24,
+      94.41,
+      124.52,
+      98.89
+    ],
+    "font_size": 4.48,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "O",
+    "target": ""
+  },
+  {
+    "id": "p95-b32",
+    "page": 95,
+    "bbox": [
+      110.86,
+      63.68,
+      116.21,
+      72.65
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p95-b33",
+    "page": 95,
+    "bbox": [
+      45.34,
+      229.1,
+      60.13,
+      238.18
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×H",
+    "target": ""
+  },
+  {
+    "id": "p95-b34",
+    "page": 95,
+    "bbox": [
+      8.24,
+      260.42,
+      219.54,
+      354.58
+    ],
+    "font_size": 9.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 4.13: The Multi-head Attention layer applies for each of its h = 1,...,H heads a parametrized linear transformation to individual elements of the input sequences X Q,X K,X V to get sequences Q,K,V that are processed by the attention operator to compute Yh. These H sequences are concatenated along features, and individual elements are passed through one last linear operator to get the final result sequence Y .",
+    "target": "그림 4.13: 멀티헤드 어텐션 층은 <i>h</i> = 1, ..., <i>H</i>개의 각 헤드마다 입력 시퀀스 <i>X</i><sup><i>Q</i></sup>, <i>X</i><sup><i>K</i></sup>, <i>X</i><sup><i>V</i></sup>의 개별 원소에 파라미터화된 선형 변환을 적용해 시퀀스 <i>Q</i>, <i>K</i>, <i>V</i>를 얻고, 이를 어텐션 연산자로 처리해 <i>Y</i><sub><i>h</i></sub>를 계산한다. 이 <i>H</i>개의 시퀀스를 특징 차원을 따라 이어붙인 뒤 각 원소를 마지막 선형 연산자에 통과시켜 최종 결과 시퀀스 <i>Y</i>를 얻는다."
+  },
+  {
+    "id": "p95-b35",
+    "page": 95,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "95",
+    "target": ""
+  },
+  {
+    "id": "p96-b0",
+    "page": 96,
+    "bbox": [
+      8.24,
+      15.98,
+      138.24,
+      27.94
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Multi-head Attention Layer",
+    "target": "멀티헤드 어텐션 층"
+  },
+  {
+    "id": "p96-b1",
+    "page": 96,
+    "bbox": [
+      7.91,
+      38.54,
+      220.29,
+      117.39
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "This parameterless attention operator is the key element in the Multi -Head At ten tion layer depicted in Figure 4.13. The structure of this layer is defined by several hy hy per -pa ram eters ters : a number H of heads, and the shapes of three series of H trainable weight matrices",
+    "target": "파라미터가 없는 이 어텐션 연산자는 그림 4.13에 나타난 <u>멀티헤드 어텐션(Multi-Head Attention)</u> 층의 핵심 요소다. 이 층의 구조는 몇 가지 <u>하이퍼파라미터</u>—헤드 수 <i>H</i>와 세 묶음의 훈련 가능한 <i>H</i>개 가중치 행렬의 형상—로 정의된다:"
+  },
+  {
+    "id": "p96-b2",
+    "page": 96,
+    "bbox": [
+      9.87,
+      125.26,
+      149.74,
+      172.11
+    ],
+    "font_size": 10.14,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "• W Q of size H ×D×DQK, • W K of size H ×D×DQK, and • W V of size H ×D×DV,",
+    "target": "• 크기가 <i>H</i> × <i>D</i> × <i>D</i><sub><i>QK</i></sub>인 <i>W</i><sup><i>Q</i></sup>,<br>• 크기가 <i>H</i> × <i>D</i> × <i>D</i><sub><i>QK</i></sub>인 <i>W</i><sup><i>K</i></sup>,<br>• 크기가 <i>H</i> × <i>D</i> × <i>D</i><sub><i>V</i></sub>인 <i>W</i><sup><i>V</i></sup>,"
+  },
+  {
+    "id": "p96-b3",
+    "page": 96,
+    "bbox": [
+      8.24,
+      183.94,
+      219.65,
+      235.5
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "to compute respectively the queries, the keys, and the values from the input, and a final weight matrix W O of size HDV ×D to aggregate the per-head results.",
+    "target": "이들은 입력에서 각각 쿼리, 키, 값을 계산하며, 크기가 <i>HD</i><sub><i>V</i></sub> × <i>D</i>인 마지막 가중치 행렬 <i>W</i><sup><i>O</i></sup>는 헤드별 결과를 집계한다."
+  },
+  {
+    "id": "p96-b4",
+    "page": 96,
+    "bbox": [
+      8.24,
+      247.53,
+      152.92,
+      258.44
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "It takes as input three sequences",
+    "target": "이 층은 세 시퀀스를 입력으로 받는다:"
+  },
+  {
+    "id": "p96-b5",
+    "page": 96,
+    "bbox": [
+      9.86,
+      266.51,
+      127.53,
+      313.36
+    ],
+    "font_size": 10.05,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "• X Q of size N Q ×D, • X K of size N KV ×D, and • X V of size N KV ×D,",
+    "target": "• 크기가 <i>N</i><sub><i>Q</i></sub> × <i>D</i>인 <i>X</i><sup><i>Q</i></sup>,<br>• 크기가 <i>N</i><sub><i>KV</i></sub> × <i>D</i>인 <i>X</i><sup><i>K</i></sup>,<br>• 크기가 <i>N</i><sub><i>KV</i></sub> × <i>D</i>인 <i>X</i><sup><i>V</i></sup>,"
+  },
+  {
+    "id": "p96-b6",
+    "page": 96,
+    "bbox": [
+      8.24,
+      325.19,
+      191.93,
+      336.3
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "from which it computes, for h = 1,...,H,",
+    "target": "이로부터 <i>h</i> = 1, ..., <i>H</i>에 대해 다음을 계산한다:"
+  },
+  {
+    "id": "p96-b7",
+    "page": 96,
+    "bbox": [
+      37.82,
+      347.03,
+      76.2,
+      359.71
+    ],
+    "font_size": 10.49,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Yh = att",
+    "target": ""
+  },
+  {
+    "id": "p96-b8",
+    "page": 96,
+    "bbox": [
+      76.2,
+      346.03,
+      81.2,
+      356.94
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0000",
+    "target": ""
+  },
+  {
+    "id": "p96-b9",
+    "page": 96,
+    "bbox": [
+      81.2,
+      347.03,
+      90.25,
+      357.94
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p96-b10",
+    "page": 96,
+    "bbox": [
+      91.1,
+      346.93,
+      105.87,
+      357.94
+    ],
+    "font_size": 8.18,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "QW",
+    "target": ""
+  },
+  {
+    "id": "p96-b11",
+    "page": 96,
+    "bbox": [
+      105.88,
+      346.45,
+      124.86,
+      360.82
+    ],
+    "font_size": 8.81,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q h,X",
+    "target": ""
+  },
+  {
+    "id": "p96-b12",
+    "page": 96,
+    "bbox": [
+      125.71,
+      346.93,
+      140.52,
+      357.94
+    ],
+    "font_size": 8.18,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "KW",
+    "target": ""
+  },
+  {
+    "id": "p96-b13",
+    "page": 96,
+    "bbox": [
+      140.52,
+      346.93,
+      159.53,
+      360.09
+    ],
+    "font_size": 8.81,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "K h,X",
+    "target": ""
+  },
+  {
+    "id": "p96-b14",
+    "page": 96,
+    "bbox": [
+      160.38,
+      346.93,
+      175.0,
+      357.94
+    ],
+    "font_size": 8.18,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "VW",
+    "target": ""
+  },
+  {
+    "id": "p96-b15",
+    "page": 96,
+    "bbox": [
+      175.0,
+      346.93,
+      180.34,
+      360.15
+    ],
+    "font_size": 6.71,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "V h",
+    "target": ""
+  },
+  {
+    "id": "p96-b16",
+    "page": 96,
+    "bbox": [
+      180.83,
+      346.03,
+      185.83,
+      356.94
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0001",
+    "target": ""
+  },
+  {
+    "id": "p96-b17",
+    "page": 96,
+    "bbox": [
+      185.83,
+      347.03,
+      188.87,
+      357.94
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": ".",
+    "target": ""
+  },
+  {
+    "id": "p96-b18",
+    "page": 96,
+    "bbox": [
+      7.91,
+      368.46,
+      218.46,
+      406.47
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "These sequences Y1,...,YH are concatenated along the feature dimension and each individual element of the resulting sequence is multiplied",
+    "target": "이 시퀀스 <i>Y</i><sub>1</sub>, ..., <i>Y</i><sub><i>H</i></sub>를 특징 차원을 따라 이어붙이고, 결과 시퀀스의 각 원소에"
+  },
+  {
+    "id": "p96-b19",
+    "page": 96,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "96",
+    "target": ""
+  },
+  {
+    "id": "p97-b0",
+    "page": 97,
+    "bbox": [
+      8.24,
+      12.22,
+      136.5,
+      27.29
+    ],
+    "font_size": 10.71,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "by W O to get the final result:",
+    "target": ""
+  },
+  {
+    "id": "p97-b1",
+    "page": 97,
+    "bbox": [
+      63.24,
+      40.75,
+      154.42,
+      53.29
+    ],
+    "font_size": 10.56,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y = (Y1 | ··· | YH)W",
+    "target": ""
+  },
+  {
+    "id": "p97-b2",
+    "page": 97,
+    "bbox": [
+      155.95,
+      40.8,
+      163.46,
+      51.8
+    ],
+    "font_size": 8.18,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "O.",
+    "target": ""
+  },
+  {
+    "id": "p97-b3",
+    "page": 97,
+    "bbox": [
+      7.69,
+      74.59,
+      219.74,
+      153.24
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "As we will see in § 5.3 and in Figure 5.6, this layer is used to build two model sub-structures: self -atat atten tion blocks blocks , in which the three input sequences X Q, X K, and X V are the same, and cross -atat atten tion blocks , where X K and X V are the same.",
+    "target": "§ 5.3과 그림 5.6에서 보게 되겠지만, 이 층은 두 가지 모델 하위 구조를 만드는 데 쓰인다. 세 입력 시퀀스 <i>X</i><sup><i>Q</i></sup>, <i>X</i><sup><i>K</i></sup>, <i>X</i><sup><i>V</i></sup>가 모두 같은 <u>셀프 어텐션(self-attention) 블록</u>과 <i>X</i><sup><i>K</i></sup>와 <i>X</i><sup><i>V</i></sup>가 같은 <u>크로스 어텐션(cross-attention) 블록</u>이다."
+  },
+  {
+    "id": "p97-b4",
+    "page": 97,
+    "bbox": [
+      7.84,
+      165.27,
+      220.29,
+      243.93
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "It is noteworthy that the attention operator, and consequently the multi-head attention layer when there is no masking, is inin invari ant to a permutation of the keys and values, and equiv ari ant to a permutation of the queries, as it would permute the resulting tensor similarly.",
+    "target": "마스킹이 없을 때 어텐션 연산자, 그리고 이에 따라 멀티헤드 어텐션 층은 키와 값의 순열에 대해 <u>불변(invariant)</u>이고 쿼리의 순열에 대해서는 결과 텐서도 동일하게 순열되므로 <u>등변(equivariant)</u>이라는 점에 주목할 만하다."
+  },
+  {
+    "id": "p97-b5",
+    "page": 97,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "97",
+    "target": ""
+  },
+  {
+    "id": "p98-b0",
+    "page": 98,
+    "bbox": [
+      8.24,
+      14.2,
+      138.07,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.9 Token embedding",
+    "target": "4.9 토큰 임베딩"
+  },
+  {
+    "id": "p98-b1",
+    "page": 98,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      91.45
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "In many situations, we need to convert discrete tokens into vectors. This can be done with an em bed ding layer layer , which consists of a lookup table that directly maps integers to vectors.",
+    "target": "많은 상황에서 이산 토큰을 벡터로 변환해야 한다. 이는 정수를 벡터로 직접 사상하는 룩업 테이블로 구성된 <u>임베딩 층(embedding layer)</u>으로 수행할 수 있다."
+  },
+  {
+    "id": "p98-b2",
+    "page": 98,
+    "bbox": [
+      7.69,
+      103.48,
+      220.29,
+      155.24
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Such a layer is defined by two hy per -pa ram eters : the number N of possible token values, and the dimension D of the output vectors, and one trainable N ×D weight matrix M.",
+    "target": "이러한 층은 두 가지 <u>하이퍼파라미터</u>—가능한 토큰 값의 개수 <i>N</i>과 출력 벡터의 차원 <i>D</i>—와 훈련 가능한 하나의 <i>N</i> × <i>D</i> 가중치 행렬 <i>M</i>으로 정의된다."
+  },
+  {
+    "id": "p98-b3",
+    "page": 98,
+    "bbox": [
+      8.24,
+      167.07,
+      220.3,
+      220.37
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Given as input an integer tensor X of dimension D1 ×···×DK and values in {0,...,N −1} such a layer returns a real-valued tensor Y of dimension D1 ×···×DK ×D with",
+    "target": "차원이 <i>D</i><sub>1</sub> × ··· × <i>D</i><sub><i>K</i></sub>이고 값이 {0, ..., <i>N</i> − 1}인 정수 텐서 <i>X</i>가 입력으로 주어지면, 이 층은 차원이 <i>D</i><sub>1</sub> × ··· × <i>D</i><sub><i>K</i></sub> × <i>D</i>인 실수 텐서 <i>Y</i>를 다음과 같이 반환한다:"
+  },
+  {
+    "id": "p98-b4",
+    "page": 98,
+    "bbox": [
+      18.2,
+      235.27,
+      71.28,
+      247.37
+    ],
+    "font_size": 10.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "∀d1,...,dK,",
+    "target": ""
+  },
+  {
+    "id": "p98-b5",
+    "page": 98,
+    "bbox": [
+      56.15,
+      251.95,
+      208.49,
+      263.91
+    ],
+    "font_size": 10.52,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y [d1,...,dK] = M[X[d1,...,dK]].",
+    "target": ""
+  },
+  {
+    "id": "p98-b6",
+    "page": 98,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "98",
+    "target": ""
+  },
+  {
+    "id": "p99-b0",
+    "page": 99,
+    "bbox": [
+      8.24,
+      14.2,
+      155.92,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.10 Positional encoding",
+    "target": "4.10 위치 인코딩"
+  },
+  {
+    "id": "p99-b1",
+    "page": 99,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      159.19
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "While the processing of a fully fully con con nected layer layer is specific to both the positions of the features in the input tensor and to the positions of the resulting activations in the output tensor, con con vo lulu lutional lay lay ers and Multi Multi -Head At At ten tion lay lay ers are oblivious to the absolute position in the tensor. This is key to their strong inin invari ance and inin induc tive bias , which is beneficial for dealing with a stationary signal.",
+    "target": "<u>완전 연결 층</u>의 처리는 입력 텐서 내 특징의 위치와 출력 텐서 내 결과 활성화의 위치 모두에 특정적인 반면, <u>합성곱 층</u>과 <u>멀티헤드 어텐션 층</u>은 텐서 내 절대 위치를 알지 못한다. 이는 정상 신호를 다루는 데 유리한 강력한 <u>불변성(invariance)</u>과 <u>귀납 편향</u>의 핵심이다."
+  },
+  {
+    "id": "p99-b2",
+    "page": 99,
+    "bbox": [
+      8.24,
+      171.22,
+      220.3,
+      276.98
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "However, this can be an issue in certain situations where proper processing has to access the absolute positioning. This is the case, for instance, for image synthesis, where the statistics of a scene are not totally stationary, or in natural language processing, where the relative positions of words strongly modulate the meaning of a sentence.",
+    "target": "그러나 적절한 처리를 위해 절대 위치 정보에 접근해야 하는 상황에서는 문제가 될 수 있다. 예를 들어 장면의 통계가 완전히 정상적이지 않은 이미지 합성이나, 단어의 상대적 위치가 문장의 의미를 크게 좌우하는 자연어 처리가 그렇다."
+  },
+  {
+    "id": "p99-b3",
+    "page": 99,
+    "bbox": [
+      7.84,
+      289.01,
+      220.3,
+      381.21
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The standard way of coping with this problem is to add or concatenate to the feature representation, at every position, a po po sisisisisisisisisisisitional en en cod ing , which is a feature vector that depends on the position in the tensor. This positional encoding can be learned as other layer parameters, or defined analytically.",
+    "target": "이 문제를 해결하는 표준 방법은 모든 위치의 특징 표현에 텐서 내 위치에 따라 달라지는 특징 벡터인 <u>위치 인코딩(positional encoding)</u>을 더하거나 이어붙이는 것이다. 이 위치 인코딩은 다른 층 파라미터처럼 학습할 수도 있고 해석적으로 정의할 수도 있다."
+  },
+  {
+    "id": "p99-b4",
+    "page": 99,
+    "bbox": [
+      8.24,
+      393.25,
+      219.65,
+      404.15
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "For instance, in the original Trans Trans former model,",
+    "target": "예를 들어 원래의 <u>트랜스포머</u> 모델에서는"
+  },
+  {
+    "id": "p99-b5",
+    "page": 99,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "99",
+    "target": ""
+  },
+  {
+    "id": "p100-b0",
+    "page": 100,
+    "bbox": [
+      8.24,
+      16.18,
+      218.46,
+      67.74
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "for a series of vectors of dimension D, Vaswani et al. [2017] add an encoding of the sequence index as a series of sines and cosines at various frequencies:",
+    "target": "<i>D</i>차원 벡터 열에 대해 Vaswani et al. [2017]은 다양한 주파수의 사인과 코사인 열로 시퀀스 인덱스의 인코딩을 더한다:"
+  },
+  {
+    "id": "p100-b1",
+    "page": 100,
+    "bbox": [
+      19.11,
+      84.53,
+      84.85,
+      121.15
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "pos-enc[t,d] =  ",
+    "target": ""
+  },
+  {
+    "id": "p100-b2",
+    "page": 100,
+    "bbox": [
+      63.72,
+      129.87,
+      73.42,
+      140.78
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "",
+    "target": ""
+  },
+  {
+    "id": "p100-b3",
+    "page": 100,
+    "bbox": [
+      78.87,
+      105.12,
+      92.27,
+      116.03
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "sin",
+    "target": ""
+  },
+  {
+    "id": "p100-b4",
+    "page": 100,
+    "bbox": [
+      92.27,
+      100.86,
+      98.78,
+      111.76
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0010",
+    "target": ""
+  },
+  {
+    "id": "p100-b5",
+    "page": 100,
+    "bbox": [
+      99.98,
+      103.12,
+      119.71,
+      120.15
+    ],
+    "font_size": 6.77,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "t T d/D",
+    "target": ""
+  },
+  {
+    "id": "p100-b6",
+    "page": 100,
+    "bbox": [
+      121.6,
+      100.86,
+      128.11,
+      111.76
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0011",
+    "target": ""
+  },
+  {
+    "id": "p100-b7",
+    "page": 100,
+    "bbox": [
+      155.4,
+      102.74,
+      194.99,
+      116.03
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "if d ∈2N",
+    "target": ""
+  },
+  {
+    "id": "p100-b8",
+    "page": 100,
+    "bbox": [
+      78.87,
+      124.76,
+      93.47,
+      135.67
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "cos",
+    "target": ""
+  },
+  {
+    "id": "p100-b9",
+    "page": 100,
+    "bbox": [
+      93.48,
+      120.49,
+      99.99,
+      131.4
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0010",
+    "target": ""
+  },
+  {
+    "id": "p100-b10",
+    "page": 100,
+    "bbox": [
+      101.19,
+      122.76,
+      136.09,
+      139.79
+    ],
+    "font_size": 6.42,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "t T (d−1)/D",
+    "target": ""
+  },
+  {
+    "id": "p100-b11",
+    "page": 100,
+    "bbox": [
+      137.97,
+      120.49,
+      144.49,
+      131.4
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0011",
+    "target": ""
+  },
+  {
+    "id": "p100-b12",
+    "page": 100,
+    "bbox": [
+      155.4,
+      124.56,
+      201.84,
+      135.46
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "otherwise,",
+    "target": ""
+  },
+  {
+    "id": "p100-b13",
+    "page": 100,
+    "bbox": [
+      7.83,
+      151.24,
+      69.64,
+      163.81
+    ],
+    "font_size": 10.64,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "with T = 104.",
+    "target": ""
+  },
+  {
+    "id": "p100-b14",
+    "page": 100,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "100",
+    "target": ""
+  }
+]
