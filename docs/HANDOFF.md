@@ -9,18 +9,17 @@
 - **M1 (완료)**: 2장(`translations/ch02.json`, pp. 20–24), 3장(`translations/ch03.json`, pp. 25–58)
 - **M2 (완료)**: 4장(`translations/ch04.json`, pp. 59–100), 5장(`translations/ch05.json`, pp. 101–118) 완료
 - **M3 (완료)**: 6장(`translations/ch06.json`, pp. 119–140), 7장(`translations/ch07.json`, pp. 141–148), 8장(`translations/ch08.json`, pp. 149–160) 완료
-- **M4 (진행 중)**: `missing_bits`(`translations/missing_bits.json`, pp. 161–166) 완료
+- **M4 (진행 중)**: `missing_bits`(`translations/missing_bits.json`, pp. 161–166), `front`(`translations/front.json`, pp. 1–10) 완료
 - **최신 빌드/QA 결과**:
-  - `Built dist/lbdl-ko.pdf (189 pages): replaced=559, overflows=0, low_scale(<0.62)=0, unmapped_links=0`
-  - `QA summary: pages=189, replaced=559, overflows=0, low_scale(<0.62)=0, unmapped_links=0, links=1002/1002` (`[PASS]`)
+  - `Built dist/lbdl-ko.pdf (189 pages): replaced=605, overflows=0, low_scale(<0.62)=0, unmapped_links=0`
+  - `QA summary: pages=189, replaced=605, overflows=0, low_scale(<0.62)=0, unmapped_links=0, links=1002/1002` (`[PASS]`)
 
 ## 2. 다음 작업 순서
-1. **M4 — Front Matter (`front.json` pp. 1–10)**
+1. **M4 — Back Matter (`back.json` pp. 167–189)**
    ```bash
-   uv run python src/extract.py --pdf vendor/lbdl.pdf --pages 1-10 --out translations/front.json
+   uv run python src/extract.py --pdf vendor/lbdl.pdf --pages 167-189 --out translations/back.json
    ```
-2. **M4 — Back Matter (`back.json` pp. 167–189)**
-3. **M5 — CI/Release (`.github/workflows/build.yml`, `README.md`)**
+2. **M5 — CI/Release (`.github/workflows/build.yml`, `README.md`)**
 
 ## 3. 핵심 작업 규칙 및 합의 사항
 - 상세 규칙은 `AGENTS.md` 준수.

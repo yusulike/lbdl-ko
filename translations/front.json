@@ -1,0 +1,914 @@
+[
+  {
+    "id": "p1-b0",
+    "page": 1,
+    "bbox": [
+      48.12,
+      81.86,
+      179.1,
+      102.52
+    ],
+    "font_size": 20.66,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The Little Book",
+    "target": "작은 책으로 읽는"
+  },
+  {
+    "id": "p1-b1",
+    "page": 1,
+    "bbox": [
+      51.05,
+      113.41,
+      175.64,
+      164.37
+    ],
+    "font_size": 20.66,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "of Deep Learning",
+    "target": "딥러닝 입문"
+  },
+  {
+    "id": "p1-b2",
+    "page": 1,
+    "bbox": [
+      74.1,
+      192.34,
+      152.59,
+      204.29
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "François Fleuret",
+    "target": ""
+  },
+  {
+    "id": "p2-b0",
+    "page": 2,
+    "bbox": [
+      8.24,
+      189.07,
+      220.3,
+      213.53
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "François Fleuret is a professor of computer science at the University of Geneva, Switzerland.",
+    "target": "프랑수아 플뢰레(François Fleuret)는 스위스 제네바 대학교 컴퓨터과학과 교수다."
+  },
+  {
+    "id": "p2-b1",
+    "page": 2,
+    "bbox": [
+      7.91,
+      225.56,
+      220.29,
+      263.57
+    ],
+    "font_size": 10.99,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The cover illustration is a schematic of the Neocognitron by Fukushima [1980], a key ancestor of deep neural networks.",
+    "target": "표지 그림은 심층 신경망의 핵심 선구자인 Fukushima [1980]의 네오코그니트론(Neocognitron) 도식이다."
+  },
+  {
+    "id": "p2-b2",
+    "page": 2,
+    "bbox": [
+      7.91,
+      275.6,
+      220.12,
+      286.51
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "This ebook is formatted to fit on a phone screen.",
+    "target": "이 전자책은 스마트폰 화면에 맞게 편집되었다."
+  },
+  {
+    "id": "p3-b0",
+    "page": 3,
+    "bbox": [
+      8.24,
+      56.57,
+      94.18,
+      81.35
+    ],
+    "font_size": 24.79,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Contents",
+    "target": "목차"
+  },
+  {
+    "id": "p3-b1",
+    "page": 3,
+    "bbox": [
+      8.24,
+      125.79,
+      218.45,
+      136.7
+    ],
+    "font_size": 10.91,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Contents 5",
+    "target": "목차 ································ 5"
+  },
+  {
+    "id": "p3-b2",
+    "page": 3,
+    "bbox": [
+      8.24,
+      152.63,
+      218.45,
+      164.59
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "List of figures 7",
+    "target": "그림 목차 ··························· 7"
+  },
+  {
+    "id": "p3-b3",
+    "page": 3,
+    "bbox": [
+      8.24,
+      180.27,
+      218.45,
+      192.23
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Foreword 8",
+    "target": "서문 ································ 8"
+  },
+  {
+    "id": "p3-b4",
+    "page": 3,
+    "bbox": [
+      8.24,
+      207.91,
+      218.45,
+      219.86
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "I Foundations 10",
+    "target": "I 기초 ······························ 10"
+  },
+  {
+    "id": "p3-b5",
+    "page": 3,
+    "bbox": [
+      8.24,
+      226.94,
+      218.46,
+      293.42
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "1 Machine Learning 11 1.1 Learning from data . . . . . . . 12 1.2 Basis function regression . . . . 14 1.3 Under and overfitting . . . . . . 16 1.4 Categories of models . . . . . . 18",
+    "target": "<b>1 기계학습</b> ······················· 11<br>1.1 데이터로부터 학습하기 ··········· 12<br>1.2 기저 함수 회귀 ·················· 14<br>1.3 과소적합과 과적합 ··············· 16<br>1.4 모델의 범주 ····················· 18"
+  },
+  {
+    "id": "p3-b6",
+    "page": 3,
+    "bbox": [
+      8.24,
+      301.26,
+      218.46,
+      339.71
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "2 Efficient Computation 20 2.1 GPUs, TPUs, and batches . . . . 21 2.2 Tensors . . . . . . . . . . . . . . 23",
+    "target": "<b>2 효율적 계산</b> ···················· 20<br>2.1 GPU, TPU와 배치 ················ 21<br>2.2 텐서 ···························· 23"
+  },
+  {
+    "id": "p3-b7",
+    "page": 3,
+    "bbox": [
+      8.24,
+      347.54,
+      218.46,
+      400.01
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "3 Training 25 3.1 Losses . . . . . . . . . . . . . . 26 3.2 Autoregressive models . . . . . 30 3.3 Gradient descent . . . . . . . . 35",
+    "target": "<b>3 학습</b> ··························· 25<br>3.1 손실 함수 ······················· 26<br>3.2 자기회귀 모델 ··················· 30<br>3.3 경사 하강법 ····················· 35"
+  },
+  {
+    "id": "p3-b8",
+    "page": 3,
+    "bbox": [
+      111.26,
+      411.06,
+      115.43,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "3",
+    "target": ""
+  },
+  {
+    "id": "p4-b0",
+    "page": 4,
+    "bbox": [
+      27.76,
+      16.18,
+      218.46,
+      83.16
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "3.4 Backpropagation . . . . . . . . 40 3.5 The value of depth . . . . . . . 45 3.6 Training protocols . . . . . . . 48 3.7 The benefits of scale . . . . . . 52 3.8 Large-Scale Parallel Training . . 57",
+    "target": "3.4 역전파 ·························· 40<br>3.5 깊이의 가치 ····················· 45<br>3.6 학습 프로토콜 ··················· 48<br>3.7 규모의 이점 ····················· 52<br>3.8 대규모 병렬 학습 ················ 57"
+  },
+  {
+    "id": "p4-b1",
+    "page": 4,
+    "bbox": [
+      8.24,
+      99.61,
+      218.45,
+      111.56
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "II Deep Models 59",
+    "target": "II 심층 모델 ························ 59"
+  },
+  {
+    "id": "p4-b2",
+    "page": 4,
+    "bbox": [
+      8.24,
+      118.64,
+      218.46,
+      269.23
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4 Model Components 60 4.1 The notion of layer . . . . . . . 61 4.2 Linear layers . . . . . . . . . . . 63 4.3 Activation functions . . . . . . 73 4.4 Pooling . . . . . . . . . . . . . . 76 4.5 Dropout . . . . . . . . . . . . . 79 4.6 Normalizing layers . . . . . . . 82 4.7 Skip connections . . . . . . . . 87 4.8 Attention layers . . . . . . . . . 90 4.9 Token embedding . . . . . . . . 98 4.10 Positional encoding . . . . . . . 99",
+    "target": "<b>4 모델 구성 요소</b> ················· 60<br>4.1 계층의 개념 ····················· 61<br>4.2 선형 계층 ······················· 63<br>4.3 활성화 함수 ····················· 73<br>4.4 풀링 ···························· 76<br>4.5 드롭아웃 ························ 79<br>4.6 정규화 계층 ····················· 82<br>4.7 스킵 연결 ······················· 87<br>4.8 어텐션 계층 ····················· 90<br>4.9 토큰 임베딩 ····················· 98<br>4.10 위치 인코딩 ···················· 99"
+  },
+  {
+    "id": "p4-b3",
+    "page": 4,
+    "bbox": [
+      8.24,
+      277.07,
+      218.46,
+      329.53
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "5 Architectures 101 5.1 Multi-Layer Perceptrons . . . . 102 5.2 Convolutional networks . . . . 104 5.3 Attention models . . . . . . . . 111",
+    "target": "<b>5 아키텍처</b> ······················· 101<br>5.1 다층 퍼셉트론 ··················· 102<br>5.2 합성곱 신경망 ··················· 104<br>5.3 어텐션 모델 ····················· 111"
+  },
+  {
+    "id": "p4-b4",
+    "page": 4,
+    "bbox": [
+      8.24,
+      345.98,
+      218.45,
+      357.93
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "III Applications 119",
+    "target": "III 응용 ···························· 119"
+  },
+  {
+    "id": "p4-b5",
+    "page": 4,
+    "bbox": [
+      8.24,
+      365.01,
+      218.46,
+      403.45
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "6 Prediction 120 6.1 Image denoising . . . . . . . . . 121 6.2 Image classification . . . . . . . 123",
+    "target": "<b>6 예측</b> ··························· 120<br>6.1 이미지 잡음 제거 ················ 121<br>6.2 이미지 분류 ····················· 123"
+  },
+  {
+    "id": "p4-b6",
+    "page": 4,
+    "bbox": [
+      111.26,
+      411.06,
+      115.43,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "4",
+    "target": ""
+  },
+  {
+    "id": "p5-b0",
+    "page": 5,
+    "bbox": [
+      27.76,
+      16.18,
+      218.46,
+      83.16
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "6.3 Object detection . . . . . . . . . 124 6.4 Semantic segmentation . . . . . 129 6.5 Speech recognition . . . . . . . 132 6.6 Text-image representations . . . 134 6.7 Reinforcement learning . . . . . 137",
+    "target": "6.3 객체 탐지 ······················· 124<br>6.4 의미론적 분할 ··················· 129<br>6.5 음성 인식 ······················· 132<br>6.6 텍스트-이미지 표현 ·············· 134<br>6.7 강화학습 ························ 137"
+  },
+  {
+    "id": "p5-b1",
+    "page": 5,
+    "bbox": [
+      8.24,
+      91.0,
+      218.46,
+      129.45
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "7 Synthesis 141 7.1 Text generation . . . . . . . . . 142 7.2 Image generation . . . . . . . . 145",
+    "target": "<b>7 생성</b> ··························· 141<br>7.1 텍스트 생성 ····················· 142<br>7.2 이미지 생성 ····················· 145"
+  },
+  {
+    "id": "p5-b2",
+    "page": 5,
+    "bbox": [
+      8.24,
+      137.29,
+      218.46,
+      203.77
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "8 The Compute Schism 149 8.1 Prompt Engineering . . . . . . 150 8.2 Quantization . . . . . . . . . . . 153 8.3 Adapters . . . . . . . . . . . . . 156 8.4 Model merging . . . . . . . . . 159",
+    "target": "<b>8 연산의 양극화</b> ·················· 149<br>8.1 프롬프트 엔지니어링 ············· 150<br>8.2 양자화 ·························· 153<br>8.3 어댑터 ·························· 156<br>8.4 모델 병합 ······················· 159"
+  },
+  {
+    "id": "p5-b3",
+    "page": 5,
+    "bbox": [
+      8.24,
+      220.21,
+      218.45,
+      232.16
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The missing bits 161",
+    "target": "다루지 못한 주제들 ················· 161"
+  },
+  {
+    "id": "p5-b4",
+    "page": 5,
+    "bbox": [
+      8.24,
+      247.84,
+      218.45,
+      259.8
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Bibliography 167",
+    "target": "참고문헌 ··························· 167"
+  },
+  {
+    "id": "p5-b5",
+    "page": 5,
+    "bbox": [
+      8.24,
+      275.48,
+      218.45,
+      287.44
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Index 179",
+    "target": "색인 ······························· 179"
+  },
+  {
+    "id": "p5-b6",
+    "page": 5,
+    "bbox": [
+      111.26,
+      411.06,
+      115.43,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "5",
+    "target": ""
+  },
+  {
+    "id": "p6-b0",
+    "page": 6,
+    "bbox": [
+      8.24,
+      56.57,
+      145.81,
+      81.35
+    ],
+    "font_size": 24.79,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "List of Figures",
+    "target": "그림 목차"
+  },
+  {
+    "id": "p6-b1",
+    "page": 6,
+    "bbox": [
+      8.24,
+      120.59,
+      218.45,
+      145.05
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "1.1 Kernel regression . . . . . . . . . . 14 1.2 Overfitting of kernel regression . . 16",
+    "target": "1.1 커널 회귀 ······················· 14<br>1.2 커널 회귀의 과적합 ·············· 16"
+  },
+  {
+    "id": "p6-b2",
+    "page": 6,
+    "bbox": [
+      8.24,
+      157.65,
+      218.45,
+      249.85
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "3.1 Causal autoregressive model . . . . 32 3.2 Gradient descent . . . . . . . . . . . 36 3.3 Backpropagation . . . . . . . . . . . 40 3.4 Feature warping . . . . . . . . . . . 46 3.5 Training and validation losses . . . 49 3.6 Scaling laws . . . . . . . . . . . . . 53 3.7 Model training costs . . . . . . . . . 55",
+    "target": "3.1 인과적 자기회귀 모델 ············ 32<br>3.2 경사 하강법 ····················· 36<br>3.3 역전파 ·························· 40<br>3.4 특징 왜곡 ······················· 46<br>3.5 학습 및 검증 손실 ··············· 49<br>3.6 스케일링 법칙 ··················· 53<br>3.7 모델 학습 비용 ·················· 55"
+  },
+  {
+    "id": "p6-b3",
+    "page": 6,
+    "bbox": [
+      8.24,
+      262.46,
+      218.45,
+      395.31
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.1 1D convolution . . . . . . . . . . . . 65 4.2 2D convolution . . . . . . . . . . . . 66 4.3 Stride, padding, and dilation . . . . 67 4.4 Receptive field . . . . . . . . . . . . 70 4.5 Activation functions . . . . . . . . . 74 4.6 Max pooling . . . . . . . . . . . . . 77 4.7 Dropout . . . . . . . . . . . . . . . . 80 4.8 Dropout 2D . . . . . . . . . . . . . . 81 4.9 Batch normalization . . . . . . . . . 83 4.10 Skip connections . . . . . . . . . . . 88",
+    "target": "4.1 1D 합성곱 ······················· 65<br>4.2 2D 합성곱 ······················· 66<br>4.3 스트라이드, 패딩, 팽창 ·········· 67<br>4.4 수용장 ·························· 70<br>4.5 활성화 함수 ····················· 74<br>4.6 최대 풀링 ······················· 77<br>4.7 드롭아웃 ························ 80<br>4.8 2D 드롭아웃 ····················· 81<br>4.9 배치 정규화 ····················· 83<br>4.10 스킵 연결 ······················ 88"
+  },
+  {
+    "id": "p6-b4",
+    "page": 6,
+    "bbox": [
+      111.26,
+      411.06,
+      115.43,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "6",
+    "target": ""
+  },
+  {
+    "id": "p7-b0",
+    "page": 7,
+    "bbox": [
+      8.24,
+      16.18,
+      218.45,
+      54.19
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "4.11 Attention operator interpretation . 91 4.12 Complete attention operator . . . . 93 4.13 Multi-Head Attention layer . . . . . 95",
+    "target": "4.11 어텐션 연산자의 해석 ··········· 91<br>4.12 완전한 어텐션 연산자 ··········· 93<br>4.13 멀티헤드 어텐션 계층 ··········· 95"
+  },
+  {
+    "id": "p7-b1",
+    "page": 7,
+    "bbox": [
+      8.24,
+      66.79,
+      218.45,
+      186.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "5.1 Multi-Layer Perceptron . . . . . . . 102 5.2 LeNet-like convolutional model . . 105 5.3 Residual block . . . . . . . . . . . . 106 5.4 Downscaling residual block . . . . . 107 5.5 ResNet-50 . . . . . . . . . . . . . . . 108 5.6 Transformer components . . . . . . 112 5.7 Transformer . . . . . . . . . . . . . 113 5.8 GPT model . . . . . . . . . . . . . . 115 5.9 ViT model . . . . . . . . . . . . . . 117",
+    "target": "5.1 다층 퍼셉트론 ··················· 102<br>5.2 LeNet형 합성곱 모델 ············· 105<br>5.3 잔차 블록 ······················· 106<br>5.4 다운스케일링 잔차 블록 ·········· 107<br>5.5 ResNet-50 ······················· 108<br>5.6 트랜스포머 구성 요소 ············ 112<br>5.7 트랜스포머 ······················ 113<br>5.8 GPT 모델 ························ 115<br>5.9 ViT 모델 ························ 117"
+  },
+  {
+    "id": "p7-b2",
+    "page": 7,
+    "bbox": [
+      8.24,
+      198.69,
+      218.45,
+      263.8
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "6.1 Convolutional object detector . . . 125 6.2 Object detection with SSD . . . . . 126 6.3 Semantic segmentation with PSP . . 130 6.4 CLIP zero-shot prediction . . . . . . 136 6.5 DQN state value evolution . . . . . 139",
+    "target": "6.1 합성곱 객체 탐지기 ·············· 125<br>6.2 SSD를 이용한 객체 탐지 ·········· 126<br>6.3 PSP를 이용한 의미론적 분할 ······ 130<br>6.4 CLIP 제로샷 예측 ················ 136<br>6.5 DQN 상태 가치 변화 ·············· 139"
+  },
+  {
+    "id": "p7-b3",
+    "page": 7,
+    "bbox": [
+      8.24,
+      276.4,
+      218.45,
+      300.86
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "7.1 Few-shot prediction with a GPT . . 143 7.2 Denoising diffusion . . . . . . . . . 146",
+    "target": "7.1 GPT의 퓨샷 예측 ················· 143<br>7.2 잡음 제거 확산 ·················· 146"
+  },
+  {
+    "id": "p7-b4",
+    "page": 7,
+    "bbox": [
+      8.24,
+      313.46,
+      218.45,
+      337.92
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "8.1 Chain-of-thought . . . . . . . . . . 151 8.2 Quantization . . . . . . . . . . . . . 154",
+    "target": "8.1 사고의 연쇄 ····················· 151<br>8.2 양자화 ·························· 154"
+  },
+  {
+    "id": "p7-b5",
+    "page": 7,
+    "bbox": [
+      111.26,
+      411.06,
+      115.43,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "7",
+    "target": ""
+  },
+  {
+    "id": "p8-b0",
+    "page": 8,
+    "bbox": [
+      8.24,
+      56.57,
+      97.77,
+      81.35
+    ],
+    "font_size": 24.79,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Foreword",
+    "target": "서문"
+  },
+  {
+    "id": "p8-b1",
+    "page": 8,
+    "bbox": [
+      7.69,
+      129.98,
+      220.3,
+      235.73
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The current period of progress in artificial intelligence was triggered when Krizhevsky et al. [2012] demonstrated that an ar arar tititititititititititififififififififififificial neu ral net work designed twenty years earlier [LeCun et al., 1989] could outperform complex state-of-the-art image recognition methods by a huge margin, simply by being a hundred times larger and trained on a similarly scaled-up dataset.",
+    "target": "현재의 인공지능 발전 물결은 Krizhevsky et al. [2012]이 20년 전에 설계된 <u>인공 신경망(artificial neural network)</u> [LeCun et al., 1989]을 단순히 100배 더 크게 만들고 그에 맞춰 확장된 데이터셋으로 학습시키는 것만으로, 복잡한 최신 이미지 인식 기법들을 큰 격차로 능가할 수 있음을 증명하면서 시작되었다."
+  },
+  {
+    "id": "p8-b2",
+    "page": 8,
+    "bbox": [
+      7.69,
+      247.76,
+      220.29,
+      312.87
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "This breakthrough was made possible thanks to Graph ics Pro cess ing Units (GPUs ), highly parallel consumer-grade computing devices developed for real-time image synthesis and repurposed for artificial neural networks.",
+    "target": "이 돌파구는 실시간 이미지 합성을 위해 개발된 고병렬 소비자용 연산 장치이자 인공 신경망용으로 재활용된 <u>그래픽 처리 장치(GPU)</u> 덕분에 가능해졌다."
+  },
+  {
+    "id": "p8-b3",
+    "page": 8,
+    "bbox": [
+      7.69,
+      324.9,
+      220.3,
+      403.56
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Since then, under the umbrella term of “deep learn ing ,” innovations in the structures of these networks, the strategies to train them, and dedicated hardware have allowed for an exponential increase in both their size and the quantity of training data they take advantage of [Sevilla",
+    "target": "그 이후 “<u>딥러닝(deep learning)</u>”이라는 포괄적 용어 아래, 신경망 구조와 학습 전략, 전용 하드웨어의 혁신이 이어지면서 모델 크기와 활용 가능한 학습 데이터 양이 모두 기하급수적으로 증가했다 [Sevilla"
+  },
+  {
+    "id": "p8-b4",
+    "page": 8,
+    "bbox": [
+      111.26,
+      411.06,
+      115.43,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "8",
+    "target": ""
+  },
+  {
+    "id": "p9-b0",
+    "page": 9,
+    "bbox": [
+      8.24,
+      16.18,
+      220.3,
+      94.83
+    ],
+    "font_size": 10.99,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "et al., 2022]. This has resulted in a wave of successful applications across technical domains, from computer vision and robotics to speech processing, and since 2020 in the development of Large Language Models with general protoreasoning capabilities [Chowdhery et al., 2022].",
+    "target": "et al., 2022]. 그 결과 컴퓨터 비전과 로보틱스부터 음성 처리에 이르기까지 다양한 기술 분야에서 성공적인 응용이 쏟아졌으며, 2020년 이후에는 범용 원시 추론 능력을 갖춘 대규모 언어 모델이 개발되었다 [Chowdhery et al., 2022]."
+  },
+  {
+    "id": "p9-b1",
+    "page": 9,
+    "bbox": [
+      7.86,
+      106.87,
+      220.29,
+      185.52
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Although the bulk of deep learning is not difficult to understand, it combines diverse components such as linear algebra, calculus, probabilities, optimization, signal processing, programming, algorithmics, and high-performance computing, making it complicated to learn.",
+    "target": "딥러닝의 핵심 내용은 이해하기 어렵지 않지만, 선형대수학, 미적분학, 확률론, 최적화, 신호 처리, 프로그래밍, 알고리즘, 고성능 컴퓨팅 등 다양한 분야가 결합되어 있어 배우기가 까다롭다."
+  },
+  {
+    "id": "p9-b2",
+    "page": 9,
+    "bbox": [
+      8.24,
+      197.55,
+      220.29,
+      276.21
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Instead of trying to be exhaustive, this little book is limited to the background necessary to understand a few important models. This proved to be a popular approach, resulting in more than 500,000 downloads of the PDF file in the 12 months following its announcement on Twitter.",
+    "target": "이 작은 책은 모든 내용을 망라하려 하지 않고 몇 가지 중요한 모델을 이해하는 데 필요한 배경지식만으로 범위를 한정했다. 이 접근법은 큰 호응을 얻어 트위터 공개 후 12개월 동안 PDF 파일이 50만 회 이상 다운로드되었다."
+  },
+  {
+    "id": "p9-b3",
+    "page": 9,
+    "bbox": [
+      8.24,
+      288.24,
+      218.73,
+      299.15
+    ],
+    "font_size": 10.82,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "If you did not get this book from its official URL",
+    "target": "이 책을 공식 URL에서 내려받지 않았다면"
+  },
+  {
+    "id": "p9-b4",
+    "page": 9,
+    "bbox": [
+      39.5,
+      311.18,
+      186.26,
+      322.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "https://fleuret.org/public/lbdl.pdf",
+    "target": ""
+  },
+  {
+    "id": "p9-b5",
+    "page": 9,
+    "bbox": [
+      8.24,
+      334.12,
+      220.29,
+      358.58
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "please do so, to allow the estimation of the number of readers.",
+    "target": "독자 수 집계를 위해 공식 주소에서 내려받아 주길 바란다."
+  },
+  {
+    "id": "p9-b6",
+    "page": 9,
+    "bbox": [
+      145.63,
+      382.01,
+      219.65,
+      392.92
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "François Fleuret,",
+    "target": ""
+  },
+  {
+    "id": "p9-b7",
+    "page": 9,
+    "bbox": [
+      160.65,
+      395.56,
+      218.7,
+      406.47
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "May 19, 2024",
+    "target": "2024년 5월 19일"
+  },
+  {
+    "id": "p9-b8",
+    "page": 9,
+    "bbox": [
+      111.26,
+      411.06,
+      115.43,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "9",
+    "target": ""
+  },
+  {
+    "id": "p10-b0",
+    "page": 10,
+    "bbox": [
+      81.79,
+      158.6,
+      144.9,
+      183.39
+    ],
+    "font_size": 24.79,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Part I",
+    "target": "제1부"
+  },
+  {
+    "id": "p10-b1",
+    "page": 10,
+    "bbox": [
+      47.08,
+      208.42,
+      179.61,
+      233.2
+    ],
+    "font_size": 24.79,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Foundations",
+    "target": "기초"
+  },
+  {
+    "id": "p10-b2",
+    "page": 10,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "10",
+    "target": ""
+  }
+]
