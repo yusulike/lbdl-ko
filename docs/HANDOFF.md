@@ -8,14 +8,15 @@
 - **M0 (완료)**: 파이프라인(`src/fetch_assets.py`, `src/extract.py`, `src/build_pdf.py`, `src/qa_check.py`), `glossary.yml`, `AGENTS.md`, 1장(`translations/ch01.json`, pp. 11–19)
 - **M1 (완료)**: 2장(`translations/ch02.json`, pp. 20–24), 3장(`translations/ch03.json`, pp. 25–58)
 - **M2 (완료)**: 4장(`translations/ch04.json`, pp. 59–100), 5장(`translations/ch05.json`, pp. 101–118) 완료
+- **M3 (진행 중)**: 6장(`translations/ch06.json`, pp. 119–140) 완료
 - **최신 빌드/QA 결과**:
-  - `Built dist/lbdl-ko.pdf (189 pages): replaced=386, overflows=0, low_scale(<0.62)=0, unmapped_links=0`
-  - `QA summary: pages=189, replaced=386, overflows=0, low_scale(<0.62)=0, unmapped_links=0, links=1002/1002` (`[PASS]`)
+  - `Built dist/lbdl-ko.pdf (189 pages): replaced=456, overflows=0, low_scale(<0.62)=0, unmapped_links=0`
+  - `QA summary: pages=189, replaced=456, overflows=0, low_scale(<0.62)=0, unmapped_links=0, links=1002/1002` (`[PASS]`)
 
 ## 2. 다음 작업 순서
-1. **M3 — 6~8장 (`ch06.json` pp. 119–140, `ch07.json` pp. 141–148, `ch08.json` pp. 149–160)**
+1. **M3 — 7~8장 (`ch07.json` pp. 141–148, `ch08.json` pp. 149–160)**
    ```bash
-   uv run python src/extract.py --pdf vendor/lbdl.pdf --pages 119-140 --out translations/ch06.json
+   uv run python src/extract.py --pdf vendor/lbdl.pdf --pages 141-148 --out translations/ch07.json
    ```
 2. **M4 — Front/Back & Missing Bits (`missing_bits.json` pp. 161–166, `front.json` pp. 1–10, `back.json` pp. 167–189)**
 3. **M5 — CI/Release (`.github/workflows/build.yml`, `README.md`)**

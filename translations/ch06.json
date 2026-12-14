@@ -1,0 +1,1906 @@
+[
+  {
+    "id": "p119-b0",
+    "page": 119,
+    "bbox": [
+      74.5,
+      158.6,
+      152.19,
+      183.39
+    ],
+    "font_size": 24.79,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Part III",
+    "target": "제3부"
+  },
+  {
+    "id": "p119-b1",
+    "page": 119,
+    "bbox": [
+      46.28,
+      208.42,
+      179.64,
+      233.2
+    ],
+    "font_size": 24.79,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Applications",
+    "target": "응용"
+  },
+  {
+    "id": "p119-b2",
+    "page": 119,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "119",
+    "target": ""
+  },
+  {
+    "id": "p120-b0",
+    "page": 120,
+    "bbox": [
+      8.24,
+      54.3,
+      107.78,
+      103.32
+    ],
+    "font_size": 19.38,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Chapter 6 Prediction",
+    "target": "6장 예측"
+  },
+  {
+    "id": "p120-b1",
+    "page": 120,
+    "bbox": [
+      7.86,
+      151.9,
+      220.29,
+      203.45
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A first category of applications, such as face recognition, sentiment analysis, object detection, or speech recognition, requires predicting an unknown value from an available signal.",
+    "target": "얼굴 인식, 감성 분석, 객체 탐지, 음성 인식과 같은 첫 번째 범주의 응용은 주어진 신호로부터 미지의 값을 예측하는 일을 요구한다."
+  },
+  {
+    "id": "p120-b2",
+    "page": 120,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "120",
+    "target": ""
+  },
+  {
+    "id": "p121-b0",
+    "page": 121,
+    "bbox": [
+      8.24,
+      14.2,
+      130.77,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "6.1 Image denoising",
+    "target": "6.1 영상 잡음 제거"
+  },
+  {
+    "id": "p121-b1",
+    "page": 121,
+    "bbox": [
+      7.86,
+      39.89,
+      220.3,
+      159.19
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A direct application of deep models to image processing is to recover from degradation by utilizing the redundancy in the statistical structure of images. The petals of a sunflower in a grayscale picture can be colored with high confidence, and the texture of a geometric shape such as a table on a low-light, grainy picture can be corrected by averaging it over a large area likely to be uniform.",
+    "target": "딥러닝 모델을 영상 처리에 직접 적용하는 한 가지 예는 영상의 통계적 구조에 내재된 중복성을 활용해 열화를 복원하는 것이다. 흑백 사진 속 해바라기 꽃잎은 높은 신뢰도로 채색할 수 있으며, 어둡고 입자가 거친 사진 속 탁자 같은 기하학적 물체의 질감은 균일할 가능성이 높은 넓은 영역에 걸쳐 평균을 내어 보정할 수 있다."
+  },
+  {
+    "id": "p121-b2",
+    "page": 121,
+    "bbox": [
+      7.86,
+      171.22,
+      220.29,
+      290.53
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "A de de nois ing au au toen coder is a model that takes a degraded signal ˜X as input and computes an estimate of the original signal X. For images, it is a convolutional network that may integrate skip-connections, in particular to combine representations at the same resolution obtained early and late in the model, as well as attention layers to facilitate taking into account elements that are far away from each other.",
+    "target": "<u>잡음 제거 오토인코더(denoising autoencoder)</u>는 열화된 신호 <i>X̃</i>를 입력으로 받아 원본 신호 <i>X</i>의 추정치를 계산하는 모델이다. 영상의 경우 이는 합성곱 신경망으로 구성되며, 특히 모델의 초반부와 후반부에서 얻은 동일 해상도의 표현을 결합하기 위해 스킵 연결을 통합하거나 서로 멀리 떨어진 요소들을 쉽게 고려하기 위해 어텐션 층을 포함할 수 있다."
+  },
+  {
+    "id": "p121-b3",
+    "page": 121,
+    "bbox": [
+      8.24,
+      302.56,
+      220.3,
+      394.76
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Such a model is trained by collecting a large number of clean samples paired with their degraded inputs. The latter can be captured in degraded conditions, such as low-light or inadequate focus, or generated algorithmically, for instance, by converting the clean sample to grayscale, reducing its size, or aggressively compressing it",
+    "target": "이러한 모델은 깨끗한 샘플과 그에 대응하는 열화된 입력을 대량으로 쌍 지어 수집해 훈련한다. 열화된 입력은 저조도나 초점 불량 같은 열악한 조건에서 직접 촬영하거나, 깨끗한 샘플을 흑백으로 변환하거나 크기를 줄이거나 과도하게 손실 압축하는 등"
+  },
+  {
+    "id": "p121-b4",
+    "page": 121,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "121",
+    "target": ""
+  },
+  {
+    "id": "p122-b0",
+    "page": 122,
+    "bbox": [
+      7.84,
+      16.18,
+      159.13,
+      27.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "with a lossy compression method.",
+    "target": "알고리즘으로 생성할 수 있다."
+  },
+  {
+    "id": "p122-b1",
+    "page": 122,
+    "bbox": [
+      7.91,
+      39.12,
+      220.3,
+      158.42
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The standard training procedure for denoising autoencoders uses the MSE loss summed across all pixels, in which case the model aims at computing the best average clean picture, given the degraded one, that is E[X | ˜X]. This quantity may be problematic when X is not completely determined by ˜X, in which case some parts of the generated signal may be an unrealistic, blurry average.",
+    "target": "잡음 제거 오토인코더의 표준 훈련 절차는 모든 픽셀에 대해 합산한 MSE 손실을 사용하며, 이 경우 모델은 열화된 영상이 주어졌을 때 가장 잘 맞는 평균적인 깨끗한 영상, 즉 E[<i>X</i> | <i>X̃</i>]를 계산하려 한다. 이 값은 <i>X</i>가 <i>X̃</i>에 의해 완전히 결정되지 않을 때 문제가 될 수 있으며, 그 결과 생성된 신호의 일부가 비현실적이고 흐릿한 평균처럼 보일 수 있다."
+  },
+  {
+    "id": "p122-b2",
+    "page": 122,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "122",
+    "target": ""
+  },
+  {
+    "id": "p123-b0",
+    "page": 123,
+    "bbox": [
+      8.24,
+      14.2,
+      150.42,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "6.2 Image classification",
+    "target": "6.2 영상 분류"
+  },
+  {
+    "id": "p123-b1",
+    "page": 123,
+    "bbox": [
+      8.24,
+      39.89,
+      218.65,
+      91.45
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Image clas clas sisisisisisisisisisisifififififififififififica caca tion is the simplest strategy for extracting semantics from an image and consists of predicting a class from a finite, predefined number of classes, given an input image.",
+    "target": "<u>영상 분류(image classification)</u>는 영상에서 의미를 추출하는 가장 단순한 전략으로, 입력 영상이 주어졌을 때 미리 정의된 유한한 클래스 중 하나를 예측하는 과제다."
+  },
+  {
+    "id": "p123-b2",
+    "page": 123,
+    "bbox": [
+      7.91,
+      103.48,
+      220.3,
+      168.58
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The standard models for this task are convolutional networks, such as ResNets (see § 5.2), and attention-based models such as ViT (see § 5.3). These models generate a vector of logits with as many dimensions as there are classes.",
+    "target": "이 과제의 표준 모델은 ResNet(§ 5.2 참조) 같은 합성곱 신경망과 ViT(§ 5.3 참조) 같은 어텐션 기반 모델이다. 이 모델들은 클래스 수만큼의 차원을 가진 로짓 벡터를 생성한다."
+  },
+  {
+    "id": "p123-b3",
+    "page": 123,
+    "bbox": [
+      7.69,
+      180.62,
+      220.3,
+      286.37
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The training procedure simply minimizes the cross-entropy loss (see § 3.1). Usually, performance can be improved with data aug men tata tation , which consists of modifying the training samples with hand-designed random transformations that do not change the semantic content of the image, such as cropping, scaling, mirroring, or color changes.",
+    "target": "훈련 절차는 단순히 교차 엔트로피 손실(§ 3.1 참조)을 최소화하는 것이다. 보통 <u>데이터 증강(data augmentation)</u>으로 성능을 향상시킬 수 있는데, 이는 자르기, 크기 조절, 좌우 반전, 색상 변경처럼 영상의 의미적 내용을 바꾸지 않는 수작업 무작위 변환으로 훈련 샘플을 변형하는 기법이다."
+  },
+  {
+    "id": "p123-b4",
+    "page": 123,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "123",
+    "target": ""
+  },
+  {
+    "id": "p124-b0",
+    "page": 124,
+    "bbox": [
+      8.24,
+      14.2,
+      131.17,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "6.3 Object detection",
+    "target": "6.3 객체 탐지"
+  },
+  {
+    "id": "p124-b1",
+    "page": 124,
+    "bbox": [
+      7.69,
+      39.89,
+      220.3,
+      91.45
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A more complex task for image understanding is ob ject de de tec tion , in which the objective is, given an input image, to predict the classes and positions of objects of interest.",
+    "target": "영상 이해를 위한 더 복잡한 과제는 <u>객체 탐지(object detection)</u>로, 입력 영상이 주어졌을 때 관심 객체들의 클래스와 위치를 예측하는 것이 목표다."
+  },
+  {
+    "id": "p124-b2",
+    "page": 124,
+    "bbox": [
+      7.86,
+      103.48,
+      220.3,
+      182.13
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "An object position is formalized as the four coordinates (x1,y1,x2,y2) of a rectangular bounding box, and the ground truth associated with each training image is a list of such bounding boxes, each labeled with the class of the object contained therein.",
+    "target": "객체의 위치는 직사각형 경계 상자(bounding box)의 네 좌표 (<i>x</i><sub>1</sub>, <i>y</i><sub>1</sub>, <i>x</i><sub>2</sub>, <i>y</i><sub>2</sub>)로 형식화되며, 각 훈련 영상에 연결된 정답은 이러한 경계 상자들의 목록과 각 상자에 담긴 객체의 클래스 레이블이다."
+  },
+  {
+    "id": "p124-b3",
+    "page": 124,
+    "bbox": [
+      7.69,
+      194.17,
+      220.29,
+      340.77
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The standard approach to solve this task, as exemplified by the Sin gle Shot De tec tor (SSD ) [Liu et al., 2015], is to use a convolutional neural network that produces a sequence of image representations Zs of size Ds ×Hs ×Ws, s = 1,...,S, with decreasing spatial resolution Hs × Ws down to 1×1 for s = S (see Figure 6.1). Each of these tensors covers the input image in full, so the h,w indices correspond to a partitioning of the image lattice into regular squares that gets coarser when s increases.",
+    "target": "<u>단일 샷 탐지기(Single Shot Detector, SSD)</u> [Liu et al., 2015]로 대표되는 표준 접근법은 합성곱 신경망을 사용해 크기가 <i>D</i><sub><i>s</i></sub> × <i>H</i><sub><i>s</i></sub> × <i>W</i><sub><i>s</i></sub> (<i>s</i> = 1, …, <i>S</i>)이고 <i>s</i> = <i>S</i>에서 1×1까지 공간 해상도 <i>H</i><sub><i>s</i></sub> × <i>W</i><sub><i>s</i></sub>가 점점 줄어드는 영상 표현 시퀀스 <i>Z</i><sub><i>s</i></sub>를 생성하는 것이다(그림 6.1 참조). 이 텐서들은 각각 입력 영상 전체를 덮으므로, 인덱스 <i>h</i>, <i>w</i>는 <i>s</i>가 커질수록 더 성겨지는 영상 격자의 정사각형 분할에 대응한다."
+  },
+  {
+    "id": "p124-b4",
+    "page": 124,
+    "bbox": [
+      7.86,
+      352.6,
+      219.73,
+      404.15
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "As seen in § 4.2, and illustrated in Figure 4.4, due to the succession of con con vo lulu lutional lay lay ers , a feature vector (Zs[0,h,w],...,Zs[Ds −1,h,w]) is a descriptor of an area of the image, called its",
+    "target": "§ 4.2에서 보았고 그림 4.4에 예시되었듯이, 연속된 <u>합성곱 층</u> 때문에 특징 벡터 (<i>Z</i><sub><i>s</i></sub>[0, <i>h</i>, <i>w</i>], …, <i>Z</i><sub><i>s</i></sub>[<i>D</i><sub><i>s</i></sub> − 1, <i>h</i>, <i>w</i>])는 영상의 특정 영역을 기술하며, 이 영역을 그 벡터의"
+  },
+  {
+    "id": "p124-b5",
+    "page": 124,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "124",
+    "target": ""
+  },
+  {
+    "id": "p125-b0",
+    "page": 125,
+    "bbox": [
+      28.55,
+      66.47,
+      36.16,
+      75.43
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p125-b1",
+    "page": 125,
+    "bbox": [
+      61.78,
+      94.74,
+      71.7,
+      104.05
+    ],
+    "font_size": 7.47,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Z1",
+    "target": ""
+  },
+  {
+    "id": "p125-b2",
+    "page": 125,
+    "bbox": [
+      100.04,
+      109.38,
+      199.53,
+      129.66
+    ],
+    "font_size": 7.1,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Z2 ZS−1 ZS",
+    "target": ""
+  },
+  {
+    "id": "p125-b3",
+    "page": 125,
+    "bbox": [
+      126.16,
+      203.21,
+      135.38,
+      212.18
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "...",
+    "target": ""
+  },
+  {
+    "id": "p125-b4",
+    "page": 125,
+    "bbox": [
+      126.16,
+      130.08,
+      135.38,
+      139.04
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "...",
+    "target": ""
+  },
+  {
+    "id": "p125-b5",
+    "page": 125,
+    "bbox": [
+      8.24,
+      231.73,
+      218.45,
+      349.8
+    ],
+    "font_size": 9.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 6.1: A convolutional object detector processes the input image to generate a sequence of representations of decreasing resolutions. It computes for every h,w, at every scale s, a pre-defined number of bounding boxes whose centers are in the image area corresponding to that cell, and whose sizes are such that they fit in its receptive field. Each prediction takes the form of the estimates (ˆx1, ˆy1,ˆx2, ˆy2), represented by the red boxes above, and a vector of C +1 logits for the C classes of interest, and an additional “no object” class.",
+    "target": "그림 6.1: 합성곱 객체 탐지기는 입력 영상을 처리해 해상도가 점점 낮아지는 표현 시퀀스를 생성한다. 모든 스케일 <i>s</i>의 모든 <i>h</i>, <i>w</i>에 대해, 중심이 해당 셀에 대응하는 영상 영역에 놓이고 크기가 그 수용장 안에 들어맞는 미리 정해진 개수의 경계 상자를 계산한다. 각 예측은 위 빨간 상자로 표시된 추정치 (<i>x̂</i><sub>1</sub>, <i>ŷ</i><sub>1</sub>, <i>x̂</i><sub>2</sub>, <i>ŷ</i><sub>2</sub>)와 관심 클래스 <i>C</i>개 및 추가 “객체 없음” 클래스를 위한 <i>C</i> + 1개의 로짓 벡터 형태를 띤다."
+  },
+  {
+    "id": "p125-b6",
+    "page": 125,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "125",
+    "target": ""
+  },
+  {
+    "id": "p126-b3",
+    "page": 126,
+    "bbox": [
+      8.24,
+      366.22,
+      219.44,
+      388.65
+    ],
+    "font_size": 9.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 6.2: Examples of object detection with the SingleShot Detector [Liu et al., 2015].",
+    "target": "그림 6.2: 단일 샷 탐지기(SSD)를 이용한 객체 탐지 예 [Liu et al., 2015]."
+  },
+  {
+    "id": "p126-b4",
+    "page": 126,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "126",
+    "target": ""
+  },
+  {
+    "id": "p127-b0",
+    "page": 127,
+    "bbox": [
+      7.69,
+      16.18,
+      218.46,
+      82.98
+    ],
+    "font_size": 10.67,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "rere recep tive field , that is larger than this square but centered on it. This results in a non-ambiguous matching of any bounding box (x1,y1,x2,y2) to a s,h,w, determined respectively by max(x2 − x1,y2 −y1), y1+y2",
+    "target": "<u>수용장(receptive field)</u>이라 부른다. 이는 해당 정사각형보다 크지만 그 중심에 놓인다. 이로 인해 임의의 경계 상자 (<i>x</i><sub>1</sub>, <i>y</i><sub>1</sub>, <i>x</i><sub>2</sub>, <i>y</i><sub>2</sub>)는 각각 max(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>, <i>y</i><sub>2</sub> − <i>y</i><sub>1</sub>), (<i>y</i><sub>1</sub> + <i>y</i><sub>2</sub>)/2, (<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)/2로 결정되는 <i>s</i>, <i>h</i>, <i>w</i>에 모호함 없이 대응된다."
+  },
+  {
+    "id": "p127-b1",
+    "page": 127,
+    "bbox": [
+      74.29,
+      68.39,
+      138.63,
+      84.61
+    ],
+    "font_size": 8.94,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "2 , and x1+x2",
+    "target": "​"
+  },
+  {
+    "id": "p127-b2",
+    "page": 127,
+    "bbox": [
+      124.8,
+      70.38,
+      142.72,
+      84.61
+    ],
+    "font_size": 9.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "2 .",
+    "target": "​"
+  },
+  {
+    "id": "p127-b3",
+    "page": 127,
+    "bbox": [
+      8.24,
+      93.32,
+      220.3,
+      239.72
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Detection is achieved by adding S convolutional layers, each processing a Zs and computing, for all tensor indices h,w, the coordinates of a bounding box and the associated logits. If there are C object classes, there are C +1 logits, the additional one standing for “no object.” Hence, each additional convolution layer has 4+C +1 output channels. The SSD algorithm in particular generates several bounding boxes per s,h,w, each dedicated to a hard-coded range of aspect ratios.",
+    "target": "탐지는 각 <i>Z</i><sub><i>s</i></sub>를 처리하는 <i>S</i>개의 합성곱 층을 추가해 수행되며, 모든 텐서 인덱스 <i>h</i>, <i>w</i>에 대해 경계 상자 좌표와 관련 로짓을 계산한다. 객체 클래스가 <i>C</i>개이면 로짓은 <i>C</i> + 1개이며, 추가된 하나는 “객체 없음”을 뜻한다. 따라서 각 추가 합성곱 층은 4 + <i>C</i> + 1개의 출력 채널을 갖는다. 특히 SSD 알고리즘은 각 <i>s</i>, <i>h</i>, <i>w</i>마다 미리 지정된 종횡비 범위를 담당하는 여러 개의 경계 상자를 생성한다."
+  },
+  {
+    "id": "p127-b4",
+    "page": 127,
+    "bbox": [
+      7.91,
+      251.75,
+      220.29,
+      398.15
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Training sets for object detection are costly to create, since the labeling with bounding boxes requires a slow human intervention. To mitigate this issue, the standard approach is to fine fine -tune a convolutional model that has been pre pre -trained on a large classification dataset such as VGG-16 for the original SSD, and to replace its final fullyconnected layers with additional convolutional ones. Surprisingly, models trained for classification only learn feature representations that can be repurposed for object detection, even though",
+    "target": "객체 탐지용 훈련 집합은 경계 상자 레이블링에 느린 수작업이 필요해 구축 비용이 크다. 이 문제를 완화하기 위한 표준 접근법은 원래 SSD의 VGG-16처럼 대규모 분류 데이터셋으로 <u>사전 훈련된(pre-trained)</u> 합성곱 모델을 <u>미세 조정(fine-tune)</u>하고, 마지막 완전 연결 층들을 추가 합성곱 층으로 교체하는 것이다. 놀랍게도 분류만을 위해 훈련된 모델도 객체 탐지에 재활용할 수 있는 특징 표현을 학습한다. 심지어"
+  },
+  {
+    "id": "p127-b5",
+    "page": 127,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "127",
+    "target": ""
+  },
+  {
+    "id": "p128-b0",
+    "page": 128,
+    "bbox": [
+      8.24,
+      16.18,
+      218.46,
+      40.64
+    ],
+    "font_size": 11.0,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "that task involves the regression of geometric quantities.",
+    "target": "그 과제가 기하학적 수량의 회귀를 포함하는데도 그러하다."
+  },
+  {
+    "id": "p128-b1",
+    "page": 128,
+    "bbox": [
+      7.02,
+      52.67,
+      218.66,
+      158.42
+    ],
+    "font_size": 11.01,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "During training, every ground-truth bounding box is associated with its s,h,w, and induces a loss term composed of a cross-entropy loss for the logits, and a regression loss such as MSE for the bounding box coordinates. Every other s,h,w free of bounding-box match induces a cross-entropy only penalty to predict the class “no object”.",
+    "target": "훈련 중 모든 정답 경계 상자는 자신의 <i>s</i>, <i>h</i>, <i>w</i>에 연결되어, 로짓에 대한 교차 엔트로피 손실과 경계 상자 좌표에 대한 MSE 같은 회귀 손실로 구성된 손실 항을 만든다. 경계 상자가 매칭되지 않은 나머지 모든 <i>s</i>, <i>h</i>, <i>w</i>에는 “객체 없음” 클래스를 예측하도록 하는 교차 엔트로피 페널티만 부과된다."
+  },
+  {
+    "id": "p128-b2",
+    "page": 128,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "128",
+    "target": ""
+  },
+  {
+    "id": "p129-b0",
+    "page": 129,
+    "bbox": [
+      8.24,
+      14.2,
+      169.48,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "6.4 Semantic segmentation",
+    "target": "6.4 의미론적 분할"
+  },
+  {
+    "id": "p129-b1",
+    "page": 129,
+    "bbox": [
+      7.84,
+      39.89,
+      220.3,
+      145.64
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The finest-grain prediction task for image understanding is se se sese man tic seg seg men tata tation , which consists of predicting, for each pixel, the class of the object to which it belongs. This can be achieved with a standard convolutional neural network that outputs a convolutional map with as many channels as classes, carrying the estimated logits for every pixel.",
+    "target": "영상 이해에서 가장 세밀한 예측 과제는 <u>의미론적 분할(semantic segmentation)</u>로, 각 픽셀이 속한 객체의 클래스를 픽셀 단위로 예측하는 것이다. 이는 클래스 수만큼의 채널을 가진 합성곱 맵을 출력해 모든 픽셀의 추정 로짓을 담는 표준 합성곱 신경망으로 수행할 수 있다."
+  },
+  {
+    "id": "p129-b2",
+    "page": 129,
+    "bbox": [
+      7.72,
+      157.68,
+      219.65,
+      168.58
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "While a standard residual network, for instance,",
+    "target": "예를 들어 표준 잔차 신경망도"
+  },
+  {
+    "id": "p129-b3",
+    "page": 129,
+    "bbox": [
+      7.69,
+      171.22,
+      220.29,
+      358.27
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "can generate a dense output of the same resolution as its input, as in object detection, this task requires operating at multiple scales. This is necessary so that any object, or sufficiently informative sub-part, regardless of its size, is captured somewhere in the model by the feature representation at a single tensor position. Hence, standard architectures for this task downscale the image with a series of con con vo lulu lutional lay lay ers to increase the receptive field of the activations, and re-upscale it with a series of trans posed con vo lulu lutional lay ers , or other upscaling methods such as bilinear interpolation, to make the prediction at high resolution.",
+    "target": "입력과 동일한 해상도의 조밀한 출력을 생성할 수 있지만, 객체 탐지와 마찬가지로 이 과제는 여러 스케일에서 동작해야 한다. 그래야 크기에 관계없이 어떤 객체나 충분히 유의미한 부분이라도 모델 어딘가의 단일 텐서 위치 특징 표현에 포착될 수 있다. 따라서 이 과제의 표준 아키텍처는 일련의 <u>합성곱 층</u>으로 영상을 축소해 활성화의 수용장을 넓힌 뒤, 고해상도 예측을 위해 일련의 <u>전치 합성곱 층(transposed convolutional layer)</u>이나 이중선형 보간 같은 다른 확대 기법으로 다시 크기를 키운다."
+  },
+  {
+    "id": "p129-b4",
+    "page": 129,
+    "bbox": [
+      8.24,
+      370.31,
+      220.3,
+      394.76
+    ],
+    "font_size": 11.0,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "However, a strict downscaling-upscaling architecture does not allow for operating at a fine",
+    "target": "그러나 엄격한 축소-확대 아키텍처는 최종 예측을 수행할 때 세밀한"
+  },
+  {
+    "id": "p129-b5",
+    "page": 129,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "129",
+    "target": ""
+  },
+  {
+    "id": "p130-b1",
+    "page": 130,
+    "bbox": [
+      8.24,
+      228.67,
+      218.45,
+      251.1
+    ],
+    "font_size": 10.01,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 6.3: Semantic segmentation results with the Pyramid Scene Parsing Network [Zhao et al., 2016].",
+    "target": "그림 6.3: Pyramid Scene Parsing Network를 이용한 의미론적 분할 결과 [Zhao et al., 2016]."
+  },
+  {
+    "id": "p130-b2",
+    "page": 130,
+    "bbox": [
+      8.24,
+      274.34,
+      220.3,
+      393.64
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "grain when making the final prediction, since all the signal has been transmitted through a lowresolution representation at some point. Models that apply such downscaling-upscaling serially mitigate these issues with skip con nec tions from layers at a certain resolution, before downscaling, to layers at the same resolution, after upscaling [Long et al., 2014; Ronneberger et al., 2015]. Models that do it in parallel, after a convolutional",
+    "target": "단위로 동작하기 어렵다. 모든 신호가 어느 시점엔가 저해상도 표현을 거쳐 전달되었기 때문이다. 축소-확대를 직렬로 적용하는 모델들은 축소 전 특정 해상도의 층에서 확대 후 같은 해상도의 층으로 이어지는 <u>스킵 연결(skip connection)</u>을 통해 이 문제를 완화한다 [Long et al., 2014; Ronneberger et al., 2015]. 합성곱 백본 뒤에 이를 병렬로 수행하는 모델들은"
+  },
+  {
+    "id": "p130-b3",
+    "page": 130,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "130",
+    "target": ""
+  },
+  {
+    "id": "p131-b0",
+    "page": 131,
+    "bbox": [
+      8.24,
+      16.18,
+      220.06,
+      54.19
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "backbone, concatenate the resulting multi-scale representation after upscaling, before making the final per-pixel prediction [Zhao et al., 2016].",
+    "target": "확대 후 다중 스케일 표현을 이어 붙여 최종 픽셀별 예측을 수행한다 [Zhao et al., 2016]."
+  },
+  {
+    "id": "p131-b1",
+    "page": 131,
+    "bbox": [
+      7.69,
+      66.22,
+      220.3,
+      144.87
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Training is achieved with a standard cross-entropy summed over all the pixels. As for object detection, training can start from a net net work pre -trained on a large-scale image classification dataset to compensate for the limited availability of segmentation ground truth.",
+    "target": "훈련은 모든 픽셀에 대해 합산한 표준 교차 엔트로피로 수행한다. 객체 탐지와 마찬가지로, 제한된 분할 정답 데이터를 보완하기 위해 대규모 영상 분류 데이터셋으로 <u>사전 훈련된 네트워크</u>에서 훈련을 시작할 수 있다."
+  },
+  {
+    "id": "p131-b2",
+    "page": 131,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "131",
+    "target": ""
+  },
+  {
+    "id": "p132-b0",
+    "page": 132,
+    "bbox": [
+      8.24,
+      14.2,
+      145.75,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "6.5 Speech recognition",
+    "target": "6.5 음성 인식"
+  },
+  {
+    "id": "p132-b1",
+    "page": 132,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      145.64
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Speech recog nini nition consists of converting a sound sample into a sequence of words. There have been plenty of approaches to this problem historically, but a conceptually simple and recent one proposed by Radford et al. [2022] consists of casting it as a sequence-to-sequence translation and then solving it with a standard attentionbased Trans Trans former former, as described in § 5.3.",
+    "target": "<u>음성 인식(speech recognition)</u>은 소리 샘플을 단어 시퀀스로 변환하는 과제다. 역사적으로 이 문제에 대한 접근법은 매우 많았지만, Radford et al. [2022]이 제안한 개념적으로 단순하고 최근의 접근법은 이를 시퀀스-투-시퀀스 번역으로 정식화한 뒤 § 5.3에서 설명한 표준 어텐션 기반 <u>트랜스포머</u>로 푸는 것이다."
+  },
+  {
+    "id": "p132-b2",
+    "page": 132,
+    "bbox": [
+      7.91,
+      157.68,
+      220.29,
+      236.33
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Their model first converts the sound signal into a spectrogram, which is a one-dimensional series T ×D, that encodes at every time step a vector of energies in D frequency bands. The associated text is encoded with the BPE BPE to toto kenizer enizer (see § 3.2).",
+    "target": "이 모델은 먼저 소리 신호를 스펙트로그램(spectrogram)으로 변환하는데, 이는 매 시간 단계마다 <i>D</i>개 주파수 대역의 에너지 벡터를 부호화하는 1차원 시퀀스 <i>T</i> × <i>D</i>다. 대응하는 텍스트는 <u>BPE 토크나이저</u>(§ 3.2 참조)로 부호화된다."
+  },
+  {
+    "id": "p132-b3",
+    "page": 132,
+    "bbox": [
+      7.91,
+      248.36,
+      220.29,
+      394.76
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The spectrogram is processed through a few 1D con con vo lulu lutional lay lay ers , and the resulting representation is fed into the encoder of the Transformer. The decoder directly generates a discrete sequence of tokens, that correspond to one of the possible tasks considered during training. Multiple objectives are considered: transcription of English or non-English text, translation from any language to English, or detection of nonspeech sequences, such as background music or ambient noise.",
+    "target": "스펙트로그램은 몇 개의 1D <u>합성곱 층</u>을 통과하고, 그 결과 표현이 트랜스포머 인코더에 입력된다. 디코더는 훈련 중 고려된 여러 과제 중 하나에 해당하는 이산 토큰 시퀀스를 직접 생성한다. 영어 또는 비영어 텍스트의 전사(transcription), 임의 언어에서 영어로의 번역, 배경 음악이나 주변 소음 같은 비음성 구간 탐지 등 여러 목표가 함께 고려된다."
+  },
+  {
+    "id": "p132-b4",
+    "page": 132,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "132",
+    "target": ""
+  },
+  {
+    "id": "p133-b0",
+    "page": 133,
+    "bbox": [
+      7.91,
+      16.18,
+      218.46,
+      54.19
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "This approach allows leveraging extremely large datasets that combine multiple types of sound sources with diverse ground truths.",
+    "target": "이 접근법은 다양한 정답을 가진 여러 종류의 음원을 결합한 초대규모 데이터셋을 활용할 수 있게 한다."
+  },
+  {
+    "id": "p133-b1",
+    "page": 133,
+    "bbox": [
+      8.24,
+      66.22,
+      220.29,
+      158.42
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "It is noteworthy that even though the ultimate goal of this approach is to produce a translation as deterministic as possible given the input signal, it is formally the sampling of a text distribution conditioned on a sound sample, hence a synthesis process. The decoder is, in fact, extremely similar to the generative model of § 7.1.",
+    "target": "주목할 점은 이 접근법의 궁극적 목표가 입력 신호에 대해 가능한 한 결정론적인 번역을 생성하는 것이지만, 형식적으로는 소리 샘플에 조건화된 텍스트 분포에서의 샘플링, 즉 합성 과정이라는 것이다. 실제로 디코더는 § 7.1의 생성 모델과 매우 유사하다."
+  },
+  {
+    "id": "p133-b2",
+    "page": 133,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "133",
+    "target": ""
+  },
+  {
+    "id": "p134-b0",
+    "page": 134,
+    "bbox": [
+      8.24,
+      14.2,
+      191.37,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "6.6 Text-image representations",
+    "target": "6.6 텍스트-영상 표현"
+  },
+  {
+    "id": "p134-b1",
+    "page": 134,
+    "bbox": [
+      7.86,
+      39.89,
+      218.46,
+      105.0
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A powerful approach to image understanding consists of learning consistent image and text representations, such that an image, or a textual description of it, would be mapped to the same feature vector.",
+    "target": "영상 이해를 위한 강력한 접근법 중 하나는 영상과 그에 대한 텍스트 설명이 동일한 특징 벡터로 사상되도록 일관된 영상 및 텍스트 표현을 학습하는 것이다."
+  },
+  {
+    "id": "p134-b2",
+    "page": 134,
+    "bbox": [
+      7.91,
+      117.03,
+      220.29,
+      182.13
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The Con trastive Lan guage -Im age Pre -train ing (CLIP ) proposed by Radford et al. [2021] combines an image encoder f, which is a ViT ViT , and a text encoder g, which is a GPT GPT . See § 5.3 for both.",
+    "target": "Radford et al. [2021]이 제안한 <u>대조 언어-영상 사전 훈련(CLIP)</u>은 <u>ViT</u>인 영상 인코더 <i>f</i>와 <u>GPT</u>인 텍스트 인코더 <i>g</i>를 결합한다. 둘 다 § 5.3을 참조하라."
+  },
+  {
+    "id": "p134-b3",
+    "page": 134,
+    "bbox": [
+      7.91,
+      194.17,
+      218.72,
+      273.02
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "To repurpose a GPT as a text encoder, instead of a standard autoregressive model, they add an “end of sentence” token to the input sequence, and use the representation of this token in the last layer as the embedding. Its dimension is between 512 and 1024, depending on the configuration.",
+    "target": "GPT를 표준 자기회귀 모델 대신 텍스트 인코더로 재활용하기 위해, 입력 시퀀스에 “문장 끝” 토큰을 추가하고 마지막 층에서 이 토큰의 표현을 임베딩으로 사용한다. 차원은 설정에 따라 512에서 1024 사이다."
+  },
+  {
+    "id": "p134-b4",
+    "page": 134,
+    "bbox": [
+      7.69,
+      284.85,
+      220.3,
+      404.15
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Those two models are trained from scratch using a dataset of 400 million image-text pairs (ik,tk) collected from the internet. The training procedure follows the standard mini-batch stochastic gradient descent approach but relies on a con con trastive loss loss . The embeddings are computed for every image and every text of the N pairs in the mini-batch, and a cosine similarity measure is computed not only between text and image em-",
+    "target": "이 두 모델은 인터넷에서 수집한 4억 개의 영상-텍스트 쌍 (<i>i</i><sub><i>k</i></sub>, <i>t</i><sub><i>k</i></sub>) 데이터셋으로 처음부터 훈련된다. 훈련 절차는 표준 미니배치 확률적 경사 하강법을 따르지만 <u>대조 손실(contrastive loss)</u>에 의존한다. 미니배치 내 <i>N</i>개 쌍의 모든 영상과 모든 텍스트에 대해 임베딩을 계산하고, 각 쌍 내부의 텍스트-영상 임베딩 사이뿐만 아니라"
+  },
+  {
+    "id": "p134-b5",
+    "page": 134,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "134",
+    "target": ""
+  },
+  {
+    "id": "p135-b0",
+    "page": 135,
+    "bbox": [
+      8.24,
+      16.18,
+      220.29,
+      40.84
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "beddings from each pair, but also across pairs, resulting in an N ×N matrix of similarity scores:",
+    "target": "서로 다른 쌍 사이에서도 코사인 유사도를 계산해 <i>N</i> × <i>N</i> 유사도 점수 행렬을 얻는다:"
+  },
+  {
+    "id": "p135-b1",
+    "page": 135,
+    "bbox": [
+      8.24,
+      54.3,
+      218.88,
+      66.98
+    ],
+    "font_size": 10.54,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "lm,n = f(im)·g(tn), m = 1,...,N,n = 1,...,N.",
+    "target": ""
+  },
+  {
+    "id": "p135-b2",
+    "page": 135,
+    "bbox": [
+      7.91,
+      88.14,
+      220.13,
+      167.99
+    ],
+    "font_size": 10.62,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The model is trained with cross-entropy so that, ∀n the values l1,n,...,lN,n interpreted as logit scores predict n, and similarly for ln,1,...,ln,N. This means that ∀n,m, s.t. n̸ = m the similarity ln,n is unambiguously greater than both ln,m and lm,n.",
+    "target": "모델은 교차 엔트로피로 훈련되어 모든 <i>n</i>에 대해 로짓 점수로 해석되는 값 <i>l</i><sub>1,<i>n</i></sub>, …, <i>l</i><sub><i>N</i>,<i>n</i></sub>이 <i>n</i>을 예측하고, <i>l</i><sub><i>n</i>,1</sub>, …, <i>l</i><sub><i>n</i>,<i>N</i></sub>도 마찬가지로 <i>n</i>을 예측하도록 한다. 이는 <i>n</i> ≠ <i>m</i>인 모든 <i>n</i>, <i>m</i>에 대해 유사도 <i>l</i><sub><i>n</i>,<i>n</i></sub>이 <i>l</i><sub><i>n</i>,<i>m</i></sub>과 <i>l</i><sub><i>m</i>,<i>n</i></sub>보다 명확히 크다는 뜻이다."
+  },
+  {
+    "id": "p135-b3",
+    "page": 135,
+    "bbox": [
+      7.72,
+      178.82,
+      218.45,
+      189.73
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "When it has been trained, this model can be used",
+    "target": "훈련이 끝나면 이 모델은"
+  },
+  {
+    "id": "p135-b4",
+    "page": 135,
+    "bbox": [
+      8.24,
+      192.37,
+      218.73,
+      271.03
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "to do zero zero -shot pre pre dic tion , that is, classifying a signal in the absence of training examples by defining a series of candidate classes with text descriptions, and computing the similarity of the embedding of an image with the embedding of each of those descriptions (see Figure 6.4).",
+    "target": "<u>제로샷 예측(zero-shot prediction)</u>에 사용할 수 있다. 즉, 훈련 예시 없이도 텍스트 설명으로 일련의 후보 클래스를 정의하고 영상 임베딩과 각 설명 임베딩 간의 유사도를 계산해 신호를 분류할 수 있다(그림 6.4 참조)."
+  },
+  {
+    "id": "p135-b5",
+    "page": 135,
+    "bbox": [
+      7.86,
+      283.06,
+      220.29,
+      402.36
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Additionally, since the textual descriptions are often detailed, such a model has to capture a richer representation of images and pick up cues beyond what is necessary for instance for classification. This translates to excellent performance on challenging datasets such as ImageNet Adversarial [Hendrycks et al., 2019] which was specifically designed to degrade or erase cues on which standard predictors rely.",
+    "target": "또한 텍스트 설명이 종종 상세하기 때문에 이러한 모델은 영상의 더 풍부한 표현을 포착하고 단순 분류에 필요한 것 이상의 단서를 학습해야 한다. 이는 표준 예측기가 의존하는 단서를 열화시키거나 지우도록 특별히 설계된 ImageNet Adversarial [Hendrycks et al., 2019] 같은 까다로운 데이터셋에서 뛰어난 성능으로 이어진다."
+  },
+  {
+    "id": "p135-b6",
+    "page": 135,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "135",
+    "target": ""
+  },
+  {
+    "id": "p136-b1",
+    "page": 136,
+    "bbox": [
+      8.24,
+      351.11,
+      219.45,
+      397.45
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 6.4: The CLIP text-image embedding [Radford et al., 2021] allows for zero-shot prediction by predicting which class description embedding is the most consistent with the image embedding.",
+    "target": "그림 6.4: CLIP 텍스트-영상 임베딩 [Radford et al., 2021]은 어떤 클래스 설명 임베딩이 영상 임베딩과 가장 일치하는지 예측함으로써 제로샷 예측을 가능하게 한다."
+  },
+  {
+    "id": "p136-b2",
+    "page": 136,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "136",
+    "target": ""
+  },
+  {
+    "id": "p137-b0",
+    "page": 137,
+    "bbox": [
+      8.24,
+      14.2,
+      170.82,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "6.7 Reinforcement learning",
+    "target": "6.7 강화 학습"
+  },
+  {
+    "id": "p137-b1",
+    "page": 137,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      145.64
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Many problems, such as strategy games or robotic control, can be formalized with a discretetime state process St and reward process Rt that can be modulated by choosing actions At. If St is Marko Marko vian , meaning that it carries alone as much information about the future as all the past states until that instant, such an object is a Marko vian De De cicicicicicicicicicicision Pro Pro cess cess (MDP MDP).",
+    "target": "전략 게임이나 로봇 제어 같은 많은 문제는 행동 <i>A</i><sub><i>t</i></sub>를 선택해 조절할 수 있는 이산 시간 상태 과정 <i>S</i><sub><i>t</i></sub>와 보상 과정 <i>R</i><sub><i>t</i></sub>로 형식화할 수 있다. 만약 <i>S</i><sub><i>t</i></sub>가 <u>마르코프(Markovian)</u> 성질을 갖는다면, 즉 그 시점까지의 모든 과거 상태를 합친 것만큼의 미래 정보를 <i>S</i><sub><i>t</i></sub> 혼자서 담고 있다면, 이러한 대상은 <u>마르코프 결정 과정(MDP)</u>이다."
+  },
+  {
+    "id": "p137-b2",
+    "page": 137,
+    "bbox": [
+      8.24,
+      157.68,
+      220.29,
+      209.23
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Given an MDP, the objective is classically to find a pol pol icy π such that At = π(St) maximizes the expectation of the rere return , which is an accumulated discounted reward:",
+    "target": "MDP가 주어졌을 때 목표는 고전적으로 <i>A</i><sub><i>t</i></sub> = <i>π</i>(<i>S</i><sub><i>t</i></sub>)가 누적 할인 보상인 <u>보상 합(return)</u>의 기댓값을 최대화하는 <u>정책(policy)</u> <i>π</i>를 찾는 것이다:"
+  },
+  {
+    "id": "p137-b3",
+    "page": 137,
+    "bbox": [
+      80.47,
+      230.59,
+      88.5,
+      241.49
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "E",
+    "target": ""
+  },
+  {
+    "id": "p137-b4",
+    "page": 137,
+    "bbox": [
+      89.41,
+      218.89,
+      96.69,
+      229.8
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "",
+    "target": ""
+  },
+  {
+    "id": "p137-b5",
+    "page": 137,
+    "bbox": [
+      89.41,
+      230.45,
+      112.44,
+      249.43
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p137-b6",
+    "page": 137,
+    "bbox": [
+      97.63,
+      248.31,
+      111.5,
+      256.38
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "t≥0",
+    "target": ""
+  },
+  {
+    "id": "p137-b7",
+    "page": 137,
+    "bbox": [
+      113.35,
+      230.76,
+      134.51,
+      244.87
+    ],
+    "font_size": 9.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "γtRt",
+    "target": ""
+  },
+  {
+    "id": "p137-b8",
+    "page": 137,
+    "bbox": [
+      135.0,
+      218.89,
+      142.28,
+      229.8
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "",
+    "target": ""
+  },
+  {
+    "id": "p137-b9",
+    "page": 137,
+    "bbox": [
+      135.0,
+      232.97,
+      146.22,
+      249.43
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": ",",
+    "target": ""
+  },
+  {
+    "id": "p137-b10",
+    "page": 137,
+    "bbox": [
+      8.24,
+      269.13,
+      146.18,
+      280.24
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "for a discount factor 0 < γ < 1.",
+    "target": "여기서 할인 인자는 0 < <i>γ</i> < 1이다."
+  },
+  {
+    "id": "p137-b11",
+    "page": 137,
+    "bbox": [
+      7.69,
+      292.07,
+      220.3,
+      397.82
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "This is the standard setup of Re inin inforce ment Learn ing (RL ), and it can be worked out by introducing the optimal state-action value function Q(s,a) which is the expected return if we execute action a in state s, and then follow the op op tititititititititititimal pol pol icy . It provides a means to compute the optimal policy as π(s) = argmaxaQ(s,a), and, thanks to the Markovian assumption, it verifies",
+    "target": "이것이 <u>강화 학습(RL)</u>의 표준 설정이며, 상태 <i>s</i>에서 행동 <i>a</i>를 실행한 뒤 <u>최적 정책(optimal policy)</u>을 따랐을 때의 기대 보상 합인 최적 상태-행동 가치 함수 <i>Q</i>(<i>s</i>, <i>a</i>)를 도입해 풀 수 있다. 이를 통해 최적 정책을 <i>π</i>(<i>s</i>) = argmax<sub><i>a</i></sub> <i>Q</i>(<i>s</i>, <i>a</i>)로 계산할 수 있으며, 마르코프 가정 덕분에 다음의"
+  },
+  {
+    "id": "p137-b12",
+    "page": 137,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "137",
+    "target": ""
+  },
+  {
+    "id": "p138-b0",
+    "page": 138,
+    "bbox": [
+      8.24,
+      16.18,
+      106.06,
+      27.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "the Bell Bell man equa equa tion tion:",
+    "target": "<u>벨만 방정식</u>을 만족한다:"
+  },
+  {
+    "id": "p138-b1",
+    "page": 138,
+    "bbox": [
+      8.24,
+      36.99,
+      213.67,
+      48.1
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q(s,a) = (6.1)",
+    "target": ""
+  },
+  {
+    "id": "p138-b2",
+    "page": 138,
+    "bbox": [
+      18.2,
+      57.34,
+      26.23,
+      68.25
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "E",
+    "target": ""
+  },
+  {
+    "id": "p138-b3",
+    "page": 138,
+    "bbox": [
+      27.14,
+      52.19,
+      32.9,
+      63.1
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0014",
+    "target": ""
+  },
+  {
+    "id": "p138-b4",
+    "page": 138,
+    "bbox": [
+      34.09,
+      59.72,
+      84.31,
+      72.27
+    ],
+    "font_size": 10.49,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Rt +γmax",
+    "target": ""
+  },
+  {
+    "id": "p138-b5",
+    "page": 138,
+    "bbox": [
+      70.57,
+      57.41,
+      136.8,
+      77.4
+    ],
+    "font_size": 9.27,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "a′ Q(St+1,a′)",
+    "target": ""
+  },
+  {
+    "id": "p138-b6",
+    "page": 138,
+    "bbox": [
+      136.8,
+      51.75,
+      203.61,
+      82.3
+    ],
+    "font_size": 10.26,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "St = s,At = a",
+    "target": ""
+  },
+  {
+    "id": "p138-b7",
+    "page": 138,
+    "bbox": [
+      203.61,
+      52.19,
+      209.37,
+      63.1
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0015",
+    "target": ""
+  },
+  {
+    "id": "p138-b8",
+    "page": 138,
+    "bbox": [
+      210.27,
+      59.72,
+      213.31,
+      70.63
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": ",",
+    "target": ""
+  },
+  {
+    "id": "p138-b9",
+    "page": 138,
+    "bbox": [
+      8.24,
+      85.64,
+      218.46,
+      110.3
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "from which we can design a procedure to train a parametric model Q(·, · ;w).",
+    "target": "이로부터 모수적 모델 <i>Q</i>(·, · ; <i>w</i>)를 훈련하는 절차를 설계할 수 있다."
+  },
+  {
+    "id": "p138-b10",
+    "page": 138,
+    "bbox": [
+      7.69,
+      122.13,
+      220.3,
+      241.43
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "To apply this framework to play classical Atari video games, Mnih et al. [2015] use for St the concatenation of the frame at time t and the three that precede, so that the Markovian assumption is reasonable, and use for Q a model dubbed the Deep Q-Net work (DQN ), composed of two convolutional layers and one fully connected layer with one output value per action, following the classical structure of a LeNet (see § 5.2).",
+    "target": "이 프레임워크를 고전 아타리(Atari) 비디오 게임 플레이에 적용하기 위해 Mnih et al. [2015]은 마르코프 가정이 타당하도록 시점 <i>t</i>의 프레임과 직전 세 프레임을 이어 붙인 것을 <i>S</i><sub><i>t</i></sub>로 사용하고, <i>Q</i>에는 LeNet의 고전적 구조(§ 5.2 참조)를 따라 두 개의 합성곱 층과 행동당 하나의 출력값을 갖는 완전 연결 층 하나로 구성된 <u>심층 Q-네트워크(DQN)</u>라는 모델을 사용했다."
+  },
+  {
+    "id": "p138-b11",
+    "page": 138,
+    "bbox": [
+      7.91,
+      253.46,
+      220.3,
+      318.57
+    ],
+    "font_size": 10.69,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Training is achieved by alternately playing and recording episodes, and building mini-batches of tuples (sn,an,rn,s′n) ∼(St,At,Rt,St+1) taken across stored episodes and time steps, and minimizing",
+    "target": "훈련은 에피소드를 플레이하고 기록하는 과정과, 저장된 에피소드 및 시간 단계에서 추출한 튜플 (<i>s</i><sub><i>n</i></sub>, <i>a</i><sub><i>n</i></sub>, <i>r</i><sub><i>n</i></sub>, <i>s</i>′<sub><i>n</i></sub>) ~ (<i>S</i><sub><i>t</i></sub>, <i>A</i><sub><i>t</i></sub>, <i>R</i><sub><i>t</i></sub>, <i>S</i><sub><i>t</i>+1</sub>)의 미니배치를 구성해 다음을 최소화하는 과정을 번갈아 수행한다:"
+  },
+  {
+    "id": "p138-b12",
+    "page": 138,
+    "bbox": [
+      23.56,
+      331.48,
+      72.58,
+      350.02
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ℒ(w) = 1",
+    "target": ""
+  },
+  {
+    "id": "p138-b13",
+    "page": 138,
+    "bbox": [
+      64.88,
+      346.34,
+      73.65,
+      357.25
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N",
+    "target": ""
+  },
+  {
+    "id": "p138-b14",
+    "page": 138,
+    "bbox": [
+      77.04,
+      327.52,
+      92.79,
+      347.25
+    ],
+    "font_size": 9.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N X",
+    "target": ""
+  },
+  {
+    "id": "p138-b15",
+    "page": 138,
+    "bbox": [
+      76.94,
+      354.11,
+      92.89,
+      362.08
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "n=1",
+    "target": ""
+  },
+  {
+    "id": "p138-b16",
+    "page": 138,
+    "bbox": [
+      93.8,
+      336.13,
+      219.11,
+      350.76
+    ],
+    "font_size": 10.35,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "(Q(sn,an;w)−yn)2 (6.2)",
+    "target": ""
+  },
+  {
+    "id": "p138-b17",
+    "page": 138,
+    "bbox": [
+      7.84,
+      368.46,
+      220.57,
+      407.66
+    ],
+    "font_size": 10.71,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "with one iteration of SGD, where yn = rn if this tuple is the end of the episode, and yn = rn + γmaxaQ(s′n,a; ¯w) otherwise.",
+    "target": "이를 SGD 1회 반복으로 최소화하며, 이 튜플이 에피소드의 끝이면 <i>y</i><sub><i>n</i></sub> = <i>r</i><sub><i>n</i></sub>, 그렇지 않으면 <i>y</i><sub><i>n</i></sub> = <i>r</i><sub><i>n</i></sub> + <i>γ</i> max<sub><i>a</i></sub> <i>Q</i>(<i>s</i>′<sub><i>n</i></sub>, <i>a</i>; <i>w̄</i>)이다."
+  },
+  {
+    "id": "p138-b18",
+    "page": 138,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "138",
+    "target": ""
+  },
+  {
+    "id": "p139-b1",
+    "page": 139,
+    "bbox": [
+      93.11,
+      126.93,
+      133.58,
+      133.9
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Frame number",
+    "target": "프레임 번호"
+  },
+  {
+    "id": "p139-b2",
+    "page": 139,
+    "bbox": [
+      8.45,
+      89.24,
+      15.42,
+      104.66
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Value",
+    "target": ""
+  },
+  {
+    "id": "p139-b3",
+    "page": 139,
+    "bbox": [
+      8.24,
+      143.0,
+      219.44,
+      213.25
+    ],
+    "font_size": 9.9,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 6.5: This graph shows the evolution of the state value V (St) = maxaQ(St,a) during a game of Breakout. The spikes at time points (1) and (2) correspond to clearing a brick, at time point (3) it is about to break through to the top line, and at (4) it does, which ensures a high future reward [Mnih et al., 2015].",
+    "target": "그림 6.5: 이 그래프는 브레이크아웃(Breakout) 게임 중 상태 가치 <i>V</i>(<i>S</i><sub><i>t</i></sub>) = max<sub><i>a</i></sub> <i>Q</i>(<i>S</i><sub><i>t</i></sub>, <i>a</i>)의 변화를 보여준다. 시점 (1)과 (2)의 급등은 벽돌을 깬 순간에 해당하고, 시점 (3)은 상단 줄을 뚫기 직전이며, (4)에서는 이를 돌파해 높은 미래 보상을 확보한다 [Mnih et al., 2015]."
+  },
+  {
+    "id": "p139-b4",
+    "page": 139,
+    "bbox": [
+      8.24,
+      236.49,
+      220.3,
+      315.14
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Here ¯w is a constant copy of w, i.e. the gradient does not propagate through it to w. This is necessary since the target value in Equation 6.1 is the expectation of yn, while it is yn itself which is used in Equation 6.2. Fixing w in yn results in a better approximation of the desirable gradient.",
+    "target": "여기서 <i>w̄</i>는 <i>w</i>의 상수 복사본으로, 기울기가 이를 통해 <i>w</i>로 전파되지 않는다. 식 6.1의 목표값은 <i>y</i><sub><i>n</i></sub>의 기댓값인 반면 식 6.2에서는 <i>y</i><sub><i>n</i></sub> 자체를 사용하므로 이 처리가 필요하다. <i>y</i><sub><i>n</i></sub>에서 <i>w</i>를 고정하면 바람직한 기울기에 더 가까운 근사를 얻을 수 있다."
+  },
+  {
+    "id": "p139-b5",
+    "page": 139,
+    "bbox": [
+      7.86,
+      327.18,
+      220.3,
+      405.83
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "A key issue is the policy used to collect episodes. Mnih et al. [2015] simply use the ϵ-greedy strategy, which consists of taking an action completely at random with probability ϵ, and the optimal action argmaxaQ(s,a) otherwise. Injecting a bit of randomness is necessary to favor",
+    "target": "핵심 과제 중 하나는 에피소드를 수집하는 데 사용하는 정책이다. Mnih et al. [2015]은 단순히 <i>ε</i>-탐욕(<i>ε</i>-greedy) 전략을 사용하는데, 확률 <i>ε</i>로 완전히 무작위 행동을 취하고 그 외에는 최적 행동 argmax<sub><i>a</i></sub> <i>Q</i>(<i>s</i>, <i>a</i>)를 선택한다. 약간의 무작위성을 주입하는 것은 다음을 촉진하기 위해 필수적이다:"
+  },
+  {
+    "id": "p139-b6",
+    "page": 139,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "139",
+    "target": ""
+  },
+  {
+    "id": "p140-b0",
+    "page": 140,
+    "bbox": [
+      8.24,
+      16.18,
+      61.68,
+      27.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "exploration.",
+    "target": "탐험이다."
+  },
+  {
+    "id": "p140-b1",
+    "page": 140,
+    "bbox": [
+      7.91,
+      39.12,
+      220.3,
+      117.78
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Training is done with ten million frames corresponding to a bit less than eight days of gameplay. The trained network computes accurate estimates of the state values (see Figure 6.5), and reaches human performance on a majority of the 49 games used in the experimental validation.",
+    "target": "훈련은 약 8일간의 게임 플레이에 해당하는 1,000만 프레임으로 수행된다. 훈련된 네트워크는 상태 가치의 정확한 추정치를 계산하며(그림 6.5 참조), 실험 검증에 사용된 49개 게임 중 대다수에서 인간 수준의 성능에 도달한다."
+  },
+  {
+    "id": "p140-b2",
+    "page": 140,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "140",
+    "target": ""
+  }
+]
