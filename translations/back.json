@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "p167-b0",
+    "page": 167,
+    "bbox": [
+      8.24,
+      56.57,
+      135.42,
+      81.35
+    ],
+    "font_size": 24.79,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Bibliography",
+    "target": "참고문헌"
+  },
+  {
+    "id": "p167-b1",
+    "page": 167,
+    "bbox": [
+      8.24,
+      129.98,
+      220.29,
+      140.89
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "T. Akiba, M. Shing, Y. Tang, et al. Evolution-",
+    "target": ""
+  },
+  {
+    "id": "p167-b2",
+    "page": 167,
+    "bbox": [
+      19.09,
+      143.53,
+      220.13,
+      168.55
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "ary Optimization of Model Merging Recipes. CoRR, abs/2403.13187, 2024. [pdf]. 160",
+    "target": ""
+  },
+  {
+    "id": "p167-b3",
+    "page": 167,
+    "bbox": [
+      8.24,
+      179.66,
+      218.66,
+      190.57
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. L. Ba, J. R. Kiros, and G. E. Hinton. Layer",
+    "target": ""
+  },
+  {
+    "id": "p167-b4",
+    "page": 167,
+    "bbox": [
+      19.09,
+      193.21,
+      220.13,
+      217.67
+    ],
+    "font_size": 11.0,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Normalization. CoRR, abs/1607.06450, 2016. [pdf]. 85",
+    "target": ""
+  },
+  {
+    "id": "p167-b5",
+    "page": 167,
+    "bbox": [
+      8.24,
+      229.34,
+      218.83,
+      240.25
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "R. Balestriero, M. Ibrahim, V. Sobal, et al. A",
+    "target": ""
+  },
+  {
+    "id": "p167-b6",
+    "page": 167,
+    "bbox": [
+      19.09,
+      242.89,
+      219.65,
+      267.35
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Cookbook of Self-Supervised Learning. CoRR, abs/2304.12210, 2023. [pdf]. 165",
+    "target": ""
+  },
+  {
+    "id": "p167-b7",
+    "page": 167,
+    "bbox": [
+      8.24,
+      279.02,
+      218.46,
+      289.93
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Baydin, B. Pearlmutter, A. Radul, and",
+    "target": ""
+  },
+  {
+    "id": "p167-b8",
+    "page": 167,
+    "bbox": [
+      18.91,
+      292.57,
+      219.65,
+      330.57
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Siskind. Automatic differentiation in machine learning: a survey. CoRR, abs/1502.05767, 2015. [pdf]. 42",
+    "target": ""
+  },
+  {
+    "id": "p167-b9",
+    "page": 167,
+    "bbox": [
+      8.24,
+      342.25,
+      220.29,
+      353.16
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "M. Belkin, D. Hsu, S. Ma, and S. Mandal. Rec-",
+    "target": ""
+  },
+  {
+    "id": "p167-b10",
+    "page": 167,
+    "bbox": [
+      19.09,
+      355.8,
+      219.65,
+      393.8
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "onciling modern machine learning and the bias-variance trade-off. CoRR, abs/1812.11118, 2018. [pdf]. 50",
+    "target": ""
+  },
+  {
+    "id": "p167-b11",
+    "page": 167,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "167",
+    "target": ""
+  },
+  {
+    "id": "p168-b0",
+    "page": 168,
+    "bbox": [
+      8.24,
+      16.18,
+      220.29,
+      54.75
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "I. Beltagy, M. Peters, and A. Cohan. Longformer: The Long-Document Transformer. CoRR, abs/2004.05150, 2020. [pdf]. 94",
+    "target": ""
+  },
+  {
+    "id": "p168-b1",
+    "page": 168,
+    "bbox": [
+      8.24,
+      65.86,
+      218.46,
+      76.77
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "R. Bommasani, D. Hudson, E. Adeli, et al. On",
+    "target": ""
+  },
+  {
+    "id": "p168-b2",
+    "page": 168,
+    "bbox": [
+      18.83,
+      79.41,
+      220.13,
+      117.42
+    ],
+    "font_size": 11.01,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "the Opportunities and Risks of Foundation Models. CoRR, abs/2108.07258, 2021. [pdf]. 143",
+    "target": ""
+  },
+  {
+    "id": "p168-b3",
+    "page": 168,
+    "bbox": [
+      8.24,
+      129.09,
+      220.14,
+      140.0
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Bradbury, S. Merity, C. Xiong, and R. Socher.",
+    "target": ""
+  },
+  {
+    "id": "p168-b4",
+    "page": 168,
+    "bbox": [
+      19.09,
+      142.64,
+      219.65,
+      167.09
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Quasi-Recurrent Neural Networks. CoRR, abs/1611.01576, 2016. [pdf]. 162",
+    "target": ""
+  },
+  {
+    "id": "p168-b5",
+    "page": 168,
+    "bbox": [
+      8.24,
+      178.77,
+      220.29,
+      216.77
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "T. Brown, B. Mann, N. Ryder, et al. Language Models are Few-Shot Learners. CoRR, abs/2005.14165, 2020. [pdf]. 54, 116, 142",
+    "target": ""
+  },
+  {
+    "id": "p168-b6",
+    "page": 168,
+    "bbox": [
+      8.24,
+      228.45,
+      220.14,
+      239.36
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "S. Bubeck, V. Chandrasekaran, R. Eldan, et al.",
+    "target": ""
+  },
+  {
+    "id": "p168-b7",
+    "page": 168,
+    "bbox": [
+      19.09,
+      242.0,
+      219.73,
+      280.0
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Sparks of Artificial General Intelligence: Early experiments with GPT-4. CoRR, abs/2303.12712, 2023. [pdf]. 143",
+    "target": ""
+  },
+  {
+    "id": "p168-b8",
+    "page": 168,
+    "bbox": [
+      8.24,
+      291.67,
+      220.29,
+      302.58
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "T. Chen, B. Xu, C. Zhang, and C. Guestrin. Train-",
+    "target": ""
+  },
+  {
+    "id": "p168-b9",
+    "page": 168,
+    "bbox": [
+      19.09,
+      305.22,
+      220.13,
+      330.25
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "ing Deep Nets with Sublinear Memory Cost. CoRR, abs/1604.06174, 2016. [pdf]. 43",
+    "target": ""
+  },
+  {
+    "id": "p168-b10",
+    "page": 168,
+    "bbox": [
+      8.24,
+      341.35,
+      219.65,
+      352.26
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "K. Cho, B. van Merrienboer, Ç. Gülçehre,",
+    "target": ""
+  },
+  {
+    "id": "p168-b11",
+    "page": 168,
+    "bbox": [
+      18.76,
+      354.9,
+      220.14,
+      406.46
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "et al. Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation. CoRR, abs/1406.1078, 2014. [pdf]. 161",
+    "target": ""
+  },
+  {
+    "id": "p168-b12",
+    "page": 168,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "168",
+    "target": ""
+  },
+  {
+    "id": "p169-b0",
+    "page": 169,
+    "bbox": [
+      8.24,
+      16.18,
+      219.74,
+      27.09
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Chowdhery, S. Narang, J. Devlin, et al. PaLM:",
+    "target": ""
+  },
+  {
+    "id": "p169-b1",
+    "page": 169,
+    "bbox": [
+      19.09,
+      29.73,
+      220.13,
+      54.75
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Scaling Language Modeling with Pathways. CoRR, abs/2204.02311, 2022. [pdf]. 9, 54, 143",
+    "target": ""
+  },
+  {
+    "id": "p169-b2",
+    "page": 169,
+    "bbox": [
+      8.24,
+      65.86,
+      218.45,
+      76.77
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "G. Cybenko. Approximation by superpositions",
+    "target": ""
+  },
+  {
+    "id": "p169-b3",
+    "page": 169,
+    "bbox": [
+      19.09,
+      79.41,
+      220.29,
+      117.42
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "of a sigmoidal function. Mathematics of Control, Signals, and Systems, 2(4):303–314, December 1989. [pdf]. 102",
+    "target": ""
+  },
+  {
+    "id": "p169-b4",
+    "page": 169,
+    "bbox": [
+      8.24,
+      129.09,
+      219.74,
+      140.0
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Deng, W. Dong, R. Socher, et al. ImageNet:",
+    "target": ""
+  },
+  {
+    "id": "p169-b5",
+    "page": 169,
+    "bbox": [
+      18.7,
+      142.64,
+      220.13,
+      181.21
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A Large-Scale Hierarchical Image Database. In Conference on Computer Vision and Pattern Recognition (CVPR), 2009. [pdf]. 51",
+    "target": ""
+  },
+  {
+    "id": "p169-b6",
+    "page": 169,
+    "bbox": [
+      8.24,
+      192.32,
+      218.46,
+      203.22
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "T. Dettmers, A. Pagnoni, A. Holtzman, and",
+    "target": ""
+  },
+  {
+    "id": "p169-b7",
+    "page": 169,
+    "bbox": [
+      19.09,
+      205.87,
+      219.66,
+      243.87
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "L. Zettlemoyer. QLoRA: Efficient Finetuning of Quantized LLMs. CoRR, abs/2305.14314, 2023. [pdf]. 158",
+    "target": ""
+  },
+  {
+    "id": "p169-b8",
+    "page": 169,
+    "bbox": [
+      8.24,
+      255.54,
+      220.14,
+      266.45
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Devlin, M. Chang, K. Lee, and K. Toutanova.",
+    "target": ""
+  },
+  {
+    "id": "p169-b9",
+    "page": 169,
+    "bbox": [
+      18.76,
+      269.09,
+      220.13,
+      320.65
+    ],
+    "font_size": 11.01,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. CoRR, abs/1810.04805, 2018. [pdf]. 54, 118, 165",
+    "target": ""
+  },
+  {
+    "id": "p169-b10",
+    "page": 169,
+    "bbox": [
+      8.24,
+      332.32,
+      220.14,
+      343.23
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Dosovitskiy, L. Beyer, A. Kolesnikov, et al.",
+    "target": ""
+  },
+  {
+    "id": "p169-b11",
+    "page": 169,
+    "bbox": [
+      18.7,
+      345.87,
+      220.3,
+      383.88
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale. CoRR, abs/2010.11929, 2020. [pdf]. 116, 117",
+    "target": ""
+  },
+  {
+    "id": "p169-b12",
+    "page": 169,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "169",
+    "target": ""
+  },
+  {
+    "id": "p170-b0",
+    "page": 170,
+    "bbox": [
+      8.24,
+      16.18,
+      218.45,
+      27.09
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "K. Fukushima. Neocognitron: A self-organizing",
+    "target": ""
+  },
+  {
+    "id": "p170-b1",
+    "page": 170,
+    "bbox": [
+      18.7,
+      29.73,
+      220.29,
+      81.29
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "neural network model for a mechanism of pattern recognition unaffected by shift in position. Biological Cybernetics, 36(4):193–202, April 1980. [pdf]. 2",
+    "target": ""
+  },
+  {
+    "id": "p170-b2",
+    "page": 170,
+    "bbox": [
+      8.24,
+      92.96,
+      219.65,
+      144.51
+    ],
+    "font_size": 10.99,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Y. Gal and Z. Ghahramani. Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning. CoRR, abs/1506.02142, 2015. [pdf]. 80",
+    "target": ""
+  },
+  {
+    "id": "p170-b3",
+    "page": 170,
+    "bbox": [
+      8.24,
+      156.19,
+      220.29,
+      167.09
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "X. Glorot and Y. Bengio. Understanding the dif-",
+    "target": ""
+  },
+  {
+    "id": "p170-b4",
+    "page": 170,
+    "bbox": [
+      19.09,
+      169.73,
+      220.14,
+      221.29
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "ficulty of training deep feedforward neural networks. In International Conference on Artificial Intelligence and Statistics (AISTATS), 2010. [pdf]. 44, 64",
+    "target": ""
+  },
+  {
+    "id": "p170-b5",
+    "page": 170,
+    "bbox": [
+      8.24,
+      232.96,
+      218.45,
+      243.87
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "X. Glorot, A. Bordes, and Y. Bengio. Deep Sparse",
+    "target": ""
+  },
+  {
+    "id": "p170-b6",
+    "page": 170,
+    "bbox": [
+      19.09,
+      246.51,
+      219.54,
+      285.08
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Rectifier Neural Networks. In International Conference on Artificial Intelligence and Statistics (AISTATS), 2011. [pdf]. 73",
+    "target": ""
+  },
+  {
+    "id": "p170-b7",
+    "page": 170,
+    "bbox": [
+      8.24,
+      296.19,
+      220.14,
+      307.1
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Gomez, M. Ren, R. Urtasun, and R. Grosse.",
+    "target": ""
+  },
+  {
+    "id": "p170-b8",
+    "page": 170,
+    "bbox": [
+      18.76,
+      309.74,
+      220.29,
+      347.75
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "The Reversible Residual Network: Backpropagation Without Storing Activations. CoRR, abs/1707.04585, 2017. [pdf]. 43",
+    "target": ""
+  },
+  {
+    "id": "p170-b9",
+    "page": 170,
+    "bbox": [
+      8.24,
+      359.42,
+      219.65,
+      370.33
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "I. J. Goodfellow, J. Pouget-Abadie, M. Mirza,",
+    "target": ""
+  },
+  {
+    "id": "p170-b10",
+    "page": 170,
+    "bbox": [
+      19.09,
+      372.97,
+      219.65,
+      397.43
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "et al. Generative Adversarial Networks. CoRR, abs/1406.2661, 2014. [pdf]. 163",
+    "target": ""
+  },
+  {
+    "id": "p170-b11",
+    "page": 170,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "170",
+    "target": ""
+  },
+  {
+    "id": "p171-b0",
+    "page": 171,
+    "bbox": [
+      8.24,
+      16.18,
+      220.29,
+      54.75
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Gu and T. Dao. Mamba: Linear-Time Sequence Modeling with Selective State Spaces. CoRR, abs/2312.00752, 2023. [pdf]. 162",
+    "target": ""
+  },
+  {
+    "id": "p171-b1",
+    "page": 171,
+    "bbox": [
+      8.24,
+      64.57,
+      218.46,
+      75.48
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Gu, K. Goel, and C. Ré. Efficiently Modeling",
+    "target": ""
+  },
+  {
+    "id": "p171-b2",
+    "page": 171,
+    "bbox": [
+      19.09,
+      78.12,
+      220.13,
+      103.14
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Long Sequences with Structured State Spaces. CoRR, abs/2111.00396, 2021. [pdf]. 162",
+    "target": ""
+  },
+  {
+    "id": "p171-b3",
+    "page": 171,
+    "bbox": [
+      8.24,
+      112.96,
+      220.29,
+      123.87
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "K. He, X. Zhang, S. Ren, and J. Sun. Deep Resid-",
+    "target": ""
+  },
+  {
+    "id": "p171-b4",
+    "page": 171,
+    "bbox": [
+      18.83,
+      126.51,
+      219.66,
+      164.52
+    ],
+    "font_size": 11.01,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "ual Learning for Image Recognition. CoRR, abs/1512.03385, 2015. [pdf]. 52, 87, 88, 106, 108",
+    "target": ""
+  },
+  {
+    "id": "p171-b5",
+    "page": 171,
+    "bbox": [
+      8.24,
+      174.9,
+      218.66,
+      185.81
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "D. Hendrycks and K. Gimpel. Gaussian Error",
+    "target": ""
+  },
+  {
+    "id": "p171-b6",
+    "page": 171,
+    "bbox": [
+      19.09,
+      188.45,
+      219.65,
+      212.91
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Linear Units (GELUs). CoRR, abs/1606.08415, 2016. [pdf]. 75",
+    "target": ""
+  },
+  {
+    "id": "p171-b7",
+    "page": 171,
+    "bbox": [
+      8.24,
+      223.29,
+      218.45,
+      234.2
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "D. Hendrycks, K. Zhao, S. Basart, et al. Natural",
+    "target": ""
+  },
+  {
+    "id": "p171-b8",
+    "page": 171,
+    "bbox": [
+      18.7,
+      236.84,
+      219.65,
+      261.3
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Adversarial Examples. CoRR, abs/1907.07174, 2019. [pdf]. 135",
+    "target": ""
+  },
+  {
+    "id": "p171-b9",
+    "page": 171,
+    "bbox": [
+      8.24,
+      271.68,
+      218.45,
+      282.59
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Ho, A. Jain, and P. Abbeel. Denoising Diffusion",
+    "target": ""
+  },
+  {
+    "id": "p171-b10",
+    "page": 171,
+    "bbox": [
+      19.09,
+      285.23,
+      219.65,
+      309.69
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Probabilistic Models. CoRR, abs/2006.11239, 2020. [pdf]. 145, 146, 147",
+    "target": ""
+  },
+  {
+    "id": "p171-b11",
+    "page": 171,
+    "bbox": [
+      8.24,
+      320.07,
+      220.29,
+      330.98
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "S. Hochreiter and J. Schmidhuber. Long Short-",
+    "target": ""
+  },
+  {
+    "id": "p171-b12",
+    "page": 171,
+    "bbox": [
+      18.22,
+      333.62,
+      219.65,
+      345.06
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Term Memory. Neural Computation, 9(8):1735–",
+    "target": ""
+  },
+  {
+    "id": "p171-b13",
+    "page": 171,
+    "bbox": [
+      18.83,
+      347.17,
+      114.82,
+      358.08
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "1780, 1997. [pdf]. 161",
+    "target": ""
+  },
+  {
+    "id": "p171-b14",
+    "page": 171,
+    "bbox": [
+      8.24,
+      368.46,
+      220.14,
+      379.37
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "N. Houlsby, A. Giurgiu, S. Jastrzebski, et al.",
+    "target": ""
+  },
+  {
+    "id": "p171-b15",
+    "page": 171,
+    "bbox": [
+      19.09,
+      382.01,
+      218.65,
+      407.03
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Parameter-Efficient Transfer Learning for NLP. CoRR, abs/1902.00751, 2019. [pdf]. 156",
+    "target": ""
+  },
+  {
+    "id": "p171-b16",
+    "page": 171,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "171",
+    "target": ""
+  },
+  {
+    "id": "p172-b0",
+    "page": 172,
+    "bbox": [
+      8.24,
+      16.18,
+      218.73,
+      27.09
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "E. Hu, Y. Shen, P. Wallis, et al. LoRA: Low-Rank",
+    "target": ""
+  },
+  {
+    "id": "p172-b1",
+    "page": 172,
+    "bbox": [
+      18.7,
+      29.73,
+      219.65,
+      54.19
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Adaptation of Large Language Models. CoRR, abs/2106.09685, 2021. [pdf]. 156",
+    "target": ""
+  },
+  {
+    "id": "p172-b2",
+    "page": 172,
+    "bbox": [
+      8.24,
+      65.86,
+      220.29,
+      76.77
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "G. Ilharco, M. Ribeiro, M. Wortsman, et al. Edit-",
+    "target": ""
+  },
+  {
+    "id": "p172-b3",
+    "page": 172,
+    "bbox": [
+      19.09,
+      79.41,
+      219.65,
+      103.87
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "ing Models with Task Arithmetic. CoRR, abs/2212.04089, 2022. [pdf]. 159",
+    "target": ""
+  },
+  {
+    "id": "p172-b4",
+    "page": 172,
+    "bbox": [
+      8.24,
+      115.54,
+      220.29,
+      126.45
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "S. Ioffe and C. Szegedy. Batch Normalization: Ac-",
+    "target": ""
+  },
+  {
+    "id": "p172-b5",
+    "page": 172,
+    "bbox": [
+      19.09,
+      129.09,
+      220.3,
+      180.64
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "celerating Deep Network Training by Reducing Internal Covariate Shift. In International Conference on Machine Learning (ICML), 2015. [pdf]. 82",
+    "target": ""
+  },
+  {
+    "id": "p172-b6",
+    "page": 172,
+    "bbox": [
+      8.24,
+      192.32,
+      218.45,
+      203.22
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Jiang, A. Sablayrolles, A. Mensch, et al. Mistral",
+    "target": ""
+  },
+  {
+    "id": "p172-b7",
+    "page": 172,
+    "bbox": [
+      18.83,
+      205.87,
+      207.38,
+      217.34
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "7B. CoRR, abs/2310.06825, 2023. [pdf]. 160",
+    "target": ""
+  },
+  {
+    "id": "p172-b8",
+    "page": 172,
+    "bbox": [
+      8.24,
+      228.45,
+      220.29,
+      239.36
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Kaplan, S. McCandlish, T. Henighan, et al. Scal-",
+    "target": ""
+  },
+  {
+    "id": "p172-b9",
+    "page": 172,
+    "bbox": [
+      19.09,
+      242.0,
+      219.65,
+      266.45
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "ing Laws for Neural Language Models. CoRR, abs/2001.08361, 2020. [pdf]. 52, 53",
+    "target": ""
+  },
+  {
+    "id": "p172-b10",
+    "page": 172,
+    "bbox": [
+      8.24,
+      278.13,
+      218.46,
+      289.03
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Katharopoulos, A. Vyas, N. Pappas, and",
+    "target": ""
+  },
+  {
+    "id": "p172-b11",
+    "page": 172,
+    "bbox": [
+      19.09,
+      291.67,
+      220.3,
+      356.78
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "F. Fleuret. Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention. In Proceedings of the International Conference on Machine Learning (ICML), pages 5294– 5303, 2020. [pdf]. 94",
+    "target": ""
+  },
+  {
+    "id": "p172-b12",
+    "page": 172,
+    "bbox": [
+      8.24,
+      368.45,
+      219.65,
+      406.46
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "D. Kingma and J. Ba. Adam: A Method for Stochastic Optimization. CoRR, abs/1412.6980, 2014. [pdf]. 39",
+    "target": ""
+  },
+  {
+    "id": "p172-b13",
+    "page": 172,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "172",
+    "target": ""
+  },
+  {
+    "id": "p173-b0",
+    "page": 173,
+    "bbox": [
+      8.24,
+      16.18,
+      218.46,
+      27.09
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "D. P. Kingma and M. Welling. Auto-Encoding",
+    "target": ""
+  },
+  {
+    "id": "p173-b1",
+    "page": 173,
+    "bbox": [
+      18.73,
+      29.73,
+      220.13,
+      54.19
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Variational Bayes. CoRR, abs/1312.6114, 2013. [pdf]. 163",
+    "target": ""
+  },
+  {
+    "id": "p173-b2",
+    "page": 173,
+    "bbox": [
+      8.24,
+      65.86,
+      220.29,
+      103.87
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "T. Kojima, S. Gu, M. Reid, et al. Large Language Models are Zero-Shot Reasoners. CoRR, abs/2205.11916, 2022. [pdf]. 152",
+    "target": ""
+  },
+  {
+    "id": "p173-b3",
+    "page": 173,
+    "bbox": [
+      8.24,
+      115.54,
+      220.3,
+      126.45
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Krizhevsky, I. Sutskever, and G. Hinton. Ima-",
+    "target": ""
+  },
+  {
+    "id": "p173-b4",
+    "page": 173,
+    "bbox": [
+      19.09,
+      129.09,
+      219.55,
+      167.66
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "geNet Classification with Deep Convolutional Neural Networks. In Neural Information Processing Systems (NIPS), 2012. [pdf]. 8, 104",
+    "target": ""
+  },
+  {
+    "id": "p173-b5",
+    "page": 173,
+    "bbox": [
+      8.24,
+      178.77,
+      220.29,
+      189.68
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Y. LeCun, B. Boser, J. S. Denker, et al. Back-",
+    "target": ""
+  },
+  {
+    "id": "p173-b6",
+    "page": 173,
+    "bbox": [
+      19.09,
+      192.32,
+      219.65,
+      230.32
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "propagation applied to handwritten zip code recognition. Neural Computation, 1(4):541– 551, 1989. [pdf]. 8",
+    "target": ""
+  },
+  {
+    "id": "p173-b7",
+    "page": 173,
+    "bbox": [
+      8.24,
+      242.0,
+      220.14,
+      252.9
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner.",
+    "target": ""
+  },
+  {
+    "id": "p173-b8",
+    "page": 173,
+    "bbox": [
+      19.09,
+      255.54,
+      219.74,
+      293.55
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Gradient-based learning applied to document recognition. Proceedings of the IEEE, 86(11): 2278–2324, 1998. [pdf]. 104, 105",
+    "target": ""
+  },
+  {
+    "id": "p173-b9",
+    "page": 173,
+    "bbox": [
+      8.24,
+      305.22,
+      220.29,
+      316.13
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "P. Lewis, E. Perez, A. Piktus, et al. Retrieval-",
+    "target": ""
+  },
+  {
+    "id": "p173-b10",
+    "page": 173,
+    "bbox": [
+      18.3,
+      318.77,
+      220.29,
+      356.78
+    ],
+    "font_size": 11.0,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Augmented Generation for KnowledgeIntensive NLP Tasks. CoRR, abs/2005.11401, 2020. [pdf]. 152",
+    "target": ""
+  },
+  {
+    "id": "p173-b11",
+    "page": 173,
+    "bbox": [
+      8.24,
+      368.45,
+      218.45,
+      379.36
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "W. Liu, D. Anguelov, D. Erhan, et al. SSD: Single",
+    "target": ""
+  },
+  {
+    "id": "p173-b12",
+    "page": 173,
+    "bbox": [
+      19.09,
+      382.0,
+      219.65,
+      406.46
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Shot MultiBox Detector. CoRR, abs/1512.02325, 2015. [pdf]. 124, 126",
+    "target": ""
+  },
+  {
+    "id": "p173-b13",
+    "page": 173,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "173",
+    "target": ""
+  },
+  {
+    "id": "p174-b0",
+    "page": 174,
+    "bbox": [
+      8.24,
+      16.18,
+      220.13,
+      27.09
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Llama.cpp. Llama.cpp git repository, June 2023.",
+    "target": ""
+  },
+  {
+    "id": "p174-b1",
+    "page": 174,
+    "bbox": [
+      19.09,
+      29.73,
+      87.06,
+      40.64
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "[web]. 153, 154",
+    "target": ""
+  },
+  {
+    "id": "p174-b2",
+    "page": 174,
+    "bbox": [
+      8.24,
+      52.31,
+      220.29,
+      63.22
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Long, E. Shelhamer, and T. Darrell. Fully Con-",
+    "target": ""
+  },
+  {
+    "id": "p174-b3",
+    "page": 174,
+    "bbox": [
+      18.81,
+      65.86,
+      220.3,
+      103.87
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "volutional Networks for Semantic Segmentation. CoRR, abs/1411.4038, 2014. [pdf]. 87, 88, 130",
+    "target": ""
+  },
+  {
+    "id": "p174-b4",
+    "page": 174,
+    "bbox": [
+      8.24,
+      115.54,
+      218.46,
+      126.45
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "S. Ma, H. Wang, L. Ma, et al. The Era of 1-bit",
+    "target": ""
+  },
+  {
+    "id": "p174-b5",
+    "page": 174,
+    "bbox": [
+      19.09,
+      129.09,
+      218.45,
+      154.11
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "LLMs: All Large Language Models are in 1.58 Bits. CoRR, abs/2402.17764, 2024. [pdf]. 155",
+    "target": ""
+  },
+  {
+    "id": "p174-b6",
+    "page": 174,
+    "bbox": [
+      8.24,
+      165.22,
+      220.29,
+      176.13
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. L. Maas, A. Y. Hannun, and A. Y. Ng. Rec-",
+    "target": ""
+  },
+  {
+    "id": "p174-b7",
+    "page": 174,
+    "bbox": [
+      19.09,
+      178.77,
+      218.74,
+      230.89
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "tifier nonlinearities improve neural network acoustic models. In proceedings of the ICML Workshop on Deep Learning for Audio, Speech and Language Processing, 2013. [pdf]. 74",
+    "target": ""
+  },
+  {
+    "id": "p174-b8",
+    "page": 174,
+    "bbox": [
+      8.24,
+      242.0,
+      220.29,
+      252.9
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "V. Mnih, K. Kavukcuoglu, D. Silver, et al. Human-",
+    "target": ""
+  },
+  {
+    "id": "p174-b9",
+    "page": 174,
+    "bbox": [
+      19.09,
+      255.54,
+      218.74,
+      293.55
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "level control through deep reinforcement learning. Nature, 518(7540):529–533, February 2015. [pdf]. 138, 139",
+    "target": ""
+  },
+  {
+    "id": "p174-b10",
+    "page": 174,
+    "bbox": [
+      8.24,
+      305.22,
+      219.74,
+      316.13
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Nichol, P. Dhariwal, A. Ramesh, et al. GLIDE:",
+    "target": ""
+  },
+  {
+    "id": "p174-b11",
+    "page": 174,
+    "bbox": [
+      18.76,
+      318.77,
+      220.13,
+      357.34
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Towards Photorealistic Image Generation and Editing with Text-Guided Diffusion Models. CoRR, abs/2112.10741, 2021. [pdf]. 148",
+    "target": ""
+  },
+  {
+    "id": "p174-b12",
+    "page": 174,
+    "bbox": [
+      8.24,
+      368.45,
+      220.29,
+      379.36
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "L. Ouyang, J. Wu, X. Jiang, et al. Training lan-",
+    "target": ""
+  },
+  {
+    "id": "p174-b13",
+    "page": 174,
+    "bbox": [
+      19.09,
+      382.0,
+      220.3,
+      392.91
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "guage models to follow instructions with hu-",
+    "target": ""
+  },
+  {
+    "id": "p174-b14",
+    "page": 174,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "174",
+    "target": ""
+  },
+  {
+    "id": "p175-b0",
+    "page": 175,
+    "bbox": [
+      19.09,
+      16.18,
+      220.13,
+      40.64
+    ],
+    "font_size": 11.0,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "man feedback. CoRR, abs/2203.02155, 2022. [pdf]. 144",
+    "target": ""
+  },
+  {
+    "id": "p175-b1",
+    "page": 175,
+    "bbox": [
+      8.24,
+      52.31,
+      220.29,
+      63.22
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "R. Pascanu, T. Mikolov, and Y. Bengio. On the dif-",
+    "target": ""
+  },
+  {
+    "id": "p175-b2",
+    "page": 175,
+    "bbox": [
+      19.09,
+      65.86,
+      220.13,
+      104.43
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "ficulty of training recurrent neural networks. In International Conference on Machine Learning (ICML), 2013. [pdf]. 44",
+    "target": ""
+  },
+  {
+    "id": "p175-b3",
+    "page": 175,
+    "bbox": [
+      8.24,
+      115.54,
+      220.29,
+      167.09
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Radford, J. Kim, C. Hallacy, et al. Learning Transferable Visual Models From Natural Language Supervision. CoRR, abs/2103.00020, 2021. [pdf]. 134, 136",
+    "target": ""
+  },
+  {
+    "id": "p175-b4",
+    "page": 175,
+    "bbox": [
+      8.24,
+      178.77,
+      218.46,
+      189.68
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Radford, J. Kim, T. Xu, et al. Robust Speech",
+    "target": ""
+  },
+  {
+    "id": "p175-b5",
+    "page": 175,
+    "bbox": [
+      19.09,
+      192.32,
+      220.29,
+      217.34
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Recognition via Large-Scale Weak Supervision. CoRR, abs/2212.04356, 2022. [pdf]. 132",
+    "target": ""
+  },
+  {
+    "id": "p175-b6",
+    "page": 175,
+    "bbox": [
+      8.24,
+      228.45,
+      218.46,
+      239.36
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Radford, K. Narasimhan, T. Salimans, and",
+    "target": ""
+  },
+  {
+    "id": "p175-b7",
+    "page": 175,
+    "bbox": [
+      18.83,
+      242.0,
+      220.3,
+      280.0
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "I. Sutskever. Improving Language Understanding by Generative Pre-Training, 2018. [pdf]. 112, 115, 142",
+    "target": ""
+  },
+  {
+    "id": "p175-b8",
+    "page": 175,
+    "bbox": [
+      8.24,
+      291.67,
+      218.46,
+      302.58
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Radford, J. Wu, R. Child, et al. Language",
+    "target": ""
+  },
+  {
+    "id": "p175-b9",
+    "page": 175,
+    "bbox": [
+      19.09,
+      305.22,
+      219.65,
+      329.68
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Models are Unsupervised Multitask Learners, 2019. [pdf]. 115, 165",
+    "target": ""
+  },
+  {
+    "id": "p175-b10",
+    "page": 175,
+    "bbox": [
+      8.24,
+      341.35,
+      219.74,
+      352.26
+    ],
+    "font_size": 10.99,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "O. Ronneberger, P. Fischer, and T. Brox. U-Net:",
+    "target": ""
+  },
+  {
+    "id": "p175-b11",
+    "page": 175,
+    "bbox": [
+      19.09,
+      354.9,
+      220.29,
+      406.46
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Convolutional Networks for Biomedical Image Segmentation. In Medical Image Computing and Computer-Assisted Intervention, 2015. [pdf]. 87, 88, 130",
+    "target": ""
+  },
+  {
+    "id": "p175-b12",
+    "page": 175,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "175",
+    "target": ""
+  },
+  {
+    "id": "p176-b0",
+    "page": 176,
+    "bbox": [
+      8.24,
+      16.18,
+      218.45,
+      27.09
+    ],
+    "font_size": 11.01,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "P. Sahoo, A. Singh, S. Saha, et al. A Systematic",
+    "target": ""
+  },
+  {
+    "id": "p176-b1",
+    "page": 176,
+    "bbox": [
+      19.09,
+      29.73,
+      220.3,
+      68.3
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Survey of Prompt Engineering in Large Language Models: Techniques and Applications. CoRR, abs/2402.07927, 2024. [pdf]. 150",
+    "target": ""
+  },
+  {
+    "id": "p176-b2",
+    "page": 176,
+    "bbox": [
+      8.24,
+      79.41,
+      218.46,
+      90.32
+    ],
+    "font_size": 10.81,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "F. Scarselli, M. Gori, A. C. Tsoi, et al. The Graph",
+    "target": ""
+  },
+  {
+    "id": "p176-b3",
+    "page": 176,
+    "bbox": [
+      19.09,
+      92.96,
+      220.13,
+      130.96
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Neural Network Model. IEEE Transactions on Neural Networks (TNN), 20(1):61–80, 2009. [pdf]. 164",
+    "target": ""
+  },
+  {
+    "id": "p176-b4",
+    "page": 176,
+    "bbox": [
+      8.24,
+      142.64,
+      218.46,
+      153.55
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "R. Sennrich, B. Haddow, and A. Birch. Neural",
+    "target": ""
+  },
+  {
+    "id": "p176-b5",
+    "page": 176,
+    "bbox": [
+      18.68,
+      156.19,
+      220.29,
+      194.19
+    ],
+    "font_size": 10.81,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Machine Translation of Rare Words with Subword Units. CoRR, abs/1508.07909, 2015. [pdf]. 34",
+    "target": ""
+  },
+  {
+    "id": "p176-b6",
+    "page": 176,
+    "bbox": [
+      8.24,
+      205.87,
+      218.45,
+      216.77
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Sevilla, L. Heim, A. Ho, et al. Compute Trends",
+    "target": ""
+  },
+  {
+    "id": "p176-b7",
+    "page": 176,
+    "bbox": [
+      18.7,
+      219.41,
+      219.65,
+      243.87
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Across Three Eras of Machine Learning. CoRR, abs/2202.05924, 2022. [pdf]. 8, 52, 54",
+    "target": ""
+  },
+  {
+    "id": "p176-b8",
+    "page": 176,
+    "bbox": [
+      8.24,
+      255.54,
+      220.29,
+      266.45
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Sevilla, P. Villalobos, J. F. Cerón, et al. Param-",
+    "target": ""
+  },
+  {
+    "id": "p176-b9",
+    "page": 176,
+    "bbox": [
+      19.09,
+      269.09,
+      218.45,
+      293.55
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "eter, Compute and Data Trends in Machine Learning, May 2023. [web]. 55",
+    "target": ""
+  },
+  {
+    "id": "p176-b10",
+    "page": 176,
+    "bbox": [
+      8.24,
+      305.22,
+      220.29,
+      316.13
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "K. Simonyan and A. Zisserman. Very Deep Con-",
+    "target": ""
+  },
+  {
+    "id": "p176-b11",
+    "page": 176,
+    "bbox": [
+      18.81,
+      318.77,
+      220.13,
+      356.78
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "volutional Networks for Large-Scale Image Recognition. CoRR, abs/1409.1556, 2014. [pdf]. 104",
+    "target": ""
+  },
+  {
+    "id": "p176-b12",
+    "page": 176,
+    "bbox": [
+      8.24,
+      368.45,
+      220.14,
+      379.36
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "N. Srivastava, G. Hinton, A. Krizhevsky, et al.",
+    "target": ""
+  },
+  {
+    "id": "p176-b13",
+    "page": 176,
+    "bbox": [
+      19.09,
+      382.0,
+      218.45,
+      392.91
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Dropout: A Simple Way to Prevent Neural",
+    "target": ""
+  },
+  {
+    "id": "p176-b14",
+    "page": 176,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "176",
+    "target": ""
+  },
+  {
+    "id": "p177-b0",
+    "page": 177,
+    "bbox": [
+      19.09,
+      16.18,
+      219.65,
+      54.19
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Networks from Overfitting. Journal of Machine Learning Research (JMLR), 15:1929–1958, 2014. [pdf]. 79",
+    "target": ""
+  },
+  {
+    "id": "p177-b1",
+    "page": 177,
+    "bbox": [
+      8.24,
+      64.57,
+      220.29,
+      75.48
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "M. Telgarsky. Benefits of depth in neural net-",
+    "target": ""
+  },
+  {
+    "id": "p177-b2",
+    "page": 177,
+    "bbox": [
+      18.68,
+      78.12,
+      218.12,
+      89.59
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "works. CoRR, abs/1602.04485, 2016. [pdf]. 47",
+    "target": ""
+  },
+  {
+    "id": "p177-b3",
+    "page": 177,
+    "bbox": [
+      8.24,
+      99.41,
+      219.74,
+      110.32
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "H. Touvron, T. Lavril, G. Izacard, et al. LLaMA:",
+    "target": ""
+  },
+  {
+    "id": "p177-b4",
+    "page": 177,
+    "bbox": [
+      19.09,
+      112.96,
+      220.3,
+      137.98
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Open and Efficient Foundation Language Models. CoRR, abs/2302.13971, 2023. [pdf]. 154",
+    "target": ""
+  },
+  {
+    "id": "p177-b5",
+    "page": 177,
+    "bbox": [
+      8.24,
+      147.8,
+      220.29,
+      158.71
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "A. Vaswani, N. Shazeer, N. Parmar, et al. Atten-",
+    "target": ""
+  },
+  {
+    "id": "p177-b6",
+    "page": 177,
+    "bbox": [
+      19.09,
+      161.35,
+      219.65,
+      185.81
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "tion Is All You Need. CoRR, abs/1706.03762, 2017. [pdf]. 87, 90, 100, 111, 112, 113",
+    "target": ""
+  },
+  {
+    "id": "p177-b7",
+    "page": 177,
+    "bbox": [
+      8.24,
+      196.19,
+      218.45,
+      207.1
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Wei, X. Wang, D. Schuurmans, et al. Chain of",
+    "target": ""
+  },
+  {
+    "id": "p177-b8",
+    "page": 177,
+    "bbox": [
+      18.76,
+      209.74,
+      220.13,
+      247.75
+    ],
+    "font_size": 10.81,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Thought Prompting Elicits Reasoning in Large Language Models. CoRR, abs/2201.11903, 2022. [pdf]. 152",
+    "target": ""
+  },
+  {
+    "id": "p177-b9",
+    "page": 177,
+    "bbox": [
+      8.24,
+      258.13,
+      220.29,
+      269.04
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "B. Xu, A. Yang, J. Lin, et al. ExpertPrompting: In-",
+    "target": ""
+  },
+  {
+    "id": "p177-b10",
+    "page": 177,
+    "bbox": [
+      19.09,
+      271.68,
+      220.3,
+      309.69
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "structing Large Language Models to be Distinguished Experts. CoRR, abs/2305.14688, 2023. [pdf]. 150",
+    "target": ""
+  },
+  {
+    "id": "p177-b11",
+    "page": 177,
+    "bbox": [
+      8.24,
+      320.07,
+      220.29,
+      371.62
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "P. Yadav, D. Tam, L. Choshen, et al. TIESMerging: Resolving Interference When Merging Models. CoRR, abs/2306.01708, 2023. [pdf]. 160",
+    "target": ""
+  },
+  {
+    "id": "p177-b12",
+    "page": 177,
+    "bbox": [
+      8.24,
+      382.01,
+      218.46,
+      406.47
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "L. Yu, B. Yu, H. Yu, et al. Language Models are Super Mario: Absorbing Abilities from",
+    "target": ""
+  },
+  {
+    "id": "p177-b13",
+    "page": 177,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "177",
+    "target": ""
+  },
+  {
+    "id": "p178-b0",
+    "page": 178,
+    "bbox": [
+      19.09,
+      16.18,
+      219.65,
+      40.64
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Homologous Models as a Free Lunch. CoRR, abs/2311.03099, 2023. [pdf]. 160",
+    "target": ""
+  },
+  {
+    "id": "p178-b1",
+    "page": 178,
+    "bbox": [
+      8.24,
+      52.31,
+      219.73,
+      63.22
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Zbontar, L. Jing, I. Misra, et al. Barlow Twins:",
+    "target": ""
+  },
+  {
+    "id": "p178-b2",
+    "page": 178,
+    "bbox": [
+      18.83,
+      65.86,
+      220.29,
+      103.87
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Self-Supervised Learning via Redundancy Reduction. CoRR, abs/2103.03230, 2021. [pdf]. 165",
+    "target": ""
+  },
+  {
+    "id": "p178-b3",
+    "page": 178,
+    "bbox": [
+      8.24,
+      115.54,
+      220.29,
+      126.45
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "M. D. Zeiler and R. Fergus. Visualizing and Un-",
+    "target": ""
+  },
+  {
+    "id": "p178-b4",
+    "page": 178,
+    "bbox": [
+      19.09,
+      129.09,
+      219.65,
+      167.09
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "derstanding Convolutional Networks. In European Conference on Computer Vision (ECCV), 2014. [pdf]. 71",
+    "target": ""
+  },
+  {
+    "id": "p178-b5",
+    "page": 178,
+    "bbox": [
+      8.24,
+      178.77,
+      220.13,
+      216.77
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "H. Zhao, J. Shi, X. Qi, et al. Pyramid Scene Parsing Network. CoRR, abs/1612.01105, 2016. [pdf]. 130, 131",
+    "target": ""
+  },
+  {
+    "id": "p178-b6",
+    "page": 178,
+    "bbox": [
+      8.24,
+      228.45,
+      219.74,
+      239.36
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Y. Zhao, A. Gu, R. Varma, et al. PyTorch FSDP:",
+    "target": ""
+  },
+  {
+    "id": "p178-b7",
+    "page": 178,
+    "bbox": [
+      19.09,
+      242.0,
+      218.45,
+      266.45
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Experiences on Scaling Fully Sharded Data Parallel, 2023. 57",
+    "target": ""
+  },
+  {
+    "id": "p178-b8",
+    "page": 178,
+    "bbox": [
+      8.24,
+      278.13,
+      220.29,
+      316.7
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "J. Zhou, C. Wei, H. Wang, et al. iBOT: Image BERT Pre-Training with Online Tokenizer. CoRR, abs/2111.07832, 2021. [pdf]. 166",
+    "target": ""
+  },
+  {
+    "id": "p178-b9",
+    "page": 178,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "178",
+    "target": ""
+  },
+  {
+    "id": "p179-b0",
+    "page": 179,
+    "bbox": [
+      8.24,
+      56.57,
+      61.68,
+      81.35
+    ],
+    "font_size": 24.79,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Index",
+    "target": "색인"
+  },
+  {
+    "id": "p179-b1",
+    "page": 179,
+    "bbox": [
+      7.99,
+      120.59,
+      92.36,
+      145.05
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "1D convolution, 68 2D convolution, 68",
+    "target": ""
+  },
+  {
+    "id": "p179-b2",
+    "page": 179,
+    "bbox": [
+      8.24,
+      156.45,
+      83.06,
+      167.36
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "activation, 23, 41",
+    "target": ""
+  },
+  {
+    "id": "p179-b3",
+    "page": 179,
+    "bbox": [
+      7.86,
+      170.0,
+      142.16,
+      275.76
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "function, 73, 102 map, 71 Adam, 39, 157 adapter, 156 affine operation, 63 artificial neural network, 8, 11 attention operator, 91 autoencoder, 162",
+    "target": ""
+  },
+  {
+    "id": "p179-b4",
+    "page": 179,
+    "bbox": [
+      7.86,
+      278.4,
+      218.45,
+      329.95
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "denoising, 121 Autograd, 42 autoregressive model, see model, autoregressive average pooling, 78",
+    "target": ""
+  },
+  {
+    "id": "p179-b5",
+    "page": 179,
+    "bbox": [
+      8.24,
+      341.36,
+      134.39,
+      406.47
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "backpropagation, 42 backward pass, 42, 157 basis function regression, 14 batch, 21, 38, 57 batch normalization, 82, 107",
+    "target": ""
+  },
+  {
+    "id": "p179-b6",
+    "page": 179,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "179",
+    "target": ""
+  },
+  {
+    "id": "p180-b0",
+    "page": 180,
+    "bbox": [
+      8.24,
+      16.18,
+      133.21,
+      67.74
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Bellman equation, 138 bias vector, 63, 69 BPE, see Byte Pair Encoding Byte Pair Encoding, 34, 132",
+    "target": ""
+  },
+  {
+    "id": "p180-b1",
+    "page": 180,
+    "bbox": [
+      8.24,
+      80.34,
+      88.12,
+      118.35
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "cache memory, 21 capacity, 16 causal, 32, 93, 114",
+    "target": ""
+  },
+  {
+    "id": "p180-b2",
+    "page": 180,
+    "bbox": [
+      8.24,
+      120.99,
+      179.34,
+      227.3
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "model, see model, causal chain rule (derivative), 40 chain rule (probability), 30 chain-of-thought, 143, 152 channel, 23 checkpointing, 43 classification, 18, 26, 104, 123 CLIP, see Contrastive Language-Image",
+    "target": ""
+  },
+  {
+    "id": "p180-b3",
+    "page": 180,
+    "bbox": [
+      8.24,
+      229.38,
+      216.46,
+      294.49
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Pre-training CLS token, 118 computational cost, 43, 94 context size, 150 Contrastive Language-Image Pre-training, 134,",
+    "target": ""
+  },
+  {
+    "id": "p180-b4",
+    "page": 180,
+    "bbox": [
+      8.24,
+      297.13,
+      202.79,
+      402.88
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "159 contrastive loss, 27, 134 convnet, see convolutional network convolution, 68 convolutional layer, see layer, convolutional convolutional network, 104 cross-attention block, 97, 112, 114 cross-entropy, 27, 31, 45",
+    "target": ""
+  },
+  {
+    "id": "p180-b5",
+    "page": 180,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "180",
+    "target": ""
+  },
+  {
+    "id": "p181-b0",
+    "page": 181,
+    "bbox": [
+      8.24,
+      16.18,
+      186.78,
+      81.85
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "data augmentation, 123 DDP, see Distributed Data Parallelism deep learning, 8, 11 Deep Q-Network, 138 denoising autoencoder, see autoencoder,",
+    "target": ""
+  },
+  {
+    "id": "p181-b1",
+    "page": 181,
+    "bbox": [
+      8.24,
+      83.93,
+      149.72,
+      230.33
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "denoising density modeling, 18 depth, 41 diffusion model, 145 dilation, 69, 76 discriminator, 163 Distributed Data Parallelism, 57 downscaling residual block, 109 downstream task, 50 DQN, see Deep Q-Network dropout, 79, 94",
+    "target": ""
+  },
+  {
+    "id": "p181-b2",
+    "page": 181,
+    "bbox": [
+      8.24,
+      242.93,
+      178.85,
+      280.94
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "embedding layer, see layer, embedding epoch, 48 equivariance, 69, 97",
+    "target": ""
+  },
+  {
+    "id": "p181-b3",
+    "page": 181,
+    "bbox": [
+      8.24,
+      293.54,
+      133.97,
+      399.29
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "feed-forward block, 111, 112 few-shot prediction, 142 filter, 68 fine-tune, 127 fine-tuning, 51, 144 flops, 22 forward pass, 41 foundation model, 143",
+    "target": ""
+  },
+  {
+    "id": "p181-b4",
+    "page": 181,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "181",
+    "target": ""
+  },
+  {
+    "id": "p182-b0",
+    "page": 182,
+    "bbox": [
+      8.24,
+      16.18,
+      189.99,
+      67.74
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "FP32, 22 framework, 23 FSDP, see Fully Sharded Data Parallelism Fully Sharded Data Parallelism, 57",
+    "target": ""
+  },
+  {
+    "id": "p182-b1",
+    "page": 182,
+    "bbox": [
+      8.24,
+      79.41,
+      211.2,
+      130.97
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "GAN, see Generative Adversarial Networks GELU, 75 Generative Adversarial Networks, 163 Generative Pre-trained Transformer, 115, 134,",
+    "target": ""
+  },
+  {
+    "id": "p182-b2",
+    "page": 182,
+    "bbox": [
+      8.24,
+      133.61,
+      208.74,
+      280.01
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "142, 165 generator, 163 GNN, see Graph Neural Network GPT, see Generative Pre-trained Transformer GPU, see Graphics Processing Unit, 57 gradient descent, 35, 37, 40, 45 gradient norm clipping, 44 gradient step, 35 Graph Neural Network, 164 Graphics Processing Unit, 8, 20 ground truth, 18",
+    "target": ""
+  },
+  {
+    "id": "p182-b3",
+    "page": 182,
+    "bbox": [
+      8.24,
+      291.68,
+      179.05,
+      343.24
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "hidden layer, see layer, hidden hidden state, 161 hyper parameter, see parameter, hyper hyperbolic tangent, 74",
+    "target": ""
+  },
+  {
+    "id": "p182-b4",
+    "page": 182,
+    "bbox": [
+      8.24,
+      354.91,
+      146.37,
+      406.47
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "image processing, 104 image synthesis, 90, 145 inductive bias, 17, 49, 68, 69, 99 invariance, 76, 97, 99, 165",
+    "target": ""
+  },
+  {
+    "id": "p182-b5",
+    "page": 182,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "182",
+    "target": ""
+  },
+  {
+    "id": "p183-b0",
+    "page": 183,
+    "bbox": [
+      8.24,
+      16.18,
+      86.3,
+      40.64
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "kernel size, 68, 76 key, 91",
+    "target": ""
+  },
+  {
+    "id": "p183-b1",
+    "page": 183,
+    "bbox": [
+      8.24,
+      53.24,
+      216.91,
+      77.7
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Large Language Model, 51, 56, 91, 142, 149, 165 layer, 41, 58, 61",
+    "target": ""
+  },
+  {
+    "id": "p183-b2",
+    "page": 183,
+    "bbox": [
+      28.16,
+      80.34,
+      213.96,
+      104.8
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "attention, 90 convolutional, 68, 76, 90, 99, 104, 107, 124,",
+    "target": ""
+  },
+  {
+    "id": "p183-b3",
+    "page": 183,
+    "bbox": [
+      8.24,
+      107.44,
+      183.49,
+      375.78
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "129, 132 embedding, 98, 114 fully connected, 63, 90, 99, 102, 104 hidden, 102 linear, 63 Multi-Head Attention, 96, 99, 114 normalizing, 82 reversible, 43 layer normalization, 85, 111, 114 Leaky ReLU, 74 learning rate, 35, 50 learning rate schedule, 50 LeNet, 104, 105 linear layer, see layer, linear LLM, see Large Language Model local minimum, 35 logit, 26, 31 LoRA, see Low-Rank Adaptation loss, 12 Low-Rank Adaptation, 156, 158",
+    "target": ""
+  },
+  {
+    "id": "p183-b4",
+    "page": 183,
+    "bbox": [
+      8.24,
+      388.38,
+      131.71,
+      399.29
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "machine learning, 11, 17, 18",
+    "target": ""
+  },
+  {
+    "id": "p183-b5",
+    "page": 183,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "183",
+    "target": ""
+  },
+  {
+    "id": "p184-b0",
+    "page": 184,
+    "bbox": [
+      8.24,
+      16.18,
+      180.15,
+      149.03
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Markovian Decision Process, 137 Markovian property, 137 max pooling, 76, 104 MDP, see Markovian, Decision Process mean squared error, 14, 26 memory requirement, 43 memory speed, 21 metric learning, 27 MLP, see multi-layer perceptron, 157 model, 12",
+    "target": ""
+  },
+  {
+    "id": "p184-b1",
+    "page": 184,
+    "bbox": [
+      8.24,
+      151.67,
+      186.46,
+      230.33
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "autoregressive, 30, 31, 142 causal, 33, 94, 114, 115 parametric, 12 pre-trained, 51, 127, 131 model merging, 159 multi-layer perceptron, 45, 102–104, 111",
+    "target": ""
+  },
+  {
+    "id": "p184-b2",
+    "page": 184,
+    "bbox": [
+      8.24,
+      242.0,
+      187.97,
+      294.12
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Natural Language Processing, 90 NLP, see Natural Language Processing non-linearity, 73 normalizing layer, see layer, normalizing",
+    "target": ""
+  },
+  {
+    "id": "p184-b3",
+    "page": 184,
+    "bbox": [
+      8.24,
+      305.23,
+      99.5,
+      329.69
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "object detection, 124 overfitting, 17, 48",
+    "target": ""
+  },
+  {
+    "id": "p184-b4",
+    "page": 184,
+    "bbox": [
+      8.24,
+      341.36,
+      74.8,
+      365.82
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "padding, 69, 76 parameter, 12",
+    "target": ""
+  },
+  {
+    "id": "p184-b5",
+    "page": 184,
+    "bbox": [
+      8.24,
+      368.46,
+      188.45,
+      406.47
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "hyper, 13, 35, 48, 68, 69, 76, 96, 98 parametric model, see model, parametric peak performance, 22",
+    "target": ""
+  },
+  {
+    "id": "p184-b6",
+    "page": 184,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "184",
+    "target": ""
+  },
+  {
+    "id": "p185-b0",
+    "page": 185,
+    "bbox": [
+      8.24,
+      16.18,
+      218.45,
+      67.74
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Perplexity, 154 perplexity, 31 pipeline parallelism, see parallelism, pipeline, 58 policy, 137",
+    "target": ""
+  },
+  {
+    "id": "p185-b1",
+    "page": 185,
+    "bbox": [
+      8.24,
+      70.38,
+      191.88,
+      162.58
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "optimal, 137 pooling, 76 positional encoding, 99, 114 Post-Training Quantization, 153 posterior probability, 26 pre-trained model, see model, pre-trained prompt, 142, 143",
+    "target": ""
+  },
+  {
+    "id": "p185-b2",
+    "page": 185,
+    "bbox": [
+      28.16,
+      165.22,
+      101.83,
+      176.13
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "engineering, 150",
+    "target": ""
+  },
+  {
+    "id": "p185-b3",
+    "page": 185,
+    "bbox": [
+      8.24,
+      188.73,
+      160.16,
+      226.74
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "quantization, 153 Quantization-Aware Training, 155 query, 91",
+    "target": ""
+  },
+  {
+    "id": "p185-b4",
+    "page": 185,
+    "bbox": [
+      8.24,
+      239.34,
+      219.66,
+      345.1
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "RAG, see Retrieval-Augmented Generation random initialization, 64 receptive field, 70, 71, 127 rectified linear unit, 73, 161 recurrent neural network, 161 regression, 18 Reinforcement Learning, 137, 144 Reinforcement Learning from Human Feedback,",
+    "target": ""
+  },
+  {
+    "id": "p185-b5",
+    "page": 185,
+    "bbox": [
+      8.24,
+      347.74,
+      138.83,
+      385.74
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "144 ReLU, see rectified linear unit residual",
+    "target": ""
+  },
+  {
+    "id": "p185-b6",
+    "page": 185,
+    "bbox": [
+      28.16,
+      388.38,
+      72.6,
+      399.29
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "block, 107",
+    "target": ""
+  },
+  {
+    "id": "p185-b7",
+    "page": 185,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "185",
+    "target": ""
+  },
+  {
+    "id": "p186-b0",
+    "page": 186,
+    "bbox": [
+      8.24,
+      16.18,
+      218.41,
+      122.47
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "connection, 87, 106 network, 47, 87, 106 ResNet-50, 106 Retrieval-Augmented Generation, 152 return, 137 reversible layer, see layer, reversible RL, see Reinforcement Learning RLHF, see Reinforcement Learning from Human",
+    "target": ""
+  },
+  {
+    "id": "p186-b1",
+    "page": 186,
+    "bbox": [
+      8.24,
+      124.57,
+      163.73,
+      149.59
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Feedback RNN, see recurrent neural network",
+    "target": ""
+  },
+  {
+    "id": "p186-b2",
+    "page": 186,
+    "bbox": [
+      8.24,
+      161.63,
+      174.41,
+      362.23
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "scaling laws, 52 self-attention block, 97, 112, 114 self-supervised learning, 165 semantic segmentation, 89, 129 SGD, see stochastic gradient descent shard, 57 Single Shot Detector, 124 skip connection, 87, 130, 161 softargmax, 26, 92 softmax, 26 speech recognition, 132 SSD, see Single Shot Detector stochastic gradient descent, 38, 45, 52 stride, 69, 76 supervised learning, 19",
+    "target": ""
+  },
+  {
+    "id": "p186-b3",
+    "page": 186,
+    "bbox": [
+      7.91,
+      374.83,
+      135.86,
+      399.29
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Tanh, see hyperbolic tangent Task Arithmetic, 159",
+    "target": ""
+  },
+  {
+    "id": "p186-b4",
+    "page": 186,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "186",
+    "target": ""
+  },
+  {
+    "id": "p187-b0",
+    "page": 187,
+    "bbox": [
+      7.91,
+      16.18,
+      206.32,
+      216.78
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "tensor, 23 tensor cores, 21 tensor parallelism, see parallelism, tensor, 58 Tensor Processing Unit, 21 test set, 48 text synthesis, 142 token, 30 tokenizer, 34, 132 TPU, see Tensor Processing Unit trainable parameter, 12, 23, 52 training, 12 training set, 12, 25, 48 Transformer, 47, 87, 91, 99, 111, 113, 132 transformer, 157 transposed convolution, 71, 129",
+    "target": ""
+  },
+  {
+    "id": "p187-b1",
+    "page": 187,
+    "bbox": [
+      8.24,
+      229.38,
+      177.74,
+      267.39
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "underfitting, 16 universal approximation theorem, 102 unsupervised learning, 19",
+    "target": ""
+  },
+  {
+    "id": "p187-b2",
+    "page": 187,
+    "bbox": [
+      7.88,
+      279.99,
+      156.72,
+      345.1
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "VAE, see variational, autoencoder validation set, 48 value, 91 vanishing gradient, 44, 60 variational",
+    "target": ""
+  },
+  {
+    "id": "p187-b3",
+    "page": 187,
+    "bbox": [
+      7.88,
+      347.74,
+      135.34,
+      399.86
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "autoencoder, 163 bound, 147 Vision Transformer, 116, 134 ViT, see Vision Transformer",
+    "target": ""
+  },
+  {
+    "id": "p187-b4",
+    "page": 187,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "187",
+    "target": ""
+  },
+  {
+    "id": "p188-b0",
+    "page": 188,
+    "bbox": [
+      7.97,
+      16.18,
+      72.04,
+      27.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "vocabulary, 30",
+    "target": ""
+  },
+  {
+    "id": "p188-b1",
+    "page": 188,
+    "bbox": [
+      7.84,
+      39.69,
+      53.77,
+      50.6
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "weight, 13",
+    "target": ""
+  },
+  {
+    "id": "p188-b2",
+    "page": 188,
+    "bbox": [
+      28.16,
+      53.24,
+      72.85,
+      77.7
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "decay, 28 matrix, 63",
+    "target": ""
+  },
+  {
+    "id": "p188-b3",
+    "page": 188,
+    "bbox": [
+      8.24,
+      90.3,
+      118.58,
+      101.21
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "zero-shot prediction, 135",
+    "target": ""
+  },
+  {
+    "id": "p188-b4",
+    "page": 188,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "188",
+    "target": ""
+  },
+  {
+    "id": "p189-b0",
+    "page": 189,
+    "bbox": [
+      7.91,
+      195.1,
+      220.3,
+      219.56
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "This book is licensed under the Creative Commons BY-NC-SA 4.0 International License.",
+    "target": ""
+  },
+  {
+    "id": "p189-b1",
+    "page": 189,
+    "bbox": [
+      71.32,
+      234.3,
+      155.01,
+      245.21
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "V1.3–May 12, 2026",
+    "target": ""
+  },
+  {
+    "id": "p189-b2",
+    "page": 189,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "189",
+    "target": ""
+  }
+]
