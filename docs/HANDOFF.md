@@ -10,12 +10,13 @@
 - **M2 (완료)**: 4장(`translations/ch04.json`, pp. 59–100), 5장(`translations/ch05.json`, pp. 101–118) 완료
 - **M3 (완료)**: 6장(`translations/ch06.json`, pp. 119–140), 7장(`translations/ch07.json`, pp. 141–148), 8장(`translations/ch08.json`, pp. 149–160) 완료
 - **M4 (완료)**: `missing_bits`(`translations/missing_bits.json`, pp. 161–166), `front`(`translations/front.json`, pp. 1–10), `back`(`translations/back.json`, pp. 167–189) 완료 — **전 권 189쪽 번역 완료**
+- **M5 (완료)**: CI/Release 워크플로(`.github/workflows/build.yml`), `README.md` 작성 완료
 - **최신 빌드/QA 결과**:
   - `Built dist/lbdl-ko.pdf (189 pages): replaced=607, overflows=0, low_scale(<0.62)=0, unmapped_links=0`
   - `QA summary: pages=189, replaced=607, overflows=0, low_scale(<0.62)=0, unmapped_links=0, links=1002/1002` (`[PASS]`)
 
 ## 2. 다음 작업 순서
-1. **M5 — CI/Release (`.github/workflows/build.yml`, `README.md`)**
+- 모든 마일스톤(M0–M5) 완료. 필요 시 GitHub 태그(`git tag v1.3-ko.1 && git push --tags`)로 첫 릴리스 배포 가능.
 
 ## 3. 핵심 작업 규칙 및 합의 사항
 - 상세 규칙은 `AGENTS.md` 준수.

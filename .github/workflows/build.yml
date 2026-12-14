@@ -1,15 +1,64 @@
-name: build-ko-pdf
+name: Build & QA Korean PDF
 
 on:
-  workflow_dispatch:
   push:
-    branches: ["main"]
-    paths:
-      - ".github/workflows/build.yml"
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  smoke-test:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: Check workflow execution
-        run: echo "workflow ready"
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Install Python dependencies
+        run: uv sync --frozen
+
+      - name: Fetch original PDF and static Korean fonts
+        run: uv run python src/fetch_assets.py
+
+      - name: Build Korean PDF (189 pages)
+        run: |
+          uv run python src/build_pdf.py \
+            --pdf vendor/lbdl.pdf \
+            --in translations/*.json \
+            --font vendor/NotoSansKR-Regular.ttf \
+            --font-bold vendor/NotoSansKR-Bold.ttf \
+            --report dist/build_report.json \
+            --out dist/lbdl-ko.pdf
+
+      - name: Run automated QA checks
+        run: |
+          uv run python src/qa_check.py \
+            --orig vendor/lbdl.pdf \
+            --built dist/lbdl-ko.pdf \
+            --report dist/build_report.json \
+            --trans translations/*.json
+
+      - name: Upload built PDF and QA report
+        uses: actions/upload-artifact@v4
+        with:
+          name: lbdl-ko-pdf
+          path: |
+            dist/lbdl-ko.pdf
+            dist/build_report.json
+
+      - name: Publish GitHub Release on tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/lbdl-ko.pdf
+            dist/build_report.json
+          generate_release_notes: true
