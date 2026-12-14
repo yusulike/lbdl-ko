@@ -17,7 +17,8 @@
 - **인라인 수식 본문 한글화 (2단계)**: 본문 문단 안에 짧은 변수(`x_n`, `w*`, `L(w)`, `ℝ^K` 등)만 섞인 경우 `insert_htmlbox`의 `<i>`, `<sub>`, `<sup>` 태그로 자연스럽게 한글화한다.
 - **핵심 용어 밑줄 & 참조 링크**:
   - 원문 강조 밑줄은 `redact_rect` 하단 `+2.5pt` 확장 및 `graphics=PDF_REDACT_LINE_ART_REMOVE_IF_COVERED`로 제거하고, 한글 핵심 용어에 `<u>...</u>` 태그로 밑줄을 재현한다.
-  - 인용(`[Author et al., YYYY]` 내부 저자+연도)과 본문 내 참조(`§ X.Y`, `그림 X.Y`, `표 X.Y`, `식 X.Y` — 캡션 머리 `표 3.1:` 제외)는 파란색(`#1a45b0`)으로 표시하고, redaction으로 제거된 링크 annotation은 새 한글 위치로 자동 재매핑한다.
+  - 인용(`[Author et al., YYYY]` 내부 저자+연도)과 본문 내 참조(`§ X.Y`, `그림 X.Y`, `표 X.Y`, `식 X.Y` — 캡션 머리 `표 3.1:` 제외)는 파란색(`#1a45b0`)으로 표시한다.
+  - 번역 블록과 겹치는 모든 PDF 내부 링크는 원본 이동 목적지(`page`, `to`)를 그대로 보존한 채, 구두점 제거 및 앞쪽 문맥(`Figure`/`Table`/`Equation`/`Chapter`/`§`) 기반 검색으로 클릭 영역(`from`)을 새 한국어 위치에 재매핑한다.
 - **도식(TikZ) 내부 텍스트**: 긴 설명 구문은 번역하되, 짧은 약어·변수(`X`, `Y`, `Q`, `K`, `V`, `Linear`, `p=2` 등)는 `allow_replace: false`로 보호한다.
 - **폰트 및 Redaction 보호**: PyMuPDF 글자 깨짐 방지를 위해 반드시 **정적 TrueType(`.ttf`)** 폰트(`vendor/NotoSansKR-Regular.ttf`, `vendor/NotoSansKR-Bold.ttf`)를 사용한다(CID-keyed `.otf` 금지). `add_redact_annot`는 `fill=False`, `apply_redactions`는 `images=PDF_REDACT_IMAGE_NONE`을 유지한다.
 
@@ -41,4 +42,5 @@
     --render-dir dist/qa
   ```
 - **시각 비교 QA 필수**: 텍스트 기반 QA(`[PASS]`) 통과만으로 완료를 선언하지 않는다. 반드시 최신 빌드 기준으로 생성된 `dist/qa/compare_pXXX.png`(원본 왼쪽 vs 번역본 오른쪽)를 직접 열어 글자 깨짐, 잔여 밑줄, 인용/참조 파란색 표시, 레이아웃 이상 여부를 확인한다.
+- **링크 무결성 검증 필수**: `dist/build_report.json`의 `unmapped_link_count == 0`과 전체 링크 수 일치(`links=1002/1002`)를 반드시 확인한다(번역 중 참조 번호가 누락되면 `unmapped_links`로 검출됨).
 - 축소 배율이 `0.62` 미만인 블록이 장당 다수 발생하면 임의로 더 줄이지 말고 해당 페이지 목록을 보고한다.

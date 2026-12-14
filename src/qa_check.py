@@ -54,6 +54,12 @@ def main() -> int:
             f"({[o['id'] for o in report.get('overflows', [])]})"
         )
 
+    if report.get("unmapped_link_count", 0) > 0:
+        errors.append(
+            f"Unmapped links detected: {report['unmapped_link_count']} "
+            f"({report.get('unmapped_links', [])[:10]})"
+        )
+
     # 3. Missing target check in translation JSONs
     missing_targets: list[str] = []
     for tpath in args.trans:
@@ -112,6 +118,7 @@ def main() -> int:
     print(
         f"QA summary: pages={report.get('pages')}, replaced={report.get('replaced_count')}, "
         f"overflows={report.get('overflow_count')}, low_scale(<0.62)={report.get('low_scale_count')}, "
+        f"unmapped_links={report.get('unmapped_link_count', 0)}, "
         f"links={built_links}/{orig_links}, rendered_pngs={len(rendered)}"
     )
     if report.get("low_scale"):

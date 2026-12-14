@@ -16,6 +16,36 @@ import pymupdf
 ALLOWED_TAGS_RE = re.compile(r"<(/?)(u|b|i|sub|sup)>", re.IGNORECASE)
 CITATION_RE = re.compile(r"\[([^\]]+)\]")
 REF_RE = re.compile(r"(§\s*\d+(?:\.\d+)?|(?:그림|표|식)\s*\d+\.\d+)(?!\s*:)")
+NUM_REF_RE = re.compile(r"^\d+(?:\.\d+)?$")
+
+
+def build_link_search_queries(lk_text: str, prefix_text: str) -> list[str]:
+    """Build prioritized Korean/citation search strings for remapping a redacted PDF link."""
+    raw = " ".join(lk_text.split())
+    clean = raw.strip(" .,;:()[]")
+    if not clean:
+        return []
+    queries: list[str] = []
+    if NUM_REF_RE.match(clean):
+        pref = prefix_text.lower()
+        if "figure" in pref or "fig." in pref:
+            queries.extend([f"그림 {clean}", clean])
+        elif "table" in pref:
+            queries.extend([f"표 {clean}", clean])
+        elif "equation" in pref or "eq." in pref:
+            queries.extend([f"식 {clean}", clean])
+        elif "chapter" in pref:
+            queries.extend([f"{clean}장", f"제{clean}장", f"§ {clean}", clean])
+        elif "§" in prefix_text:
+            queries.extend([f"§ {clean}", clean])
+        else:
+            queries.extend([f"그림 {clean}", f"표 {clean}", f"식 {clean}", f"§ {clean}", f"{clean}장", clean])
+    else:
+        queries.append(clean)
+        if raw != clean:
+            queries.append(raw)
+    # Deduplicate preserving order
+    return list(dict.fromkeys(queries))
 
 
 def style_references(escaped_text: str) -> str:
@@ -68,6 +98,7 @@ def main() -> int:
     doc = pymupdf.open(args.pdf)
     overflows: list[dict[str, Any]] = []
     low_scale: list[dict[str, Any]] = []
+    unmapped_links: list[dict[str, Any]] = []
     replaced = 0
 
     base_font_css = f"""
@@ -91,10 +122,19 @@ def main() -> int:
 
     for page_num, items in sorted(by_page.items()):
         page = doc[page_num - 1]
+        item_rects = [pymupdf.Rect(rec["bbox"]) for rec in items]
         saved_links = []
         for lk in page.get_links():
-            lk_text = page.get_text("text", clip=lk["from"]).strip()
-            saved_links.append((lk, lk_text))
+            lk_rect = pymupdf.Rect(lk["from"])
+            lk_text = page.get_text("text", clip=lk_rect).strip()
+            prefix_rect = pymupdf.Rect(
+                max(0.0, lk_rect.x0 - 48.0),
+                lk_rect.y0 - 1.0,
+                lk_rect.x0 + 2.0,
+                lk_rect.y1 + 1.0,
+            )
+            prefix_text = page.get_text("text", clip=prefix_rect).strip()
+            saved_links.append((lk, lk_text, prefix_text))
 
         # Pass 1: redact target bboxes with transparent fill; remove underlines covered by text bbox
         for rec in items:
@@ -107,11 +147,17 @@ def main() -> int:
             graphics=pymupdf.PDF_REDACT_LINE_ART_REMOVE_IF_COVERED,
         )
 
+        # Also remove any surviving links that overlap a replaced block so they get remapped
+        for lk in list(page.get_links()):
+            lk_rect = pymupdf.Rect(lk["from"])
+            if any(lk_rect.intersects(r) for r in item_rects):
+                page.delete_link(lk)
+
         remaining_links = page.get_links()
         remaining_rects = {tuple(round(v, 1) for v in lk["from"]) for lk in remaining_links}
         removed_links = [
-            (lk, lk_text)
-            for lk, lk_text in saved_links
+            (lk, lk_text, prefix_text)
+            for lk, lk_text, prefix_text in saved_links
             if tuple(round(v, 1) for v in lk["from"]) not in remaining_rects
         ]
 
@@ -171,12 +217,11 @@ def main() -> int:
 
         # Pass 3: restore & remap removed links to their new Korean text positions
         used_rects: list[pymupdf.Rect] = []
-        for lk, lk_text in removed_links:
+        for lk, lk_text, prefix_text in removed_links:
             new_rect = None
-            if lk_text:
-                candidates = page.search_for(lk_text)
-                # Prefer an unused candidate closest vertically to the original link
-                orig_y = lk["from"].y0
+            orig_y = lk["from"].y0
+            for query in build_link_search_queries(lk_text, prefix_text):
+                candidates = page.search_for(query)
                 candidates = [
                     c for c in candidates
                     if not any(abs(c.x0 - u.x0) < 2 and abs(c.y0 - u.y0) < 2 for u in used_rects)
@@ -184,9 +229,19 @@ def main() -> int:
                 if candidates:
                     new_rect = min(candidates, key=lambda c: abs(c.y0 - orig_y))
                     used_rects.append(new_rect)
+                    break
             if new_rect is not None:
                 lk = dict(lk)
                 lk["from"] = new_rect
+            else:
+                unmapped_links.append(
+                    {
+                        "page": page_num,
+                        "orig_text": lk_text,
+                        "prefix": prefix_text,
+                        "dest_page": lk.get("page"),
+                    }
+                )
             page.insert_link(lk)
 
     if font_regular_path.suffix.lower() == ".ttf" and font_bold_path.suffix.lower() == ".ttf":
@@ -206,6 +261,8 @@ def main() -> int:
         "overflows": overflows,
         "low_scale_count": len(low_scale),
         "low_scale": low_scale,
+        "unmapped_link_count": len(unmapped_links),
+        "unmapped_links": unmapped_links,
     }
     report_path = Path(args.report)
     report_path.parent.mkdir(parents=True, exist_ok=True)
@@ -213,7 +270,8 @@ def main() -> int:
 
     print(
         f"Built {out_path} ({page_count} pages): replaced={replaced}, "
-        f"overflows={len(overflows)}, low_scale(<0.62)={len(low_scale)}"
+        f"overflows={len(overflows)}, low_scale(<0.62)={len(low_scale)}, "
+        f"unmapped_links={len(unmapped_links)}"
     )
     return 0
 
