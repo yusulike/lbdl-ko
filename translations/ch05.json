@@ -1,0 +1,4290 @@
+[
+  {
+    "id": "p101-b0",
+    "page": 101,
+    "bbox": [
+      8.24,
+      54.3,
+      136.59,
+      103.32
+    ],
+    "font_size": 20.15,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Chapter 5 Architectures",
+    "target": "5장 아키텍처"
+  },
+  {
+    "id": "p101-b1",
+    "page": 101,
+    "bbox": [
+      7.97,
+      151.9,
+      220.29,
+      230.55
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Over the years, the field of deep learning has developed, for each application domain, multiple architectures that exhibit good trade-offs with respect to criteria such as ease of training, accuracy of prediction, memory footprint, computational cost, and scalability.",
+    "target": "수년에 걸쳐 딥러닝 분야는 각 응용 영역마다 훈련의 용이성, 예측 정확도, 메모리 점유량, 계산 비용, 확장성 등의 기준에서 좋은 균형을 보이는 다양한 아키텍처를 발전시켜 왔다."
+  },
+  {
+    "id": "p101-b2",
+    "page": 101,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "101",
+    "target": ""
+  },
+  {
+    "id": "p102-b0",
+    "page": 102,
+    "bbox": [
+      8.24,
+      14.2,
+      176.35,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "5.1 Multi-Layer Perceptrons",
+    "target": "5.1 다층 퍼셉트론"
+  },
+  {
+    "id": "p102-b1",
+    "page": 102,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      132.09
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The simplest deep architecture is the Multi Layer Per Per cep tron (MLP ), which takes the form of a succession of fully con nected lay ers separated by ac acac tititititititititititiva tion func tions . See an example in Figure 5.1. For historical reasons, in such a model, the number of hid den lay ers refers to the number of linear layers, excluding the last one.",
+    "target": "가장 단순한 심층 아키텍처는 <u>다층 퍼셉트론(MLP)</u>으로, <u>활성화 함수</u>로 구분된 <u>완전 연결 층</u>의 연속으로 구성된다. 그림 5.1의 예를 보라. 역사적인 이유로 이러한 모델에서 <u>은닉 층(hidden layer)</u>의 수는 마지막 층을 제외한 선형 층의 수를 가리킨다."
+  },
+  {
+    "id": "p102-b2",
+    "page": 102,
+    "bbox": [
+      7.86,
+      144.13,
+      220.29,
+      182.34
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "A key theoretical result is the uni uni ver sal ap ap prox ima ma tion the the orem rem [Cybenko, 1989] which states that, if the activation function σ is continuous",
+    "target": "핵심 이론적 결과인 <u>보편 근사 정리(universal approximation theorem)</u> [Cybenko, 1989]에 따르면, 활성화 함수 <i>σ</i>가 연속이고"
+  },
+  {
+    "id": "p102-b3",
+    "page": 102,
+    "bbox": [
+      109.19,
+      316.57,
+      116.8,
+      325.53
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p102-b4",
+    "page": 102,
+    "bbox": [
+      93.38,
+      294.65,
+      133.32,
+      303.62
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p102-b5",
+    "page": 102,
+    "bbox": [
+      105.65,
+      280.31,
+      121.04,
+      289.27
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p102-b6",
+    "page": 102,
+    "bbox": [
+      93.38,
+      259.98,
+      133.32,
+      268.95
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p102-b7",
+    "page": 102,
+    "bbox": [
+      105.65,
+      245.64,
+      121.04,
+      254.6
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p102-b8",
+    "page": 102,
+    "bbox": [
+      93.38,
+      225.31,
+      133.32,
+      234.28
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p102-b9",
+    "page": 102,
+    "bbox": [
+      109.65,
+      202.45,
+      115.0,
+      211.41
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p102-b10",
+    "page": 102,
+    "bbox": [
+      184.09,
+      312.55,
+      192.04,
+      319.53
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "50",
+    "target": ""
+  },
+  {
+    "id": "p102-b11",
+    "page": 102,
+    "bbox": [
+      184.09,
+      290.24,
+      192.04,
+      297.21
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "25",
+    "target": ""
+  },
+  {
+    "id": "p102-b12",
+    "page": 102,
+    "bbox": [
+      184.09,
+      255.57,
+      192.04,
+      262.54
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "10",
+    "target": ""
+  },
+  {
+    "id": "p102-b13",
+    "page": 102,
+    "bbox": [
+      186.08,
+      220.9,
+      190.05,
+      227.87
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "2",
+    "target": ""
+  },
+  {
+    "id": "p102-b14",
+    "page": 102,
+    "bbox": [
+      31.92,
+      261.99,
+      60.27,
+      271.95
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Hidden",
+    "target": ""
+  },
+  {
+    "id": "p102-b15",
+    "page": 102,
+    "bbox": [
+      34.35,
+      272.95,
+      57.84,
+      282.91
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "layers",
+    "target": ""
+  },
+  {
+    "id": "p102-b16",
+    "page": 102,
+    "bbox": [
+      8.24,
+      332.74,
+      218.45,
+      391.04
+    ],
+    "font_size": 9.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 5.1: This multi-layer perceptron takes as input a one-dimensional tensor of size 50, is composed of three fully connected layers with outputs of dimensions respectively 25, 10, and 2, the two first followed by ReLU layers.",
+    "target": "그림 5.1: 이 다층 퍼셉트론은 크기가 50인 1차원 텐서를 입력으로 받아, 출력 차원이 각각 25, 10, 2인 세 개의 완전 연결 층으로 구성되며 앞의 두 층 뒤에는 ReLU 층이 따른다."
+  },
+  {
+    "id": "p102-b17",
+    "page": 102,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "102",
+    "target": ""
+  },
+  {
+    "id": "p103-b0",
+    "page": 103,
+    "bbox": [
+      8.24,
+      16.18,
+      218.74,
+      149.03
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "and not polynomial, any continuous function f can be approximated arbitrarily well uniformly on a compact domain, which is bounded and contains its boundary, by a model of the form l2 ◦σ◦l1 where l1 and l2 are affine. Such a model is a MLP with a single hidden layer, and this result implies that it can approximate anything of practical value. However, this approximation holds if the dimension of the first linear layer’s output can be arbitrarily large.",
+    "target": "다항식이 아니라면, 유계이며 경계를 포함하는 콤팩트 정의역(compact domain) 위의 임의의 연속 함수 <i>f</i>는 <i>l</i><sub>1</sub>과 <i>l</i><sub>2</sub>가 아핀 변환인 <i>l</i><sub>2</sub> ◦ <i>σ</i> ◦ <i>l</i><sub>1</sub> 형태의 모델로 원하는 만큼 정밀하게 균등 근사할 수 있다. 이러한 모델은 은닉 층이 하나인 MLP이며, 이 결과는 실용적 가치가 있는 거의 모든 함수를 근사할 수 있음을 시사한다. 다만 이 근사가 성립하려면 첫 번째 선형 층의 출력 차원이 임의로 커질 수 있어야 한다."
+  },
+  {
+    "id": "p103-b1",
+    "page": 103,
+    "bbox": [
+      8.24,
+      161.06,
+      220.29,
+      199.07
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "In spite of their simplicity, MLPs remain an important tool when the dimension of the signal to be processed is not too large.",
+    "target": "단순함에도 불구하고 MLP는 처리할 신호의 차원이 너무 크지 않을 때 여전히 중요한 도구다."
+  },
+  {
+    "id": "p103-b2",
+    "page": 103,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "103",
+    "target": ""
+  },
+  {
+    "id": "p104-b0",
+    "page": 104,
+    "bbox": [
+      8.24,
+      14.2,
+      173.59,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "5.2 Convolutional networks",
+    "target": "5.2 합성곱 신경망"
+  },
+  {
+    "id": "p104-b1",
+    "page": 104,
+    "bbox": [
+      7.91,
+      39.89,
+      220.29,
+      118.55
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The standard architecture for pro cess ing im ages is a con vo lulu lutional net work , or con vnet , that combines multiple con con vo lulu lutional lay lay ers , either to reduce the signal size before it can be processed by fully fully con con nected lay lay ers , or to output a 2D signal also of large size.",
+    "target": "영상 처리를 위한 표준 아키텍처는 <u>합성곱 신경망(convolutional network)</u>, 줄여서 <u>컨브넷(convnet)</u>으로, 여러 <u>합성곱 층</u>을 결합해 완전 연결 층으로 처리하기 전에 신호 크기를 줄이거나, 마찬가지로 크기가 큰 2D 신호를 출력한다."
+  },
+  {
+    "id": "p104-b2",
+    "page": 104,
+    "bbox": [
+      8.24,
+      135.43,
+      56.81,
+      147.39
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "LeNet-like",
+    "target": ""
+  },
+  {
+    "id": "p104-b3",
+    "page": 104,
+    "bbox": [
+      7.69,
+      157.99,
+      220.29,
+      250.19
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The original LeNet model for image clas sisisisisisisisisisisifififififififififififica caca tion [LeCun et al., 1998] combines a series of 2D con vo lulu lutional lay ers and max pool ing layers that play the role of feature extractor, with a series of fully fully con con nected lay lay ers which act as a MLP and perform the classification per se (see Figure 5.2).",
+    "target": "영상 <u>분류</u>를 위한 최초의 LeNet 모델 [LeCun et al., 1998]은 특징 추출기 역할을 하는 일련의 2D <u>합성곱 층</u> 및 <u>최대 풀링</u> 층과, MLP처럼 동작해 실제 분류를 수행하는 일련의 <u>완전 연결 층</u>을 결합한다(그림 5.2 참조)."
+  },
+  {
+    "id": "p104-b4",
+    "page": 104,
+    "bbox": [
+      7.91,
+      262.22,
+      219.65,
+      327.33
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "This architecture was the blueprint for many models that share its structure and are simply larger, such as AlexNet [Krizhevsky et al., 2012] or the VGG family [Simonyan and Zisserman, 2014].",
+    "target": "이 아키텍처는 구조는 같고 크기만 더 키운 AlexNet [Krizhevsky et al., 2012]이나 VGG 계열 [Simonyan and Zisserman, 2014] 등 수많은 모델의 청사진이 되었다."
+  },
+  {
+    "id": "p104-b5",
+    "page": 104,
+    "bbox": [
+      8.24,
+      344.22,
+      94.16,
+      356.17
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Residual networks",
+    "target": "잔차 신경망"
+  },
+  {
+    "id": "p104-b6",
+    "page": 104,
+    "bbox": [
+      8.24,
+      366.77,
+      220.29,
+      404.78
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Standard convolutional neural networks that follow the architecture of the LeNet family are not easily extended to deep architectures and suffer",
+    "target": "LeNet 계열의 아키텍처를 따르는 표준 합성곱 신경망은 깊은 아키텍처로 쉽게 확장되지 못하며"
+  },
+  {
+    "id": "p104-b7",
+    "page": 104,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "104",
+    "target": ""
+  },
+  {
+    "id": "p105-b0",
+    "page": 105,
+    "bbox": [
+      101.1,
+      249.19,
+      108.71,
+      258.16
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p105-b1",
+    "page": 105,
+    "bbox": [
+      89.64,
+      227.28,
+      146.05,
+      239.24
+    ],
+    "font_size": 8.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "conv-2d k=5",
+    "target": ""
+  },
+  {
+    "id": "p105-b2",
+    "page": 105,
+    "bbox": [
+      87.97,
+      212.93,
+      146.05,
+      224.9
+    ],
+    "font_size": 8.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "maxpool k=3",
+    "target": ""
+  },
+  {
+    "id": "p105-b3",
+    "page": 105,
+    "bbox": [
+      97.56,
+      198.59,
+      112.95,
+      207.55
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p105-b4",
+    "page": 105,
+    "bbox": [
+      89.64,
+      178.26,
+      146.05,
+      190.23
+    ],
+    "font_size": 8.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "conv-2d k=5",
+    "target": ""
+  },
+  {
+    "id": "p105-b5",
+    "page": 105,
+    "bbox": [
+      87.97,
+      163.92,
+      146.05,
+      175.88
+    ],
+    "font_size": 8.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "maxpool k=2",
+    "target": ""
+  },
+  {
+    "id": "p105-b6",
+    "page": 105,
+    "bbox": [
+      97.56,
+      149.57,
+      112.95,
+      158.54
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p105-b7",
+    "page": 105,
+    "bbox": [
+      89.98,
+      129.25,
+      120.52,
+      138.21
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "reshape",
+    "target": ""
+  },
+  {
+    "id": "p105-b8",
+    "page": 105,
+    "bbox": [
+      85.29,
+      108.92,
+      125.23,
+      117.89
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p105-b9",
+    "page": 105,
+    "bbox": [
+      97.56,
+      94.58,
+      112.95,
+      103.54
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p105-b10",
+    "page": 105,
+    "bbox": [
+      85.29,
+      74.25,
+      125.23,
+      83.22
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p105-b11",
+    "page": 105,
+    "bbox": [
+      94.39,
+      46.88,
+      116.12,
+      58.11
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ˆP(Y )",
+    "target": ""
+  },
+  {
+    "id": "p105-b12",
+    "page": 105,
+    "bbox": [
+      171.97,
+      244.67,
+      207.91,
+      251.74
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1×28×28",
+    "target": ""
+  },
+  {
+    "id": "p105-b13",
+    "page": 105,
+    "bbox": [
+      169.98,
+      222.36,
+      209.9,
+      229.42
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "32×24×24",
+    "target": ""
+  },
+  {
+    "id": "p105-b14",
+    "page": 105,
+    "bbox": [
+      173.95,
+      208.01,
+      205.92,
+      215.07
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "32×8×8",
+    "target": ""
+  },
+  {
+    "id": "p105-b15",
+    "page": 105,
+    "bbox": [
+      173.95,
+      173.34,
+      205.92,
+      180.4
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "64×4×4",
+    "target": ""
+  },
+  {
+    "id": "p105-b16",
+    "page": 105,
+    "bbox": [
+      173.95,
+      158.99,
+      205.92,
+      166.06
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "64×2×2",
+    "target": ""
+  },
+  {
+    "id": "p105-b17",
+    "page": 105,
+    "bbox": [
+      183.98,
+      124.83,
+      195.9,
+      131.8
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "256",
+    "target": ""
+  },
+  {
+    "id": "p105-b18",
+    "page": 105,
+    "bbox": [
+      183.98,
+      104.51,
+      195.9,
+      111.48
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "200",
+    "target": ""
+  },
+  {
+    "id": "p105-b19",
+    "page": 105,
+    "bbox": [
+      185.96,
+      69.84,
+      193.91,
+      76.81
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "10",
+    "target": ""
+  },
+  {
+    "id": "p105-b20",
+    "page": 105,
+    "bbox": [
+      17.12,
+      181.22,
+      52.18,
+      202.15
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Feature extractor",
+    "target": "특징 추출기"
+  },
+  {
+    "id": "p105-b21",
+    "page": 105,
+    "bbox": [
+      15.6,
+      88.89,
+      52.18,
+      98.85
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Classifier",
+    "target": ""
+  },
+  {
+    "id": "p105-b22",
+    "page": 105,
+    "bbox": [
+      7.99,
+      265.37,
+      219.54,
+      371.49
+    ],
+    "font_size": 9.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 5.2: Example of a small LeNet -like network for classifying 28×28 grayscale images of handwritten digits [LeCun et al., 1998]. Its first half is convolutional, and alternates convolutional layers per se and max pooling layers, reducing the signal dimension from 28×28 scalars to 256. Its second half processes this 256-dimensional feature vector through a one hidden layer perceptron to compute 10 logit scores corresponding to the ten possible digits.",
+    "target": "그림 5.2: 28×28 흑백 손글씨 숫자 영상을 분류하기 위한 소형 LeNet 유사 네트워크의 예 [LeCun et al., 1998]. 전반부는 합성곱 구조로, 합성곱 층과 최대 풀링 층을 번갈아 배치해 신호 차원을 28×28 스칼라에서 256으로 줄인다. 후반부는 이 256차원 특징 벡터를 은닉 층이 하나인 퍼셉트론으로 처리해 가능한 열 개 숫자에 해당하는 10개의 로짓 점수를 계산한다."
+  },
+  {
+    "id": "p105-b23",
+    "page": 105,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "105",
+    "target": ""
+  },
+  {
+    "id": "p106-b0",
+    "page": 106,
+    "bbox": [
+      97.31,
+      206.89,
+      104.92,
+      215.86
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p106-b1",
+    "page": 106,
+    "bbox": [
+      85.85,
+      179.0,
+      142.26,
+      190.96
+    ],
+    "font_size": 8.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "conv-2d k=1",
+    "target": ""
+  },
+  {
+    "id": "p106-b2",
+    "page": 106,
+    "bbox": [
+      79.83,
+      164.65,
+      123.12,
+      173.62
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "batchnorm",
+    "target": ""
+  },
+  {
+    "id": "p106-b3",
+    "page": 106,
+    "bbox": [
+      93.78,
+      150.31,
+      109.16,
+      159.27
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p106-b4",
+    "page": 106,
+    "bbox": [
+      85.85,
+      129.98,
+      158.2,
+      141.95
+    ],
+    "font_size": 8.05,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "conv-2d k=3 p=1",
+    "target": ""
+  },
+  {
+    "id": "p106-b5",
+    "page": 106,
+    "bbox": [
+      79.83,
+      115.64,
+      123.12,
+      124.6
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "batchnorm",
+    "target": ""
+  },
+  {
+    "id": "p106-b6",
+    "page": 106,
+    "bbox": [
+      93.78,
+      101.29,
+      109.16,
+      110.26
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p106-b7",
+    "page": 106,
+    "bbox": [
+      85.85,
+      80.97,
+      142.26,
+      92.93
+    ],
+    "font_size": 8.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "conv-2d k=1",
+    "target": ""
+  },
+  {
+    "id": "p106-b8",
+    "page": 106,
+    "bbox": [
+      79.83,
+      66.62,
+      123.12,
+      75.59
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "batchnorm",
+    "target": ""
+  },
+  {
+    "id": "p106-b9",
+    "page": 106,
+    "bbox": [
+      97.88,
+      52.27,
+      105.05,
+      61.24
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "+",
+    "target": ""
+  },
+  {
+    "id": "p106-b10",
+    "page": 106,
+    "bbox": [
+      93.78,
+      37.93,
+      109.16,
+      46.89
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p106-b11",
+    "page": 106,
+    "bbox": [
+      97.77,
+      15.06,
+      103.12,
+      24.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p106-b12",
+    "page": 106,
+    "bbox": [
+      167.2,
+      194.53,
+      204.03,
+      201.6
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "C ×H ×W",
+    "target": ""
+  },
+  {
+    "id": "p106-b13",
+    "page": 106,
+    "bbox": [
+      167.65,
+      173.05,
+      172.61,
+      178.03
+    ],
+    "font_size": 4.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "C",
+    "target": ""
+  },
+  {
+    "id": "p106-b14",
+    "page": 106,
+    "bbox": [
+      168.6,
+      174.08,
+      204.77,
+      183.46
+    ],
+    "font_size": 6.58,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "2 ×H ×W",
+    "target": ""
+  },
+  {
+    "id": "p106-b15",
+    "page": 106,
+    "bbox": [
+      167.2,
+      76.18,
+      204.03,
+      83.24
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "C ×H ×W",
+    "target": ""
+  },
+  {
+    "id": "p106-b16",
+    "page": 106,
+    "bbox": [
+      167.2,
+      33.14,
+      204.03,
+      40.2
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "C ×H ×W",
+    "target": ""
+  },
+  {
+    "id": "p106-b17",
+    "page": 106,
+    "bbox": [
+      57.92,
+      223.06,
+      168.77,
+      233.54
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 5.3: A residual block.",
+    "target": "그림 5.3: 잔차 블록."
+  },
+  {
+    "id": "p106-b18",
+    "page": 106,
+    "bbox": [
+      7.69,
+      256.78,
+      220.29,
+      389.63
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "from the vanishing gradient problem. The resid resid ual net net works , or ResNets, proposed by He et al. [2015] explicitly address the issue of the vanishing gradient with resid ual con nec tions (see § 4.7), which allow hundreds of layers. They have become standard architectures for computer vision applications, and exist in multiple versions depending on the number of layers. We are going to look in detail at the architecture of the ResNet ResNet ResNet-50 50 for classification.",
+    "target": "기울기 소실 문제를 겪는다. He et al. [2015]이 제안한 <u>잔차 신경망(residual network)</u>, 즉 ResNet은 <u>잔차 연결</u>(§ 4.7 참조)로 기울기 소실 문제를 명시적으로 해결해 수백 개의 층을 쌓을 수 있게 했다. 이는 컴퓨터 비전 응용의 표준 아키텍처가 되었으며 층 수에 따라 여러 버전이 존재한다. 여기서는 분류용 <u>ResNet-50</u> 아키텍처를 자세히 살펴본다."
+  },
+  {
+    "id": "p106-b19",
+    "page": 106,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "106",
+    "target": ""
+  },
+  {
+    "id": "p107-b0",
+    "page": 107,
+    "bbox": [
+      117.39,
+      206.89,
+      125.0,
+      215.86
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p107-b1",
+    "page": 107,
+    "bbox": [
+      105.93,
+      179.0,
+      162.34,
+      190.96
+    ],
+    "font_size": 8.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "conv-2d k=1",
+    "target": ""
+  },
+  {
+    "id": "p107-b2",
+    "page": 107,
+    "bbox": [
+      99.91,
+      164.65,
+      143.2,
+      173.62
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "batchnorm",
+    "target": ""
+  },
+  {
+    "id": "p107-b3",
+    "page": 107,
+    "bbox": [
+      113.86,
+      150.31,
+      129.24,
+      159.27
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p107-b4",
+    "page": 107,
+    "bbox": [
+      105.93,
+      129.98,
+      195.17,
+      141.95
+    ],
+    "font_size": 7.85,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "conv-2d k=3 s=S p=1",
+    "target": ""
+  },
+  {
+    "id": "p107-b5",
+    "page": 107,
+    "bbox": [
+      99.91,
+      115.64,
+      143.2,
+      124.6
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "batchnorm",
+    "target": ""
+  },
+  {
+    "id": "p107-b6",
+    "page": 107,
+    "bbox": [
+      113.86,
+      101.29,
+      129.24,
+      110.26
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p107-b7",
+    "page": 107,
+    "bbox": [
+      105.93,
+      80.97,
+      162.34,
+      92.93
+    ],
+    "font_size": 8.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "conv-2d k=1",
+    "target": ""
+  },
+  {
+    "id": "p107-b8",
+    "page": 107,
+    "bbox": [
+      99.91,
+      66.62,
+      143.2,
+      75.59
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "batchnorm",
+    "target": ""
+  },
+  {
+    "id": "p107-b9",
+    "page": 107,
+    "bbox": [
+      117.96,
+      52.27,
+      125.13,
+      61.24
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "+",
+    "target": ""
+  },
+  {
+    "id": "p107-b10",
+    "page": 107,
+    "bbox": [
+      113.86,
+      37.93,
+      129.24,
+      46.89
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p107-b11",
+    "page": 107,
+    "bbox": [
+      117.85,
+      15.06,
+      123.2,
+      24.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p107-b12",
+    "page": 107,
+    "bbox": [
+      16.87,
+      80.97,
+      89.79,
+      92.93
+    ],
+    "font_size": 8.05,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "conv-2d k=1 s=S",
+    "target": ""
+  },
+  {
+    "id": "p107-b13",
+    "page": 107,
+    "bbox": [
+      10.84,
+      66.62,
+      54.13,
+      75.59
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "batchnorm",
+    "target": ""
+  },
+  {
+    "id": "p107-b14",
+    "page": 107,
+    "bbox": [
+      177.31,
+      202.5,
+      214.15,
+      209.57
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "C ×H ×W",
+    "target": ""
+  },
+  {
+    "id": "p107-b15",
+    "page": 107,
+    "bbox": [
+      177.76,
+      173.05,
+      214.89,
+      183.46
+    ],
+    "font_size": 6.31,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "C S ×H ×W",
+    "target": ""
+  },
+  {
+    "id": "p107-b16",
+    "page": 107,
+    "bbox": [
+      176.62,
+      124.04,
+      197.88,
+      134.44
+    ],
+    "font_size": 5.48,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "C S × H",
+    "target": ""
+  },
+  {
+    "id": "p107-b17",
+    "page": 107,
+    "bbox": [
+      193.04,
+      124.04,
+      215.05,
+      134.44
+    ],
+    "font_size": 5.65,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S × W",
+    "target": ""
+  },
+  {
+    "id": "p107-b18",
+    "page": 107,
+    "bbox": [
+      210.04,
+      129.11,
+      214.3,
+      134.1
+    ],
+    "font_size": 4.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S",
+    "target": ""
+  },
+  {
+    "id": "p107-b19",
+    "page": 107,
+    "bbox": [
+      174.92,
+      75.02,
+      199.57,
+      85.43
+    ],
+    "font_size": 5.38,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "4C S × H",
+    "target": ""
+  },
+  {
+    "id": "p107-b20",
+    "page": 107,
+    "bbox": [
+      194.74,
+      75.02,
+      216.75,
+      85.43
+    ],
+    "font_size": 5.65,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S × W",
+    "target": ""
+  },
+  {
+    "id": "p107-b21",
+    "page": 107,
+    "bbox": [
+      211.74,
+      80.1,
+      216.0,
+      85.08
+    ],
+    "font_size": 4.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S",
+    "target": ""
+  },
+  {
+    "id": "p107-b22",
+    "page": 107,
+    "bbox": [
+      174.92,
+      31.98,
+      199.57,
+      42.39
+    ],
+    "font_size": 5.38,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "4C S × H",
+    "target": ""
+  },
+  {
+    "id": "p107-b23",
+    "page": 107,
+    "bbox": [
+      194.74,
+      31.98,
+      216.75,
+      42.39
+    ],
+    "font_size": 5.65,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S × W",
+    "target": ""
+  },
+  {
+    "id": "p107-b24",
+    "page": 107,
+    "bbox": [
+      211.74,
+      37.06,
+      216.0,
+      42.04
+    ],
+    "font_size": 4.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S",
+    "target": ""
+  },
+  {
+    "id": "p107-b25",
+    "page": 107,
+    "bbox": [
+      8.24,
+      223.06,
+      218.45,
+      257.43
+    ],
+    "font_size": 9.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 5.4: A downscaling residual block. It admits a hyper-parameter S, the stride of the first convolution layer, which modulates the reduction of the tensor size.",
+    "target": "그림 5.4: 축소 잔차 블록. 첫 번째 합성곱 층의 스트라이드인 하이퍼파라미터 <i>S</i>를 받아 텐서 크기의 축소 정도를 조절한다."
+  },
+  {
+    "id": "p107-b26",
+    "page": 107,
+    "bbox": [
+      7.69,
+      280.69,
+      220.3,
+      345.79
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "As other ResNets, it is composed of a series of resid ual blocks blocks , each combining several con con vo lulu lutional lay ers , batch norm layers, and ReLU layers, wrapped in a residual connection. Such a block is pictured in Figure 5.3.",
+    "target": "다른 ResNet과 마찬가지로, 이 모델은 일련의 <u>잔차 블록(residual block)</u>으로 구성되며 각 블록은 여러 <u>합성곱 층</u>, 배치 정규화 층, ReLU 층을 결합해 잔차 연결로 감싼다. 이러한 블록은 그림 5.3에 나타나 있다."
+  },
+  {
+    "id": "p107-b27",
+    "page": 107,
+    "bbox": [
+      7.86,
+      357.82,
+      220.29,
+      395.83
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A key requirement for high performance with real images is to propagate a signal with a large number of channels, to allow for a rich repre-",
+    "target": "실제 영상에서 높은 성능을 얻기 위한 핵심 요건은 풍부한 표현을 위해 많은 수의 채널을 가진 신호를 전파하는"
+  },
+  {
+    "id": "p107-b28",
+    "page": 107,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "107",
+    "target": ""
+  },
+  {
+    "id": "p108-b0",
+    "page": 108,
+    "bbox": [
+      119.57,
+      257.86,
+      131.35,
+      266.94
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×2",
+    "target": ""
+  },
+  {
+    "id": "p108-b1",
+    "page": 108,
+    "bbox": [
+      119.57,
+      209.24,
+      131.35,
+      218.33
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×3",
+    "target": ""
+  },
+  {
+    "id": "p108-b2",
+    "page": 108,
+    "bbox": [
+      119.57,
+      160.63,
+      131.35,
+      169.71
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×5",
+    "target": ""
+  },
+  {
+    "id": "p108-b3",
+    "page": 108,
+    "bbox": [
+      119.57,
+      112.01,
+      131.35,
+      121.09
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×2",
+    "target": ""
+  },
+  {
+    "id": "p108-b4",
+    "page": 108,
+    "bbox": [
+      86.43,
+      364.76,
+      94.04,
+      373.73
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p108-b5",
+    "page": 108,
+    "bbox": [
+      74.97,
+      340.85,
+      162.91,
+      352.82
+    ],
+    "font_size": 7.85,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "conv-2d k=7 s=2 p=3",
+    "target": ""
+  },
+  {
+    "id": "p108-b6",
+    "page": 108,
+    "bbox": [
+      68.94,
+      326.51,
+      112.23,
+      335.47
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "batchnorm",
+    "target": ""
+  },
+  {
+    "id": "p108-b7",
+    "page": 108,
+    "bbox": [
+      82.89,
+      312.16,
+      98.28,
+      321.13
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "relu",
+    "target": ""
+  },
+  {
+    "id": "p108-b8",
+    "page": 108,
+    "bbox": [
+      73.31,
+      297.82,
+      162.91,
+      309.78
+    ],
+    "font_size": 7.85,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "maxpool k=3 s=2 p=1",
+    "target": ""
+  },
+  {
+    "id": "p108-b9",
+    "page": 108,
+    "bbox": [
+      71.73,
+      274.5,
+      109.44,
+      283.47
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "dresblock",
+    "target": ""
+  },
+  {
+    "id": "p108-b10",
+    "page": 108,
+    "bbox": [
+      116.88,
+      282.48,
+      132.25,
+      289.46
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S=1",
+    "target": ""
+  },
+  {
+    "id": "p108-b11",
+    "page": 108,
+    "bbox": [
+      74.29,
+      252.19,
+      106.88,
+      261.15
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "resblock",
+    "target": ""
+  },
+  {
+    "id": "p108-b12",
+    "page": 108,
+    "bbox": [
+      71.73,
+      225.89,
+      109.44,
+      234.85
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "dresblock",
+    "target": ""
+  },
+  {
+    "id": "p108-b13",
+    "page": 108,
+    "bbox": [
+      116.88,
+      233.86,
+      132.25,
+      240.84
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S=2",
+    "target": ""
+  },
+  {
+    "id": "p108-b14",
+    "page": 108,
+    "bbox": [
+      74.29,
+      203.57,
+      106.88,
+      212.53
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "resblock",
+    "target": ""
+  },
+  {
+    "id": "p108-b15",
+    "page": 108,
+    "bbox": [
+      71.73,
+      177.27,
+      109.44,
+      186.23
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "dresblock",
+    "target": ""
+  },
+  {
+    "id": "p108-b16",
+    "page": 108,
+    "bbox": [
+      116.88,
+      185.25,
+      132.25,
+      192.22
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S=2",
+    "target": ""
+  },
+  {
+    "id": "p108-b17",
+    "page": 108,
+    "bbox": [
+      74.29,
+      154.95,
+      106.88,
+      163.92
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "resblock",
+    "target": ""
+  },
+  {
+    "id": "p108-b18",
+    "page": 108,
+    "bbox": [
+      71.73,
+      128.65,
+      109.44,
+      137.62
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "dresblock",
+    "target": ""
+  },
+  {
+    "id": "p108-b19",
+    "page": 108,
+    "bbox": [
+      116.88,
+      136.63,
+      132.25,
+      143.6
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S=2",
+    "target": ""
+  },
+  {
+    "id": "p108-b20",
+    "page": 108,
+    "bbox": [
+      74.29,
+      106.33,
+      106.88,
+      115.3
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "resblock",
+    "target": ""
+  },
+  {
+    "id": "p108-b21",
+    "page": 108,
+    "bbox": [
+      74.97,
+      83.02,
+      131.38,
+      94.99
+    ],
+    "font_size": 8.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "avgpool k=7",
+    "target": ""
+  },
+  {
+    "id": "p108-b22",
+    "page": 108,
+    "bbox": [
+      75.31,
+      68.67,
+      105.84,
+      77.64
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "reshape",
+    "target": ""
+  },
+  {
+    "id": "p108-b23",
+    "page": 108,
+    "bbox": [
+      70.62,
+      54.33,
+      110.56,
+      63.29
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p108-b24",
+    "page": 108,
+    "bbox": [
+      79.72,
+      26.95,
+      101.45,
+      38.19
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ˆP(Y )",
+    "target": ""
+  },
+  {
+    "id": "p108-b25",
+    "page": 108,
+    "bbox": [
+      163.29,
+      360.24,
+      207.18,
+      367.3
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "3×224×224",
+    "target": ""
+  },
+  {
+    "id": "p108-b26",
+    "page": 108,
+    "bbox": [
+      161.3,
+      335.93,
+      209.17,
+      342.99
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "64×112×112",
+    "target": ""
+  },
+  {
+    "id": "p108-b27",
+    "page": 108,
+    "bbox": [
+      165.27,
+      292.89,
+      205.19,
+      299.96
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "64×56×56",
+    "target": ""
+  },
+  {
+    "id": "p108-b28",
+    "page": 108,
+    "bbox": [
+      163.29,
+      266.59,
+      207.18,
+      273.65
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "256×56×56",
+    "target": ""
+  },
+  {
+    "id": "p108-b29",
+    "page": 108,
+    "bbox": [
+      163.29,
+      217.97,
+      207.18,
+      225.04
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "512×28×28",
+    "target": ""
+  },
+  {
+    "id": "p108-b30",
+    "page": 108,
+    "bbox": [
+      161.3,
+      169.36,
+      209.16,
+      176.42
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1024×14×14",
+    "target": ""
+  },
+  {
+    "id": "p108-b31",
+    "page": 108,
+    "bbox": [
+      165.27,
+      120.74,
+      205.19,
+      127.8
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "2048×7×7",
+    "target": ""
+  },
+  {
+    "id": "p108-b32",
+    "page": 108,
+    "bbox": [
+      165.27,
+      78.1,
+      205.19,
+      85.16
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "2048×1×1",
+    "target": ""
+  },
+  {
+    "id": "p108-b33",
+    "page": 108,
+    "bbox": [
+      177.29,
+      64.26,
+      193.19,
+      71.23
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "2048",
+    "target": ""
+  },
+  {
+    "id": "p108-b34",
+    "page": 108,
+    "bbox": [
+      177.29,
+      49.91,
+      193.19,
+      56.88
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1000",
+    "target": ""
+  },
+  {
+    "id": "p108-b35",
+    "page": 108,
+    "bbox": [
+      8.24,
+      380.93,
+      218.45,
+      391.39
+    ],
+    "font_size": 9.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 5.5: Structure of the ResNet-50 [He et al., 2015].",
+    "target": "그림 5.5: ResNet-50의 구조 [He et al., 2015]."
+  },
+  {
+    "id": "p108-b36",
+    "page": 108,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "108",
+    "target": ""
+  },
+  {
+    "id": "p109-b0",
+    "page": 109,
+    "bbox": [
+      7.97,
+      16.18,
+      220.3,
+      135.68
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "sentation. However, the parameter count of a convolutional layer, and its computational cost, are quadratic with the number of channels. This residual block mitigates this problem by first reducing the number of channels with a 1×1 convolution, then operating spatially with a 3×3 convolution on this reduced number of channels, and then upscaling the number of channels, again with a 1×1 convolution.",
+    "target": "것이다. 그러나 합성곱 층의 파라미터 수와 계산 비용은 채널 수의 제곱에 비례한다. 이 잔차 블록은 먼저 1×1 합성곱으로 채널 수를 줄이고, 줄어든 채널 수에 대해 3×3 합성곱으로 공간 연산을 수행한 뒤, 다시 1×1 합성곱으로 채널 수를 복원함으로써 이 문제를 완화한다."
+  },
+  {
+    "id": "p109-b1",
+    "page": 109,
+    "bbox": [
+      7.84,
+      147.51,
+      220.29,
+      321.01
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The network reduces the dimensionality of the signal to finally compute the logits for the classification. This is done thanks to an architecture composed of several sections, each starting with a down scal ing resid ual block that halves the height and width of the signal, and doubles the number of channels, followed by a series of residual blocks. Such a downscaling residual block has a structure similar to a standard residual block, except that it requires a residual connection that changes the tensor shape. This is achieved with a 1×1 convolution with a stride of two (see Figure 5.4).",
+    "target": "네트워크는 최종적으로 분류용 로짓을 계산하기 위해 신호의 차원을 줄인다. 이는 여러 구간으로 이루어진 아키텍처를 통해 수행되며, 각 구간은 신호의 높이와 너비를 절반으로 줄이고 채널 수를 두 배로 늘리는 <u>축소 잔차 블록(downscaling residual block)</u>으로 시작한 뒤 일련의 잔차 블록이 이어진다. 축소 잔차 블록은 표준 잔차 블록과 구조가 유사하지만 텐서 형상을 바꾸는 잔차 연결이 필요하다. 이는 스트라이드가 2인 1×1 합성곱으로 구현된다(그림 5.4 참조)."
+  },
+  {
+    "id": "p109-b2",
+    "page": 109,
+    "bbox": [
+      7.91,
+      333.04,
+      220.3,
+      398.15
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The overall structure of the ResNet-50 is presented in Figure 5.5. It starts with a 7×7 convolutional layer that converts the three-channel input image to a 64-channel image of half the size, followed by four sections of residual blocks. Sur-",
+    "target": "ResNet-50의 전체 구조는 그림 5.5에 제시되어 있다. 3채널 입력 영상을 크기가 절반인 64채널 영상으로 변환하는 7×7 합성곱 층으로 시작해, 네 개의 잔차 블록 구간이 이어진다. 흥미롭게도"
+  },
+  {
+    "id": "p109-b3",
+    "page": 109,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "109",
+    "target": ""
+  },
+  {
+    "id": "p110-b0",
+    "page": 110,
+    "bbox": [
+      7.97,
+      16.18,
+      220.3,
+      122.13
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "prisingly, in the first section, there is no downscaling, only an increase of the number of channels by a factor of 4. The output of the last residual block is 2048×7×7, which is converted to a vector of dimension 2048 by an average pooling of kernel size 7×7, and then processed through a fully-connected layer to get the final logits, here for 1000 classes.",
+    "target": "첫 번째 구간에서는 공간 축소 없이 채널 수만 4배로 증가시킨다. 마지막 잔차 블록의 출력은 2048×7×7이며, 커널 크기가 7×7인 평균 풀링을 통해 2048차원 벡터로 변환된 뒤 완전 연결 층을 거쳐 최종 로짓(여기서는 1000개 클래스)을 얻는다."
+  },
+  {
+    "id": "p110-b1",
+    "page": 110,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "110",
+    "target": ""
+  },
+  {
+    "id": "p111-b0",
+    "page": 111,
+    "bbox": [
+      8.24,
+      14.2,
+      135.59,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "5.3 Attention models",
+    "target": "5.3 어텐션 모델"
+  },
+  {
+    "id": "p111-b1",
+    "page": 111,
+    "bbox": [
+      7.84,
+      39.89,
+      220.3,
+      132.09
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "As stated in § 4.8, many applications, particularly from natural language processing, benefit greatly from models that include attention mechanisms. The architecture of choice for such tasks, which has been instrumental in recent advances in deep learning, is the Trans Trans former proposed by Vaswani et al. [2017].",
+    "target": "§ 4.8에서 언급했듯이 많은 응용 분야, 특히 자연어 처리 분야는 어텐션 메커니즘을 포함한 모델에서 큰 이점을 얻는다. 이러한 과제에서 표준으로 자리 잡고 최근 딥러닝 발전에 결정적 역할을 한 아키텍처는 Vaswani et al. [2017]이 제안한 <u>트랜스포머(Transformer)</u>다."
+  },
+  {
+    "id": "p111-b2",
+    "page": 111,
+    "bbox": [
+      8.24,
+      148.98,
+      66.72,
+      160.94
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Transformer",
+    "target": "트랜스포머"
+  },
+  {
+    "id": "p111-b3",
+    "page": 111,
+    "bbox": [
+      7.84,
+      171.54,
+      220.29,
+      277.29
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The original Transformer, pictured in Figure 5.7, was designed for sequence-to-sequence translation. It combines an encoder that processes the input sequence to get a refined representation, and an autoregressive decoder that generates each token of the result sequence, given the encoder’s representation of the input sequence and the output tokens generated so far.",
+    "target": "그림 5.7에 나타난 원조 트랜스포머는 시퀀스-투-시퀀스(sequence-to-sequence) 번역을 위해 설계되었다. 이는 입력 시퀀스를 처리해 정제된 표현을 얻는 인코더와, 인코더가 만든 입력 시퀀스 표현 및 지금까지 생성된 출력 토큰을 바탕으로 결과 시퀀스의 각 토큰을 생성하는 자기회귀(autoregressive) 디코더를 결합한다."
+  },
+  {
+    "id": "p111-b4",
+    "page": 111,
+    "bbox": [
+      7.86,
+      289.32,
+      220.3,
+      340.88
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "As the residual convolutional networks of § 5.2, both the encoder and the decoder of the Transformer are sequences of compounded blocks built with residual connections.",
+    "target": "§ 5.2의 잔차 합성곱 신경망과 마찬가지로 트랜스포머의 인코더와 디코더 모두 잔차 연결로 구성된 복합 블록들의 연속이다."
+  },
+  {
+    "id": "p111-b5",
+    "page": 111,
+    "bbox": [
+      8.24,
+      352.91,
+      220.29,
+      404.47
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "• The feed -for ward block , pictured at the top of Figure 5.6, is a one hidden layer MLP , preceded by a layer nor mal iza tion . It can update representations at every position separately.",
+    "target": "• 그림 5.6 상단에 나타난 <u>피드포워드 블록(feed-forward block)</u>은 앞에 <u>층 정규화</u>가 붙은 은닉 층 1개짜리 <u>MLP</u>다. 이는 각 위치의 표현을 독립적으로 갱신할 수 있다."
+  },
+  {
+    "id": "p111-b6",
+    "page": 111,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "111",
+    "target": ""
+  },
+  {
+    "id": "p112-b0",
+    "page": 112,
+    "bbox": [
+      108.21,
+      174.41,
+      115.83,
+      183.38
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p112-b1",
+    "page": 112,
+    "bbox": [
+      116.53,
+      174.23,
+      126.35,
+      178.71
+    ],
+    "font_size": 4.48,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "QKV",
+    "target": ""
+  },
+  {
+    "id": "p112-b2",
+    "page": 112,
+    "bbox": [
+      97.41,
+      145.85,
+      137.65,
+      154.82
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "layernorm",
+    "target": ""
+  },
+  {
+    "id": "p112-b3",
+    "page": 112,
+    "bbox": [
+      97.56,
+      131.51,
+      137.51,
+      140.47
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p112-b4",
+    "page": 112,
+    "bbox": [
+      109.34,
+      117.16,
+      125.73,
+      126.13
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "gelu",
+    "target": ""
+  },
+  {
+    "id": "p112-b5",
+    "page": 112,
+    "bbox": [
+      97.56,
+      102.82,
+      137.51,
+      111.78
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p112-b6",
+    "page": 112,
+    "bbox": [
+      101.52,
+      88.47,
+      133.54,
+      97.44
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "dropout",
+    "target": ""
+  },
+  {
+    "id": "p112-b7",
+    "page": 112,
+    "bbox": [
+      113.94,
+      72.13,
+      121.11,
+      81.1
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "+",
+    "target": ""
+  },
+  {
+    "id": "p112-b8",
+    "page": 112,
+    "bbox": [
+      113.83,
+      53.25,
+      119.18,
+      62.21
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p112-b9",
+    "page": 112,
+    "bbox": [
+      57.99,
+      278.59,
+      65.6,
+      287.56
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p112-b10",
+    "page": 112,
+    "bbox": [
+      66.31,
+      278.41,
+      76.12,
+      282.89
+    ],
+    "font_size": 4.48,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "QKV",
+    "target": ""
+  },
+  {
+    "id": "p112-b11",
+    "page": 112,
+    "bbox": [
+      47.19,
+      250.03,
+      87.43,
+      259.0
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "layernorm",
+    "target": ""
+  },
+  {
+    "id": "p112-b12",
+    "page": 112,
+    "bbox": [
+      50.07,
+      222.21,
+      83.52,
+      239.47
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q K V mha",
+    "target": ""
+  },
+  {
+    "id": "p112-b13",
+    "page": 112,
+    "bbox": [
+      63.72,
+      204.4,
+      70.89,
+      213.37
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "+",
+    "target": ""
+  },
+  {
+    "id": "p112-b14",
+    "page": 112,
+    "bbox": [
+      63.61,
+      185.52,
+      68.96,
+      194.49
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p112-b15",
+    "page": 112,
+    "bbox": [
+      153.24,
+      278.59,
+      160.85,
+      287.56
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p112-b16",
+    "page": 112,
+    "bbox": [
+      161.55,
+      278.41,
+      164.82,
+      282.89
+    ],
+    "font_size": 4.48,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Q",
+    "target": ""
+  },
+  {
+    "id": "p112-b17",
+    "page": 112,
+    "bbox": [
+      139.16,
+      250.03,
+      179.4,
+      259.0
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "layernorm",
+    "target": ""
+  },
+  {
+    "id": "p112-b18",
+    "page": 112,
+    "bbox": [
+      157.98,
+      222.21,
+      191.43,
+      239.47
+    ],
+    "font_size": 6.72,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q K V mha",
+    "target": ""
+  },
+  {
+    "id": "p112-b19",
+    "page": 112,
+    "bbox": [
+      171.64,
+      204.4,
+      178.8,
+      213.37
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "+",
+    "target": ""
+  },
+  {
+    "id": "p112-b20",
+    "page": 112,
+    "bbox": [
+      171.52,
+      185.52,
+      176.87,
+      194.49
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Y",
+    "target": ""
+  },
+  {
+    "id": "p112-b21",
+    "page": 112,
+    "bbox": [
+      183.48,
+      278.51,
+      191.09,
+      287.47
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X",
+    "target": ""
+  },
+  {
+    "id": "p112-b22",
+    "page": 112,
+    "bbox": [
+      191.79,
+      278.32,
+      198.34,
+      282.81
+    ],
+    "font_size": 4.48,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "KV",
+    "target": ""
+  },
+  {
+    "id": "p112-b23",
+    "page": 112,
+    "bbox": [
+      7.74,
+      294.76,
+      219.44,
+      365.02
+    ],
+    "font_size": 10.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 5.6: Feed -for ward block (top) , self -atat atten tion block (bottom left) and cross cross -atat atten tion block block (bottom right). These specific structures proposed by Radford et al. [2018] differ slightly from the original architecture of Vaswani et al. [2017], in particular by having the layer normalization first in the residual blocks.",
+    "target": "그림 5.6: <u>피드포워드 블록</u>(상단), <u>자기 어텐션 블록</u>(좌하단), <u>교차 어텐션 블록</u>(우하단). Radford et al. [2018]이 제안한 이 구체적인 구조는 특히 잔차 블록 안에서 층 정규화를 먼저 배치한다는 점에서 Vaswani et al. [2017]의 원래 아키텍처와 약간 다르다."
+  },
+  {
+    "id": "p112-b24",
+    "page": 112,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "112",
+    "target": ""
+  },
+  {
+    "id": "p113-b0",
+    "page": 113,
+    "bbox": [
+      141.42,
+      289.56,
+      155.96,
+      298.64
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×N",
+    "target": ""
+  },
+  {
+    "id": "p113-b1",
+    "page": 113,
+    "bbox": [
+      141.42,
+      133.56,
+      155.96,
+      142.64
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×N",
+    "target": ""
+  },
+  {
+    "id": "p113-b2",
+    "page": 113,
+    "bbox": [
+      91.51,
+      345.45,
+      131.89,
+      354.76
+    ],
+    "font_size": 8.3,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X1,...,XT",
+    "target": ""
+  },
+  {
+    "id": "p113-b3",
+    "page": 113,
+    "bbox": [
+      99.37,
+      321.54,
+      125.49,
+      330.51
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "embed",
+    "target": ""
+  },
+  {
+    "id": "p113-b4",
+    "page": 113,
+    "bbox": [
+      108.85,
+      307.2,
+      116.01,
+      316.16
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "+",
+    "target": ""
+  },
+  {
+    "id": "p113-b5",
+    "page": 113,
+    "bbox": [
+      98.45,
+      282.39,
+      126.42,
+      291.36
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "self-att",
+    "target": ""
+  },
+  {
+    "id": "p113-b6",
+    "page": 113,
+    "bbox": [
+      105.87,
+      257.58,
+      118.86,
+      266.55
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ffw",
+    "target": ""
+  },
+  {
+    "id": "p113-b7",
+    "page": 113,
+    "bbox": [
+      92.85,
+      227.34,
+      130.55,
+      236.65
+    ],
+    "font_size": 8.3,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Z1,...,ZT",
+    "target": ""
+  },
+  {
+    "id": "p113-b8",
+    "page": 113,
+    "bbox": [
+      64.1,
+      305.71,
+      94.1,
+      314.68
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "pos-enc",
+    "target": ""
+  },
+  {
+    "id": "p113-b9",
+    "page": 113,
+    "bbox": [
+      85.35,
+      189.45,
+      139.02,
+      198.76
+    ],
+    "font_size": 8.05,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "0,Y1,...,YS−1",
+    "target": ""
+  },
+  {
+    "id": "p113-b10",
+    "page": 113,
+    "bbox": [
+      99.37,
+      165.55,
+      125.49,
+      174.51
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "embed",
+    "target": ""
+  },
+  {
+    "id": "p113-b11",
+    "page": 113,
+    "bbox": [
+      108.85,
+      151.2,
+      116.01,
+      160.17
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "+",
+    "target": ""
+  },
+  {
+    "id": "p113-b12",
+    "page": 113,
+    "bbox": [
+      98.45,
+      121.58,
+      126.42,
+      140.51
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "causal self-att",
+    "target": ""
+  },
+  {
+    "id": "p113-b13",
+    "page": 113,
+    "bbox": [
+      95.22,
+      94.09,
+      129.65,
+      111.34
+    ],
+    "font_size": 7.85,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Q KV cross-att",
+    "target": ""
+  },
+  {
+    "id": "p113-b14",
+    "page": 113,
+    "bbox": [
+      105.87,
+      72.3,
+      118.86,
+      81.26
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ffw",
+    "target": ""
+  },
+  {
+    "id": "p113-b15",
+    "page": 113,
+    "bbox": [
+      92.47,
+      51.97,
+      132.41,
+      60.94
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p113-b16",
+    "page": 113,
+    "bbox": [
+      66.65,
+      20.61,
+      158.22,
+      32.72
+    ],
+    "font_size": 8.29,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ˆP(Y1),..., ˆP(YS | Ys<S)",
+    "target": ""
+  },
+  {
+    "id": "p113-b17",
+    "page": 113,
+    "bbox": [
+      64.1,
+      149.71,
+      94.1,
+      158.68
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "pos-enc",
+    "target": ""
+  },
+  {
+    "id": "p113-b18",
+    "page": 113,
+    "bbox": [
+      12.18,
+      288.02,
+      43.4,
+      297.98
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Encoder",
+    "target": ""
+  },
+  {
+    "id": "p113-b19",
+    "page": 113,
+    "bbox": [
+      11.87,
+      107.21,
+      43.4,
+      117.17
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Decoder",
+    "target": ""
+  },
+  {
+    "id": "p113-b20",
+    "page": 113,
+    "bbox": [
+      194.23,
+      341.57,
+      198.93,
+      348.54
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "T",
+    "target": ""
+  },
+  {
+    "id": "p113-b21",
+    "page": 113,
+    "bbox": [
+      186.84,
+      316.75,
+      207.17,
+      323.82
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "T ×D",
+    "target": ""
+  },
+  {
+    "id": "p113-b22",
+    "page": 113,
+    "bbox": [
+      186.84,
+      252.79,
+      207.17,
+      259.86
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "T ×D",
+    "target": ""
+  },
+  {
+    "id": "p113-b23",
+    "page": 113,
+    "bbox": [
+      194.48,
+      185.57,
+      199.37,
+      192.55
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S",
+    "target": ""
+  },
+  {
+    "id": "p113-b24",
+    "page": 113,
+    "bbox": [
+      187.09,
+      160.76,
+      206.92,
+      167.82
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S ×D",
+    "target": ""
+  },
+  {
+    "id": "p113-b25",
+    "page": 113,
+    "bbox": [
+      187.09,
+      67.51,
+      206.92,
+      74.57
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S ×D",
+    "target": ""
+  },
+  {
+    "id": "p113-b26",
+    "page": 113,
+    "bbox": [
+      187.25,
+      47.18,
+      205.27,
+      54.25
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "S ×V",
+    "target": ""
+  },
+  {
+    "id": "p113-b27",
+    "page": 113,
+    "bbox": [
+      7.74,
+      363.37,
+      218.95,
+      397.75
+    ],
+    "font_size": 10.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 5.7: Original encoder-decoder Trans former model for sequence-to-sequence translation [Vaswani et al., 2017].",
+    "target": "그림 5.7: 시퀀스-투-시퀀스 번역을 위한 원조 인코더-디코더 <u>트랜스포머</u> 모델 [Vaswani et al., 2017]."
+  },
+  {
+    "id": "p113-b28",
+    "page": 113,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "113",
+    "target": ""
+  },
+  {
+    "id": "p114-b0",
+    "page": 114,
+    "bbox": [
+      7.69,
+      16.18,
+      220.3,
+      121.93
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "• The self self -atat atten tion block block , pictured on the bottom left of Figure 5.6, is a Multi Multi -Head At At ten tion layer (see § 4.8), that recombines information globally, allowing any position to collect information from any other positions, preceded by a layer layer nor nor mal iza tion . This block can be made causal by using an adequate mask in the attention layer, as described in § 4.8.",
+    "target": "• 그림 5.6 좌하단에 나타난 <u>자기 어텐션 블록(self-attention block)</u>은 앞에 <u>층 정규화</u>가 붙은 <u>멀티헤드 어텐션</u> 층(§ 4.8 참조)으로, 정보를 전역적으로 재조합해 어떤 위치든 다른 모든 위치로부터 정보를 수집할 수 있게 한다. 이 블록은 § 4.8에서 설명한 대로 어텐션 층에 적절한 마스크를 사용해 인과적(causal)으로 만들 수 있다."
+  },
+  {
+    "id": "p114-b1",
+    "page": 114,
+    "bbox": [
+      7.97,
+      133.93,
+      220.29,
+      199.04
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "• The cross -atat atten tion block , pictured on the bottom right of Figure 5.6, is similar except that it takes as input two sequences, one to compute the queries and one to compute the keys and values.",
+    "target": "• 그림 5.6 우하단에 나타난 <u>교차 어텐션 블록(cross-attention block)</u>은 유사하지만, 쿼리를 계산하는 시퀀스와 키·값을 계산하는 시퀀스 두 개를 입력으로 받는다는 점이 다르다."
+  },
+  {
+    "id": "p114-b2",
+    "page": 114,
+    "bbox": [
+      7.91,
+      211.07,
+      220.3,
+      304.96
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The encoder of the Transformer (see Figure 5.7, bottom), recodes the input sequence of discrete tokens X1,...XT with an em bed ding layer (see § 4.9), and adds a po po sisisisisisisisisisisitional en en cod ing (see § 4.10), before processing it with several self-attention blocks to generate a refined representation Z1,...,ZT .",
+    "target": "트랜스포머의 인코더(그림 5.7 하단 참조)는 이산 토큰의 입력 시퀀스 <i>X</i><sub>1</sub>, …, <i>X</i><sub><i>T</i></sub>를 <u>임베딩</u> 층(§ 4.9 참조)으로 재부호화하고 <u>위치 인코딩</u>(§ 4.10 참조)을 더한 뒤, 여러 자기 어텐션 블록으로 처리해 정제된 표현 <i>Z</i><sub>1</sub>, …, <i>Z</i><sub><i>T</i></sub>를 생성한다."
+  },
+  {
+    "id": "p114-b3",
+    "page": 114,
+    "bbox": [
+      7.91,
+      315.31,
+      220.3,
+      393.96
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The decoder (see Figure 5.7, top), takes as input the sequence Y1,...,YS−1 of result tokens produced so far, similarly recodes them through an embedding layer, adds a positional encoding, and processes it through alternating causal causal self-attention blocks and cross-attention blocks to",
+    "target": "디코더(그림 5.7 상단 참조)는 지금까지 생성된 결과 토큰 시퀀스 <i>Y</i><sub>1</sub>, …, <i>Y</i><sub><i>S</i>−1</sub>을 입력으로 받아 마찬가지로 임베딩 층으로 재부호화하고 위치 인코딩을 더한 뒤, <u>인과적</u> 자기 어텐션 블록과 교차 어텐션 블록을 번갈아 통과시켜"
+  },
+  {
+    "id": "p114-b4",
+    "page": 114,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "114",
+    "target": ""
+  },
+  {
+    "id": "p115-b0",
+    "page": 115,
+    "bbox": [
+      142.33,
+      98.82,
+      156.87,
+      107.9
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×N",
+    "target": ""
+  },
+  {
+    "id": "p115-b1",
+    "page": 115,
+    "bbox": [
+      83.75,
+      158.7,
+      142.44,
+      168.01
+    ],
+    "font_size": 8.05,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "0,X1,...,XT −1",
+    "target": ""
+  },
+  {
+    "id": "p115-b2",
+    "page": 115,
+    "bbox": [
+      100.29,
+      130.8,
+      126.41,
+      139.77
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "embed",
+    "target": ""
+  },
+  {
+    "id": "p115-b3",
+    "page": 115,
+    "bbox": [
+      109.76,
+      116.46,
+      116.93,
+      125.42
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "+",
+    "target": ""
+  },
+  {
+    "id": "p115-b4",
+    "page": 115,
+    "bbox": [
+      99.37,
+      86.84,
+      127.33,
+      105.77
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "causal self-att",
+    "target": ""
+  },
+  {
+    "id": "p115-b5",
+    "page": 115,
+    "bbox": [
+      106.79,
+      66.84,
+      119.77,
+      75.81
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ffw",
+    "target": ""
+  },
+  {
+    "id": "p115-b6",
+    "page": 115,
+    "bbox": [
+      93.38,
+      46.52,
+      133.32,
+      55.49
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p115-b7",
+    "page": 115,
+    "bbox": [
+      63.99,
+      15.16,
+      162.7,
+      27.39
+    ],
+    "font_size": 8.29,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ˆP(X1),..., ˆP(XT | Xt<T )",
+    "target": ""
+  },
+  {
+    "id": "p115-b8",
+    "page": 115,
+    "bbox": [
+      65.01,
+      114.97,
+      95.01,
+      123.94
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "pos-enc",
+    "target": ""
+  },
+  {
+    "id": "p115-b9",
+    "page": 115,
+    "bbox": [
+      195.14,
+      154.82,
+      199.85,
+      161.79
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "T",
+    "target": ""
+  },
+  {
+    "id": "p115-b10",
+    "page": 115,
+    "bbox": [
+      187.75,
+      126.02,
+      208.09,
+      133.08
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "T ×D",
+    "target": ""
+  },
+  {
+    "id": "p115-b11",
+    "page": 115,
+    "bbox": [
+      187.75,
+      62.06,
+      208.09,
+      69.12
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "T ×D",
+    "target": ""
+  },
+  {
+    "id": "p115-b12",
+    "page": 115,
+    "bbox": [
+      187.91,
+      41.73,
+      206.43,
+      48.8
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "T ×V",
+    "target": ""
+  },
+  {
+    "id": "p115-b13",
+    "page": 115,
+    "bbox": [
+      25.84,
+      176.7,
+      200.85,
+      187.17
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 5.8: GPT model [Radford et al., 2018].",
+    "target": "그림 5.8: GPT 모델 [Radford et al., 2018]."
+  },
+  {
+    "id": "p115-b14",
+    "page": 115,
+    "bbox": [
+      7.91,
+      210.41,
+      220.3,
+      290.75
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "produce the logits predicting the next tokens. These cross-attention blocks compute their keys and values from the encoder’s result representation Z1,...,ZT , which allows the resulting sequence to be a function of the original sequence X1,...,XT .",
+    "target": "다음 토큰을 예측하는 로짓을 생성한다. 이 교차 어텐션 블록들은 인코더의 결과 표현 <i>Z</i><sub>1</sub>, …, <i>Z</i><sub><i>T</i></sub>로부터 키와 값을 계산하므로, 결과 시퀀스가 원본 시퀀스 <i>X</i><sub>1</sub>, …, <i>X</i><sub><i>T</i></sub>의 함수가 되도록 한다."
+  },
+  {
+    "id": "p115-b15",
+    "page": 115,
+    "bbox": [
+      7.86,
+      301.1,
+      220.13,
+      339.1
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "As we saw in § 3.2, being causal ensures that such a model can be trained by minimizing the cross-entropy summed across the full sequence.",
+    "target": "§ 3.2에서 보았듯이 인과적 구조 덕분에 이러한 모델은 전체 시퀀스에 걸쳐 합산한 교차 엔트로피를 최소화함으로써 훈련할 수 있다."
+  },
+  {
+    "id": "p115-b16",
+    "page": 115,
+    "bbox": [
+      8.24,
+      355.99,
+      176.8,
+      367.95
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Generative Pre-trained Transformer",
+    "target": "생성 사전훈련 트랜스포머"
+  },
+  {
+    "id": "p115-b17",
+    "page": 115,
+    "bbox": [
+      7.91,
+      378.55,
+      219.1,
+      403.0
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The Gen Gen erer erative tive Pre Pre -trained Trans Trans former (GPT ) [Radford et al., 2018, 2019], pictured in Figure 5.8",
+    "target": "그림 5.8에 나타난 <u>생성 사전훈련 트랜스포머(GPT)</u> [Radford et al., 2018, 2019]는"
+  },
+  {
+    "id": "p115-b18",
+    "page": 115,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "115",
+    "target": ""
+  },
+  {
+    "id": "p116-b0",
+    "page": 116,
+    "bbox": [
+      8.24,
+      16.18,
+      220.29,
+      67.74
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "is a pure autoregressive model that consists of a succession of causal self-attention blocks, hence a causal version of the original Transformer encoder.",
+    "target": "인과적 자기 어텐션 블록의 연속으로 이루어진 순수 자기회귀 모델로, 원조 트랜스포머 인코더의 인과적 버전이라 할 수 있다."
+  },
+  {
+    "id": "p116-b1",
+    "page": 116,
+    "bbox": [
+      7.91,
+      79.77,
+      218.66,
+      131.32
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "This class of models scales extremely well, up to hundreds of billions of trainable parameters [Brown et al., 2020]. We will come back to their use for text generation in § 7.1.",
+    "target": "이 계열의 모델은 수천억 개의 훈련 가능한 파라미터까지 매우 뛰어난 확장성을 보인다 [Brown et al., 2020]. 텍스트 생성에서의 활용은 § 7.1에서 다시 다룬다."
+  },
+  {
+    "id": "p116-b2",
+    "page": 116,
+    "bbox": [
+      8.24,
+      148.21,
+      99.56,
+      160.17
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Vision Transformer",
+    "target": "비전 트랜스포머"
+  },
+  {
+    "id": "p116-b3",
+    "page": 116,
+    "bbox": [
+      7.91,
+      170.77,
+      220.07,
+      208.77
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Transformers have been put to use for image classification with the Vi Vi sion Trans Trans former (ViT ) model [Dosovitskiy et al., 2020] (see Figure 5.9).",
+    "target": "트랜스포머는 <u>비전 트랜스포머(ViT)</u> 모델 [Dosovitskiy et al., 2020]을 통해 영상 분류에도 활용되었다(그림 5.9 참조)."
+  },
+  {
+    "id": "p116-b4",
+    "page": 116,
+    "bbox": [
+      6.96,
+      220.81,
+      220.3,
+      328.25
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "It splits the three-channel input image into M patches of resolution P ×P, which are then flattened to create a sequence of vectors X1,...,XM of shape M ×3P 2. This sequence is multiplied by a trainable matrix W E of shape 3P 2 ×D to map it to an M ×D sequence, to which one trainable vector E0 is concatenated. The resulting (M +1)×D sequence E0,...,EM is then pro-",
+    "target": "이 모델은 3채널 입력 영상을 해상도가 <i>P</i> × <i>P</i>인 <i>M</i>개의 패치로 분할한 뒤, 이를 펼쳐 형상이 <i>M</i> × 3<i>P</i><sup>2</sup>인 벡터 시퀀스 <i>X</i><sub>1</sub>, …, <i>X</i><sub><i>M</i></sub>을 만든다. 이 시퀀스에 형상이 3<i>P</i><sup>2</sup> × <i>D</i>인 훈련 가능한 행렬 <i>W</i><sub><i>E</i></sub>를 곱해 <i>M</i> × <i>D</i> 시퀀스로 사상하고, 여기에 훈련 가능한 벡터 <i>E</i><sub>0</sub> 하나를 이어 붙인다. 결과로 얻은 (<i>M</i> + 1) × <i>D</i> 시퀀스 <i>E</i><sub>0</sub>, …, <i>E</i><sub><i>M</i></sub>은 이어서"
+  },
+  {
+    "id": "p116-b5",
+    "page": 116,
+    "bbox": [
+      8.24,
+      329.2,
+      220.14,
+      353.66
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "cessed through multiple self-attention blocks. See § 5.3 and Figure 5.6.",
+    "target": "여러 자기 어텐션 블록을 통과한다. § 5.3과 그림 5.6을 참조하라."
+  },
+  {
+    "id": "p116-b6",
+    "page": 116,
+    "bbox": [
+      7.84,
+      365.69,
+      219.65,
+      403.7
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The first element Z0 in the resultant sequence, which corresponds to E0 and is not associated with any part of the image, is finally processed",
+    "target": "결과 시퀀스의 첫 번째 원소 <i>Z</i><sub>0</sub>는 <i>E</i><sub>0</sub>에 대응하며 영상의 어느 특정 부분과도 연관되지 않는데, 이는 최종적으로"
+  },
+  {
+    "id": "p116-b7",
+    "page": 116,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "116",
+    "target": ""
+  },
+  {
+    "id": "p117-b0",
+    "page": 117,
+    "bbox": [
+      143.09,
+      227.58,
+      157.63,
+      236.66
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×N",
+    "target": ""
+  },
+  {
+    "id": "p117-b1",
+    "page": 117,
+    "bbox": [
+      85.75,
+      271.11,
+      141.31,
+      280.42
+    ],
+    "font_size": 8.22,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "E0,E1,...,EM",
+    "target": ""
+  },
+  {
+    "id": "p117-b2",
+    "page": 117,
+    "bbox": [
+      110.52,
+      245.21,
+      117.68,
+      254.18
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "+",
+    "target": ""
+  },
+  {
+    "id": "p117-b3",
+    "page": 117,
+    "bbox": [
+      100.12,
+      220.41,
+      128.09,
+      229.37
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "self-att",
+    "target": ""
+  },
+  {
+    "id": "p117-b4",
+    "page": 117,
+    "bbox": [
+      107.54,
+      195.6,
+      120.53,
+      204.57
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ffw",
+    "target": ""
+  },
+  {
+    "id": "p117-b5",
+    "page": 117,
+    "bbox": [
+      86.52,
+      163.02,
+      140.54,
+      172.33
+    ],
+    "font_size": 8.22,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Z0,Z1,...,ZM",
+    "target": ""
+  },
+  {
+    "id": "p117-b6",
+    "page": 117,
+    "bbox": [
+      71.76,
+      135.13,
+      111.71,
+      144.09
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p117-b7",
+    "page": 117,
+    "bbox": [
+      83.54,
+      120.78,
+      99.93,
+      129.75
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "gelu",
+    "target": ""
+  },
+  {
+    "id": "p117-b8",
+    "page": 117,
+    "bbox": [
+      71.76,
+      106.43,
+      111.71,
+      115.4
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p117-b9",
+    "page": 117,
+    "bbox": [
+      83.54,
+      92.09,
+      99.93,
+      101.05
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "gelu",
+    "target": ""
+  },
+  {
+    "id": "p117-b10",
+    "page": 117,
+    "bbox": [
+      71.76,
+      77.74,
+      111.71,
+      86.71
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "fully-conn",
+    "target": ""
+  },
+  {
+    "id": "p117-b11",
+    "page": 117,
+    "bbox": [
+      80.87,
+      50.37,
+      102.6,
+      61.6
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ˆP(Y )",
+    "target": ""
+  },
+  {
+    "id": "p117-b12",
+    "page": 117,
+    "bbox": [
+      111.04,
+      299.59,
+      126.92,
+      308.67
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×W",
+    "target": ""
+  },
+  {
+    "id": "p117-b13",
+    "page": 117,
+    "bbox": [
+      128.19,
+      299.53,
+      130.92,
+      304.01
+    ],
+    "font_size": 4.48,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "E",
+    "target": ""
+  },
+  {
+    "id": "p117-b14",
+    "page": 117,
+    "bbox": [
+      99.18,
+      323.62,
+      142.14,
+      332.92
+    ],
+    "font_size": 8.3,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "X1,...,XM",
+    "target": ""
+  },
+  {
+    "id": "p117-b15",
+    "page": 117,
+    "bbox": [
+      85.75,
+      299.71,
+      96.19,
+      309.02
+    ],
+    "font_size": 7.47,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "E0",
+    "target": ""
+  },
+  {
+    "id": "p117-b16",
+    "page": 117,
+    "bbox": [
+      58.36,
+      245.21,
+      88.36,
+      254.18
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "pos-enc",
+    "target": ""
+  },
+  {
+    "id": "p117-b17",
+    "page": 117,
+    "bbox": [
+      18.73,
+      99.23,
+      48.62,
+      120.15
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "MLP readout",
+    "target": "MLP 출력부"
+  },
+  {
+    "id": "p117-b18",
+    "page": 117,
+    "bbox": [
+      36.07,
+      302.62,
+      205.67,
+      327.02
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Image encoder M ×3P 2",
+    "target": ""
+  },
+  {
+    "id": "p117-b19",
+    "page": 117,
+    "bbox": [
+      170.35,
+      266.5,
+      211.38,
+      273.57
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "(M +1)×D",
+    "target": ""
+  },
+  {
+    "id": "p117-b20",
+    "page": 117,
+    "bbox": [
+      170.35,
+      190.59,
+      211.38,
+      197.65
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "(M +1)×D",
+    "target": ""
+  },
+  {
+    "id": "p117-b21",
+    "page": 117,
+    "bbox": [
+      187.61,
+      159.14,
+      194.12,
+      166.11
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "D",
+    "target": ""
+  },
+  {
+    "id": "p117-b22",
+    "page": 117,
+    "bbox": [
+      187.87,
+      73.46,
+      193.58,
+      80.43
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "C",
+    "target": ""
+  },
+  {
+    "id": "p117-b23",
+    "page": 117,
+    "bbox": [
+      8.24,
+      345.57,
+      218.45,
+      368.0
+    ],
+    "font_size": 10.04,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 5.9: Vision Transformer model [Dosovitskiy et al., 2020].",
+    "target": "그림 5.9: 비전 트랜스포머 모델 [Dosovitskiy et al., 2020]."
+  },
+  {
+    "id": "p117-b24",
+    "page": 117,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "117",
+    "target": ""
+  },
+  {
+    "id": "p118-b0",
+    "page": 118,
+    "bbox": [
+      7.69,
+      16.18,
+      220.13,
+      81.29
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "by a two-hidden-layer MLP to get the final C logits. Such a token, added for a readout of a class prediction, was introduced by Devlin et al. [2018] in the BERT model and is referred to as a CLS to toto ken ken.",
+    "target": "은닉 층 2개짜리 MLP로 처리되어 최종 <i>C</i>개의 로짓을 얻는다. 클래스 예측을 읽어내기 위해 추가하는 이러한 토큰은 Devlin et al. [2018]이 BERT 모델에서 처음 도입했으며 <u>CLS 토큰</u>이라 부른다."
+  },
+  {
+    "id": "p118-b1",
+    "page": 118,
+    "bbox": [
+      107.09,
+      411.06,
+      119.6,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "118",
+    "target": ""
+  }
+]
