@@ -1,0 +1,403 @@
+[
+  {
+    "id": "p20-b0",
+    "page": 20,
+    "bbox": [
+      8.24,
+      54.3,
+      138.42,
+      133.21
+    ],
+    "font_size": 21.31,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Chapter 2 Efficient Computation",
+    "target": "2장 효율적인 연산"
+  },
+  {
+    "id": "p20-b1",
+    "page": 20,
+    "bbox": [
+      7.69,
+      181.79,
+      220.3,
+      260.44
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "From an implementation standpoint, deep learning is about executing heavy computations with large amounts of data. The Graph Graph ics Pro Pro cess ing Units (GPUs ) have been instrumental in the success of the field by allowing such computations to be run on affordable hardware.",
+    "target": "구현 관점에서 딥러닝은 방대한 데이터에 대해 막대한 연산을 수행하는 일이다. <u>그래픽 처리 장치(GPU, Graphics Processing Units)</u>는 이러한 연산을 합리적인 가격의 하드웨어에서 실행할 수 있게 해 줌으로써 이 분야의 성공에 결정적인 역할을 했다."
+  },
+  {
+    "id": "p20-b2",
+    "page": 20,
+    "bbox": [
+      7.91,
+      272.47,
+      220.3,
+      337.58
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The importance of their use, and the resulting technical constraints on the computations that can be done efficiently, force the research in the field to constantly balance mathematical soundness and implementability of novel methods.",
+    "target": "GPU 활용의 중요성과 그에 따라 효율적으로 수행할 수 있는 연산에 가해지는 기술적 제약으로 인해, 이 분야의 연구는 새로운 방법론의 수학적 타당성과 구현 가능성 사이에서 끊임없이 균형을 맞춰야 한다."
+  },
+  {
+    "id": "p20-b3",
+    "page": 20,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "20",
+    "target": ""
+  },
+  {
+    "id": "p21-b0",
+    "page": 21,
+    "bbox": [
+      8.24,
+      14.2,
+      182.34,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "2.1 GPUs, TPUs, and batches",
+    "target": "2.1 GPU, TPU와 배치"
+  },
+  {
+    "id": "p21-b1",
+    "page": 21,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      145.64
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Graphics Processing Units were originally designed for real-time image synthesis, which requires highly parallel architectures that happen to be well suited for deep models. As their usage for AI has increased, GPUs have been equipped with dedicated ten ten sor cores cores , and deep-learning specialized chips such as Google’s Ten Ten sor Pro Pro cess ing Units Units Units (TPUs TPUs) have been developed.",
+    "target": "GPU는 원래 실시간 이미지 합성을 위해 설계되었으며, 이를 위해 필요한 고도 병렬 아키텍처가 우연히도 심층 모델에 매우 적합하다. AI 분야에서의 활용이 늘어나면서 GPU에는 전용 <u>텐서 코어(tensor cores)</u>가 탑재되었고, 구글의 <u>텐서 처리 장치(TPU, Tensor Processing Units)</u>와 같은 딥러닝 특화 칩도 개발되었다."
+  },
+  {
+    "id": "p21-b2",
+    "page": 21,
+    "bbox": [
+      7.86,
+      157.68,
+      219.65,
+      304.08
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A GPU possesses several thousand parallel units and its own fast memory. The limiting factor is usually not the number of computing units, but the read read -write op op erer erations tions to to toto mem mem ory . The slowest link is between the CPU memory and the GPU memory, and consequently one should avoid copying data across devices. Moreover, the structure of the GPU itself involves multiple levels of cache cache mem mem ory , which are smaller but faster, and computation should be organized to avoid copies between these different caches.",
+    "target": "GPU는 수천 개의 병렬 연산 장치와 자체 고속 메모리를 갖추고 있다. 보통 병목이 되는 요소는 연산 장치의 개수가 아니라 <u>메모리에 대한 읽기-쓰기 연산</u>이다. 가장 느린 구간은 CPU 메모리와 GPU 메모리 사이이므로 장치 간 데이터 복사는 피해야 한다. 나아가 GPU 내부 구조 자체도 더 작지만 더 빠른 여러 계층의 <u>캐시 메모리(cache memory)</u>로 이루어져 있으므로, 이러한 서로 다른 캐시 간의 복사를 피하도록 연산을 구성해야 한다."
+  },
+  {
+    "id": "p21-b3",
+    "page": 21,
+    "bbox": [
+      7.91,
+      316.11,
+      218.46,
+      394.76
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "This is achieved, in particular, by organizing the computation in batches batches ofof of sam sam ples that can fit entirely in the GPU memory and are processed in parallel. When an operator combines a sample and model parameters, both have to be moved to the cache memory near the actual computing",
+    "target": "이는 특히 GPU 메모리에 통째로 들어가 병렬로 처리될 수 있는 <u>샘플 배치(batches of samples)</u> 단위로 연산을 구성함으로써 달성된다. 어떤 연산자가 샘플과 모델 파라미터를 결합할 때는 둘 다 실제 연산 장치 가까운 캐시 메모리로 옮겨야"
+  },
+  {
+    "id": "p21-b4",
+    "page": 21,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "21",
+    "target": ""
+  },
+  {
+    "id": "p22-b0",
+    "page": 22,
+    "bbox": [
+      8.24,
+      16.18,
+      218.45,
+      81.29
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "units. Proceeding by batches allows for copying the model parameters only once, instead of doing it for each sample. In practice, a GPU processes a batch that fits in memory almost as quickly as it would process a single sample.",
+    "target": "한다. 배치 단위로 처리하면 샘플마다 모델 파라미터를 복사하는 대신 단 한 번만 복사하면 된다. 실제로 GPU는 메모리에 들어가는 배치 하나를 단일 샘플 하나와 거의 비슷한 속도로 처리한다."
+  },
+  {
+    "id": "p22-b1",
+    "page": 22,
+    "bbox": [
+      7.69,
+      93.32,
+      220.29,
+      199.07
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "A standard GPU has a theoretical peak peak per per for mance of 1013–1014 floating-point operations (FLOPs ) per second, and its memory typically ranges from 8 to 80 gigabytes. The standard FP32 encoding of float numbers is on 32 bits, but empirical results show that using encoding on 16 bits, or even less for some operands, does not degrade performance.",
+    "target": "표준 GPU의 이론적 <u>최대 성능(peak performance)</u>은 초당 10<sup>13</sup>–10<sup>14</sup>회의 부동소수점 연산(<u>FLOPs</u>)이며, 메모리 용량은 보통 8~80기가바이트 수준이다. 표준 FP32 부동소수점 인코딩은 32비트를 사용하지만, 실험 결과에 따르면 16비트 인코딩이나 일부 피연산자에 대해 그보다 적은 비트를 사용해도 성능이 저하되지 않는다."
+  },
+  {
+    "id": "p22-b2",
+    "page": 22,
+    "bbox": [
+      7.72,
+      211.1,
+      218.45,
+      235.56
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "We will come back in § 3.7 to the large size of",
+    "target": "심층 아키텍처의 거대한 규모에 대해서는 § 3.7에서 다시 다룬다."
+  },
+  {
+    "id": "p22-b3",
+    "page": 22,
+    "bbox": [
+      8.24,
+      224.65,
+      92.24,
+      235.56
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "deep architectures.",
+    "target": "",
+    "protected_reason": "merged_into_p22_b2"
+  },
+  {
+    "id": "p22-b4",
+    "page": 22,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "22",
+    "target": ""
+  },
+  {
+    "id": "p23-b0",
+    "page": 23,
+    "bbox": [
+      8.24,
+      14.2,
+      81.19,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "2.2 Tensors",
+    "target": "2.2 텐서"
+  },
+  {
+    "id": "p23-b1",
+    "page": 23,
+    "bbox": [
+      7.91,
+      39.89,
+      220.29,
+      118.55
+    ],
+    "font_size": 10.81,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "GPUs and deep learn ing frame works such as PyTorch or JAX manipulate the quantities to be processed by organizing them as ten ten sors , which are series of scalars arranged along several discrete axes. They are elements of RN1×···×ND that generalize the notion of vector and matrix.",
+    "target": "GPU와 PyTorch, JAX 같은 <u>딥러닝 프레임워크</u>는 처리할 양들을 여러 이산 축을 따라 배열된 스칼라의 모음인 <u>텐서(tensors)</u>로 구성해 다룬다. 텐서는 벡터와 행렬의 개념을 일반화한 ℝ<sup>N<sub>1</sub>×⋯×N<sub>D</sub></sup>의 원소이다."
+  },
+  {
+    "id": "p23-b2",
+    "page": 23,
+    "bbox": [
+      7.91,
+      130.58,
+      218.73,
+      195.68
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Tensors are used to represent both the signals to be processed, the train train able pa pa ram eters ters of the models, and the intermediate quantities they compute. The latter are called ac acac tititititititititititiva tions , in reference to neuronal activations.",
+    "target": "텐서는 처리할 신호, 모델의 <u>학습 가능한 파라미터</u>, 그리고 모델이 계산하는 중간값들을 모두 표현하는 데 사용된다. 이 중 중간값은 뉴런의 활성화에 빗대어 <u>활성화(activations)</u>라 불린다."
+  },
+  {
+    "id": "p23-b3",
+    "page": 23,
+    "bbox": [
+      7.69,
+      207.71,
+      220.29,
+      354.12
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "For instance, a time series is naturally encoded as a T ×D tensor, or, for historical reasons, as a D×T tensor, where T is its duration and D is the dimension of the feature representation at every time step, often referred to as the number of chan nels . Similarly, a 2D-structured signal can be represented as a D×H ×W tensor, where H and W are its height and width. An RGB image would correspond to D = 3, but the number of channels can grow up to several thousands in large models.",
+    "target": "예를 들어 시계열 데이터는 자연스럽게 <i>T</i> × <i>D</i> 텐서로, 혹은 역사적 이유로 <i>D</i> × <i>T</i> 텐서로 인코딩된다. 여기서 <i>T</i>는 지속 시간이고 <i>D</i>는 각 시점의 특징 표현 차원으로, 종종 <u>채널(channels)</u> 수라 불린다. 마찬가지로 2차원 구조의 신호는 <i>D</i> × <i>H</i> × <i>W</i> 텐서로 표현할 수 있으며, <i>H</i>와 <i>W</i>는 높이와 너비이다. RGB 이미지는 <i>D</i> = 3에 해당하지만, 대형 모델에서는 채널 수가 수천 개까지 늘어날 수 있다."
+  },
+  {
+    "id": "p23-b4",
+    "page": 23,
+    "bbox": [
+      7.86,
+      366.15,
+      220.3,
+      404.36
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Adding more dimensions allows for the representation of series of objects. For example, fifty RGB images of resolution 32×24 can be encoded as",
+    "target": "차원을 더 추가하면 여러 객체의 모음도 표현할 수 있다. 예를 들어 해상도가 32×24인 RGB 이미지 50장은 다음과 같이 인코딩할 수 있다:"
+  },
+  {
+    "id": "p23-b5",
+    "page": 23,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "23",
+    "target": ""
+  },
+  {
+    "id": "p24-b0",
+    "page": 24,
+    "bbox": [
+      8.24,
+      16.18,
+      119.39,
+      27.29
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "a 50×3×24×32 tensor.",
+    "target": "50×3×24×32 텐서."
+  },
+  {
+    "id": "p24-b1",
+    "page": 24,
+    "bbox": [
+      7.84,
+      39.12,
+      220.29,
+      171.97
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Deep learning libraries provide a large number of operations that encompass standard linear algebra, complex reshaping and extraction, and deep-learning specific operations, some of which we will see in Chapter 4. The implementation of tensors separates the shape representation from the storage layout of the coefficients in memory, which allows many reshaping, transposing, and extraction operations to be done without coefficient copying, hence extremely rapidly.",
+    "target": "딥러닝 라이브러리는 표준 선형대수, 복잡한 형태 변환과 추출, 그리고 4장에서 살펴볼 딥러닝 전용 연산에 이르기까지 방대한 연산을 제공한다. 텐서 구현은 형태(shape) 표현과 메모리 내 계수의 저장 배치를 분리하므로, 많은 형태 변환·전치·추출 연산을 계수 복사 없이 극도로 빠르게 수행할 수 있다."
+  },
+  {
+    "id": "p24-b2",
+    "page": 24,
+    "bbox": [
+      7.84,
+      184.0,
+      219.65,
+      235.56
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "In practice, virtually any computation can be decomposed into elementary tensor operations, which avoids non-parallel loops at the language level and poor memory management.",
+    "target": "실제로 거의 모든 연산은 기본 텐서 연산으로 분해할 수 있으며, 이를 통해 언어 수준의 비병렬 반복문과 비효율적인 메모리 관리를 피할 수 있다."
+  },
+  {
+    "id": "p24-b3",
+    "page": 24,
+    "bbox": [
+      8.24,
+      247.59,
+      220.29,
+      380.44
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Besides being convenient tools, tensors are instrumental in achieving computational efficiency. All the people involved in the development of an operational deep model, from the designers of the drivers, libraries, and models to those of the computers and chips, know that the data will be manipulated as tensors. The resulting constraints on locality and block decomposability enable all the actors in this chain to come up with optimal designs.",
+    "target": "텐서는 편리한 도구일 뿐만 아니라 연산 효율성을 달성하는 데 핵심적인 역할을 한다. 드라이버, 라이브러리, 모델 설계자부터 컴퓨터와 칩 설계자에 이르기까지, 실제 동작하는 심층 모델 개발에 참여하는 모든 이가 데이터가 텐서 형태로 다루어진다는 사실을 알고 있다. 그 결과로 생기는 지역성과 블록 분해 가능성 제약 덕분에 이 사슬의 모든 참여자가 최적의 설계를 이끌어 낼 수 있다."
+  },
+  {
+    "id": "p24-b4",
+    "page": 24,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "24",
+    "target": ""
+  }
+]
