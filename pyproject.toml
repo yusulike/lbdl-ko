@@ -1,0 +1,8 @@
+[project]
+name = "lbdl-ko"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "pymupdf>=2.2",
+    "pyyaml>=6.0.4",
+]
