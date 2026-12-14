@@ -14,6 +14,20 @@ from typing import Any
 import pymupdf
 
 ALLOWED_TAGS_RE = re.compile(r"<(/?)(u|b|i|sub|sup)>", re.IGNORECASE)
+CITATION_RE = re.compile(r"\[([^\]]+)\]")
+REF_RE = re.compile(r"(§\s*\d+(?:\.\d+)?|(?:그림|표|식)\s*\d+\.\d+)(?!\s*:)")
+
+
+def style_references(escaped_text: str) -> str:
+    """Color citation contents inside [...] and in-text section/figure/table/equation refs in hyperref blue."""
+    def _color_citation(m: re.Match[str]) -> str:
+        inner = m.group(1)
+        parts = [f'<span class="ref">{p.strip()}</span>' for p in inner.split(";")]
+        return "[" + "; ".join(parts) + "]"
+
+    out = CITATION_RE.sub(_color_citation, escaped_text)
+    out = REF_RE.sub(r'<span class="ref">\1</span>', out)
+    return out
 
 
 def sanitize_html_fragment(text: str) -> str:
@@ -21,10 +35,10 @@ def sanitize_html_fragment(text: str) -> str:
     tokens: list[str] = []
     pos = 0
     for m in ALLOWED_TAGS_RE.finditer(text):
-        tokens.append(html.escape(text[pos : m.start()]))
+        tokens.append(style_references(html.escape(text[pos : m.start()])))
         tokens.append(f"<{m.group(1)}{m.group(2).lower()}>")
         pos = m.end()
-    tokens.append(html.escape(text[pos:]))
+    tokens.append(style_references(html.escape(text[pos:])))
     return "".join(tokens)
 
 
@@ -70,11 +84,17 @@ def main() -> int:
     u {{
         text-decoration: underline;
     }}
+    .ref {{
+        color: #1a45b0;
+    }}
     """
 
     for page_num, items in sorted(by_page.items()):
         page = doc[page_num - 1]
-        saved_links = page.get_links()
+        saved_links = []
+        for lk in page.get_links():
+            lk_text = page.get_text("text", clip=lk["from"]).strip()
+            saved_links.append((lk, lk_text))
 
         # Pass 1: redact target bboxes with transparent fill; remove underlines covered by text bbox
         for rec in items:
@@ -87,14 +107,13 @@ def main() -> int:
             graphics=pymupdf.PDF_REDACT_LINE_ART_REMOVE_IF_COVERED,
         )
 
-        # Restore any internal/external links removed by redaction
         remaining_links = page.get_links()
-        if len(remaining_links) < len(saved_links):
-            remaining_rects = {tuple(round(v, 1) for v in lk["from"]) for lk in remaining_links}
-            for lk in saved_links:
-                key = tuple(round(v, 1) for v in lk["from"])
-                if key not in remaining_rects:
-                    page.insert_link(lk)
+        remaining_rects = {tuple(round(v, 1) for v in lk["from"]) for lk in remaining_links}
+        removed_links = [
+            (lk, lk_text)
+            for lk, lk_text in saved_links
+            if tuple(round(v, 1) for v in lk["from"]) not in remaining_rects
+        ]
 
         # Pass 2: insert Korean HTML text with automatic scaling
         for rec in items:
@@ -149,6 +168,26 @@ def main() -> int:
                         "base_size": base_size,
                     }
                 )
+
+        # Pass 3: restore & remap removed links to their new Korean text positions
+        used_rects: list[pymupdf.Rect] = []
+        for lk, lk_text in removed_links:
+            new_rect = None
+            if lk_text:
+                candidates = page.search_for(lk_text)
+                # Prefer an unused candidate closest vertically to the original link
+                orig_y = lk["from"].y0
+                candidates = [
+                    c for c in candidates
+                    if not any(abs(c.x0 - u.x0) < 2 and abs(c.y0 - u.y0) < 2 for u in used_rects)
+                ]
+                if candidates:
+                    new_rect = min(candidates, key=lambda c: abs(c.y0 - orig_y))
+                    used_rects.append(new_rect)
+            if new_rect is not None:
+                lk = dict(lk)
+                lk["from"] = new_rect
+            page.insert_link(lk)
 
     if font_regular_path.suffix.lower() == ".ttf" and font_bold_path.suffix.lower() == ".ttf":
         doc.subset_fonts()

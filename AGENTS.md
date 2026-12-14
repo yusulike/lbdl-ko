@@ -12,10 +12,14 @@
 - 고유 약어·모델명(`ReLU`, `SGD`, `Adam`, `ResNet-50`, `GPT`, `ViT` 등 `glossary.yml`의 `keep_as_is`)은 원형을 유지한다.
 - 인용(`[Author et al., YYYY]`), 절 참조(`§ X.Y`), 그림/표 번호(`Figure 1.1` → `그림 1.1`, `Table 3.1` → `표 3.1`)의 번호 체계는 무손실 보존한다.
 
-## 3. 수식·도식 보호 규칙
-- **1단계 보수적 보호**: 수식 전용 폰트(`CMMI*`, `CMR*`, `CMSY*`, `CMEX*`, `CMSS*`, `MSBM*`, `STIX*`, `dsrom*`)가 포함된 블록은 `has_inline_math: true`, `allow_replace: false`로 유지해 기호 유실을 방지한다.
-- **도식(TikZ) 내부 텍스트**: 긴 설명 구문은 번역 대상에 포함하되, 짧은 약어·변수(`X`, `Y`, `Q`, `K`, `V`, `Linear`, `p=2` 등)는 `allow_replace: false`로 보호한다.
-- **Redaction 보호**: `add_redact_annot`는 `fill=False`(투명 배경)를 기본으로 사용하고, `apply_redactions`는 반드시 `images=PDF_REDACT_IMAGE_NONE`, `graphics=PDF_REDACT_LINE_ART_NONE`을 유지한다.
+## 3. 수식·도식·서식 보호 규칙
+- **디스플레이 수식·표·회전 축 보호**: 별도 줄 디스플레이 수식, 표 본체(예: 표 3.1), 세로 회전 축 라벨은 `allow_replace: false`로 원본을 유지한다.
+- **인라인 수식 본문 한글화 (2단계)**: 본문 문단 안에 짧은 변수(`x_n`, `w*`, `L(w)`, `ℝ^K` 등)만 섞인 경우 `insert_htmlbox`의 `<i>`, `<sub>`, `<sup>` 태그로 자연스럽게 한글화한다.
+- **핵심 용어 밑줄 & 참조 링크**:
+  - 원문 강조 밑줄은 `redact_rect` 하단 `+2.5pt` 확장 및 `graphics=PDF_REDACT_LINE_ART_REMOVE_IF_COVERED`로 제거하고, 한글 핵심 용어에 `<u>...</u>` 태그로 밑줄을 재현한다.
+  - 인용(`[Author et al., YYYY]` 내부 저자+연도)과 본문 내 참조(`§ X.Y`, `그림 X.Y`, `표 X.Y`, `식 X.Y` — 캡션 머리 `표 3.1:` 제외)는 파란색(`#1a45b0`)으로 표시하고, redaction으로 제거된 링크 annotation은 새 한글 위치로 자동 재매핑한다.
+- **도식(TikZ) 내부 텍스트**: 긴 설명 구문은 번역하되, 짧은 약어·변수(`X`, `Y`, `Q`, `K`, `V`, `Linear`, `p=2` 등)는 `allow_replace: false`로 보호한다.
+- **폰트 및 Redaction 보호**: PyMuPDF 글자 깨짐 방지를 위해 반드시 **정적 TrueType(`.ttf`)** 폰트(`vendor/NotoSansKR-Regular.ttf`, `vendor/NotoSansKR-Bold.ttf`)를 사용한다(CID-keyed `.otf` 금지). `add_redact_annot`는 `fill=False`, `apply_redactions`는 `images=PDF_REDACT_IMAGE_NONE`을 유지한다.
 
 ## 4. 빌드 및 QA 검증
 - 모든 변경 후 아래 명령으로 빌드 및 QA를 실행해 종료 코드 `0`을 확인한다.
@@ -23,8 +27,8 @@
   uv run python src/build_pdf.py \
     --pdf vendor/lbdl.pdf \
     --in translations/*.json \
-    --font vendor/NotoSansKR-Regular.otf \
-    --font-bold vendor/NotoSansKR-Bold.otf \
+    --font vendor/NotoSansKR-Regular.ttf \
+    --font-bold vendor/NotoSansKR-Bold.ttf \
     --report dist/build_report.json \
     --out dist/lbdl-ko.pdf
 
@@ -32,6 +36,9 @@
     --orig vendor/lbdl.pdf \
     --built dist/lbdl-ko.pdf \
     --report dist/build_report.json \
-    --trans translations/*.json
+    --trans translations/*.json \
+    --render-pages <대표_페이지> \
+    --render-dir dist/qa
   ```
+- **시각 비교 QA 필수**: 텍스트 기반 QA(`[PASS]`) 통과만으로 완료를 선언하지 않는다. 반드시 최신 빌드 기준으로 생성된 `dist/qa/compare_pXXX.png`(원본 왼쪽 vs 번역본 오른쪽)를 직접 열어 글자 깨짐, 잔여 밑줄, 인용/참조 파란색 표시, 레이아웃 이상 여부를 확인한다.
 - 축소 배율이 `0.62` 미만인 블록이 장당 다수 발생하면 임의로 더 줄이지 말고 해당 페이지 목록을 보고한다.

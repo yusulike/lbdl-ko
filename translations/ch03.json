@@ -1,0 +1,4361 @@
+[
+  {
+    "id": "p25-b0",
+    "page": 25,
+    "bbox": [
+      8.24,
+      54.3,
+      91.1,
+      103.32
+    ],
+    "font_size": 18.7,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Chapter 3 Training",
+    "target": "3장 훈련"
+  },
+  {
+    "id": "p25-b1",
+    "page": 25,
+    "bbox": [
+      7.69,
+      151.9,
+      220.29,
+      203.9
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "As introduced in § 1.1, training a model consists of minimizing a loss ℒ(w) which reflects the performance of the predictor f(·;w) on a train train ing set set 𝒟.",
+    "target": "§ 1.1에서 소개했듯이 모델을 훈련하는 것은 훈련 집합 <i>D</i>에서 예측기 <i>f</i>(·; <i>w</i>)의 성능을 반영하는 손실 <i>L</i>(<i>w</i>)를 최소화하는 과정이다."
+  },
+  {
+    "id": "p25-b2",
+    "page": 25,
+    "bbox": [
+      8.24,
+      215.49,
+      218.73,
+      280.59
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Since models are usually extremely complex, and their performance is directly related to how well the loss is minimized, this minimization is a key challenge, which involves both computational and mathematical difficulties.",
+    "target": "모델은 대개 극도로 복잡하고 모델의 성능이 손실을 얼마나 잘 최소화하느냐에 직결되므로, 이러한 최소화는 연산적·수학적 난제를 모두 수반하는 핵심 과제이다."
+  },
+  {
+    "id": "p25-b3",
+    "page": 25,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "25",
+    "target": ""
+  },
+  {
+    "id": "p26-b0",
+    "page": 26,
+    "bbox": [
+      8.24,
+      14.2,
+      74.65,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "3.1 Losses",
+    "target": "3.1 손실 함수"
+  },
+  {
+    "id": "p26-b1",
+    "page": 26,
+    "bbox": [
+      7.91,
+      39.89,
+      218.46,
+      77.9
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The example of the mean squared erer error from Equation 1.1 is a standard loss for predicting a continuous value.",
+    "target": "식 1.1의 <u>평균 제곱 오차(mean squared error)</u>는 연속값을 예측할 때 사용하는 표준 손실 함수이다."
+  },
+  {
+    "id": "p26-b2",
+    "page": 26,
+    "bbox": [
+      7.97,
+      89.93,
+      220.29,
+      168.58
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "For density modeling, the standard loss is the likelihood of the data. If f(x;w) is to be interpreted as a normalized log-probability or logdensity, the loss is the opposite of the sum of its values over training samples, which corresponds to the likelihood of the data-set.",
+    "target": "밀도 모델링의 표준 손실 함수는 데이터의 가능도이다. <i>f</i>(<i>x</i>; <i>w</i>)를 정규화된 로그 확률 또는 로그 밀도로 해석한다면, 손실은 훈련 샘플 전체에 대한 그 값의 합에 음수를 취한 것이며 이는 데이터셋의 가능도에 해당한다."
+  },
+  {
+    "id": "p26-b3",
+    "page": 26,
+    "bbox": [
+      8.24,
+      185.47,
+      75.08,
+      197.43
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Cross-entropy",
+    "target": "교차 엔트로피"
+  },
+  {
+    "id": "p26-b4",
+    "page": 26,
+    "bbox": [
+      7.69,
+      208.03,
+      220.29,
+      273.13
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "For clas clas sisisisisisisisisisisifififififififififififica caca tion , the usual strategy is that the output of the model is a vector with one component f(x;w)y per class y, interpreted as the logarithm of a non-normalized probability, or logit logit.",
+    "target": "<u>분류(classification)</u>에서 일반적인 전략은 모델의 출력이 각 클래스 <i>y</i>당 하나의 성분 <i>f</i>(<i>x</i>; <i>w</i>)<sub>y</sub>를 갖는 벡터가 되도록 하는 것이며, 이는 정규화되지 않은 확률의 로그, 즉 <u>로짓(logit)</u>으로 해석된다."
+  },
+  {
+    "id": "p26-b5",
+    "page": 26,
+    "bbox": [
+      7.72,
+      285.16,
+      220.3,
+      323.17
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "With X the input signal and Y the class to pre-",
+    "target": "입력 신호를 <i>X</i>, 예측할 클래스를 <i>Y</i>라 하면, <i>f</i>로부터 <u>사후 확률(posterior probabilities)</u>의 추정치를 다음과 같이 계산할 수 있다:"
+  },
+  {
+    "id": "p26-b6",
+    "page": 26,
+    "bbox": [
+      8.24,
+      298.71,
+      218.45,
+      323.17
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "dict, we can then compute from f an estimate of the pos pos tetetete tete terior prob prob abil bil ities ties ties:",
+    "target": ""
+  },
+  {
+    "id": "p26-b7",
+    "page": 26,
+    "bbox": [
+      27.68,
+      335.17,
+      185.5,
+      360.66
+    ],
+    "font_size": 10.79,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ˆP(Y = y | X = x) = expf(x;w)y P",
+    "target": ""
+  },
+  {
+    "id": "p26-b8",
+    "page": 26,
+    "bbox": [
+      133.47,
+      350.09,
+      193.95,
+      364.22
+    ],
+    "font_size": 10.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "z expf(x;w)z",
+    "target": ""
+  },
+  {
+    "id": "p26-b9",
+    "page": 26,
+    "bbox": [
+      195.98,
+      342.61,
+      199.01,
+      353.51
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": ".",
+    "target": ""
+  },
+  {
+    "id": "p26-b10",
+    "page": 26,
+    "bbox": [
+      7.91,
+      372.56,
+      220.13,
+      397.02
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "This expression is generally called the soft soft max , or more adequately, the sof targmax argmax , of the logits.",
+    "target": "이 식은 일반적으로 로짓의 <u>소프트맥스(softmax)</u>, 또는 더 정확하게는 <u>softargmax</u>라 불린다."
+  },
+  {
+    "id": "p26-b11",
+    "page": 26,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "26",
+    "target": ""
+  },
+  {
+    "id": "p27-b0",
+    "page": 27,
+    "bbox": [
+      7.69,
+      16.18,
+      220.3,
+      67.74
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "To be consistent with this interpretation, the model should be trained to maximize the probability of the true classes, hence to minimize the cross cross-en tropy tropy, expressed as:",
+    "target": "이러한 해석과 일관되도록 모델은 실제 클래스의 확률을 최대화하도록, 즉 다음과 같이 표현되는 <u>교차 엔트로피(cross-entropy)</u>를 최소화하도록 훈련되어야 한다:"
+  },
+  {
+    "id": "p27-b1",
+    "page": 27,
+    "bbox": [
+      16.16,
+      84.34,
+      80.34,
+      103.62
+    ],
+    "font_size": 10.32,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ℒce(w) = −1",
+    "target": ""
+  },
+  {
+    "id": "p27-b2",
+    "page": 27,
+    "bbox": [
+      72.63,
+      99.2,
+      81.4,
+      110.11
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N",
+    "target": ""
+  },
+  {
+    "id": "p27-b3",
+    "page": 27,
+    "bbox": [
+      84.79,
+      80.38,
+      100.55,
+      100.11
+    ],
+    "font_size": 9.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N X",
+    "target": ""
+  },
+  {
+    "id": "p27-b4",
+    "page": 27,
+    "bbox": [
+      84.69,
+      106.97,
+      100.65,
+      114.94
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "n=1",
+    "target": ""
+  },
+  {
+    "id": "p27-b5",
+    "page": 27,
+    "bbox": [
+      104.29,
+      88.96,
+      210.53,
+      104.12
+    ],
+    "font_size": 10.54,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "log ˆP(Y = yn | X = xn)",
+    "target": ""
+  },
+  {
+    "id": "p27-b6",
+    "page": 27,
+    "bbox": [
+      52.35,
+      122.55,
+      71.85,
+      140.83
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "= 1",
+    "target": ""
+  },
+  {
+    "id": "p27-b7",
+    "page": 27,
+    "bbox": [
+      64.15,
+      137.41,
+      72.92,
+      148.32
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N",
+    "target": ""
+  },
+  {
+    "id": "p27-b8",
+    "page": 27,
+    "bbox": [
+      76.31,
+      118.59,
+      92.06,
+      138.31
+    ],
+    "font_size": 9.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N X",
+    "target": ""
+  },
+  {
+    "id": "p27-b9",
+    "page": 27,
+    "bbox": [
+      76.21,
+      145.18,
+      92.16,
+      153.15
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "n=1",
+    "target": ""
+  },
+  {
+    "id": "p27-b10",
+    "page": 27,
+    "bbox": [
+      95.8,
+      122.48,
+      192.76,
+      147.98
+    ],
+    "font_size": 10.27,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "−log expf(xn;w)yn P",
+    "target": ""
+  },
+  {
+    "id": "p27-b11",
+    "page": 27,
+    "bbox": [
+      95.8,
+      137.41,
+      201.05,
+      166.54
+    ],
+    "font_size": 8.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "z expf(xn;w)z | {z } Lce(f(xn;w),yn)",
+    "target": ""
+  },
+  {
+    "id": "p27-b12",
+    "page": 27,
+    "bbox": [
+      201.96,
+      129.93,
+      204.99,
+      140.83
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": ".",
+    "target": ""
+  },
+  {
+    "id": "p27-b13",
+    "page": 27,
+    "bbox": [
+      8.24,
+      181.25,
+      83.19,
+      193.21
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Contrastive loss",
+    "target": "대조 손실"
+  },
+  {
+    "id": "p27-b14",
+    "page": 27,
+    "bbox": [
+      7.84,
+      203.81,
+      220.29,
+      350.21
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "In certain setups, even though the value to be predicted is continuous, the supervision takes the form of ranking constraints. The typical domain where this is the case is met met ric learn learn ing , where the objective is to learn a measure of distance between samples such that a sample xa from a certain semantic class is closer to any sample xb of the same class than to any sample xc from another class. For instance, xa and xb can be two pictures of a certain person, and xc a picture of someone else.",
+    "target": "어떤 설정에서는 예측할 값이 연속적이더라도 지도 신호가 순위 제약 형태로 주어진다. 대표적인 분야가 <u>거리 학습(metric learning)</u>으로, 목표는 특정 의미적 클래스에 속한 샘플 <i>x</i><sub>a</sub>가 다른 클래스의 샘플 <i>x</i><sub>c</sub>보다 같은 클래스의 임의의 샘플 <i>x</i><sub>b</sub>에 더 가깝도록 샘플 간 거리 척도를 학습하는 것이다. 예를 들어 <i>x</i><sub>a</sub>와 <i>x</i><sub>b</sub>는 특정 인물의 두 사진이고 <i>x</i><sub>c</sub>는 다른 사람의 사진일 수 있다."
+  },
+  {
+    "id": "p27-b15",
+    "page": 27,
+    "bbox": [
+      7.91,
+      362.24,
+      220.29,
+      401.59
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The standard approach for such cases is to minimize a con trastive loss , in that case, for instance, the sum over triplets (xa,xb,xc), such",
+    "target": "이러한 경우의 표준 접근법은 <u>대조 손실(contrastive loss)</u>을 최소화하는 것이다. 예를 들어 <i>y</i><sub>a</sub> = <i>y</i><sub>b</sub> ≠ <i>y</i><sub>c</sub>인 삼중쌍 (<i>x</i><sub>a</sub>, <i>x</i><sub>b</sub>, <i>x</i><sub>c</sub>)에 대해 다음 값의 합을 최소화한다:"
+  },
+  {
+    "id": "p27-b16",
+    "page": 27,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "27",
+    "target": ""
+  },
+  {
+    "id": "p28-b0",
+    "page": 28,
+    "bbox": [
+      8.24,
+      16.18,
+      97.51,
+      29.07
+    ],
+    "font_size": 10.39,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "that ya = yb̸ = yc, of",
+    "target": ""
+  },
+  {
+    "id": "p28-b1",
+    "page": 28,
+    "bbox": [
+      26.51,
+      40.75,
+      200.18,
+      52.93
+    ],
+    "font_size": 10.53,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "max(0,1−f(xa,xc;w)+f(xa,xb;w)).",
+    "target": ""
+  },
+  {
+    "id": "p28-b2",
+    "page": 28,
+    "bbox": [
+      7.91,
+      65.2,
+      218.45,
+      90.99
+    ],
+    "font_size": 10.79,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "This quantity will be strictly positive unless f(xa,xc;w) ≥1+f(xa,xb;w).",
+    "target": "이 양은 <i>f</i>(<i>x</i><sub>a</sub>, <i>x</i><sub>c</sub>; <i>w</i>) ≥ 1 + <i>f</i>(<i>x</i><sub>a</sub>, <i>x</i><sub>b</sub>; <i>w</i>)가 아닌 한 엄격히 양수가 된다."
+  },
+  {
+    "id": "p28-b3",
+    "page": 28,
+    "bbox": [
+      8.24,
+      106.54,
+      102.92,
+      118.5
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Engineering the loss",
+    "target": "손실 함수 설계"
+  },
+  {
+    "id": "p28-b4",
+    "page": 28,
+    "bbox": [
+      7.84,
+      129.1,
+      220.3,
+      248.4
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Usually, the loss minimized during training is not the actual quantity one wants to optimize ultimately, but a proxy for which finding the best model parameters is easier. For instance, cross-entropy is the standard loss for classification, even though the actual performance measure is a classification error rate, because the latter has no informative gradient, a key requirement as we will see in § 3.3.",
+    "target": "보통 훈련 중에 최소화하는 손실은 궁극적으로 최적화하려는 실제 지표 그 자체가 아니라, 최적 모델 파라미터를 찾기 더 쉬운 대리(proxy) 지표이다. 예를 들어 실제 성능 척도는 분류 오차율이지만, 분류 오차율은 § 3.3에서 볼 핵심 요건인 유의미한 기울기가 없으므로 분류의 표준 손실로 교차 엔트로피를 사용한다."
+  },
+  {
+    "id": "p28-b5",
+    "page": 28,
+    "bbox": [
+      8.24,
+      260.43,
+      218.46,
+      298.44
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "It is also possible to add terms to the loss that depend on the trainable parameters of the model themselves to favor certain configurations.",
+    "target": "특정 파라미터 구성을 선호하도록 모델의 학습 가능한 파라미터 자체에 의존하는 항을 손실에 추가할 수도 있다."
+  },
+  {
+    "id": "p28-b6",
+    "page": 28,
+    "bbox": [
+      7.91,
+      310.47,
+      220.29,
+      402.67
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The weight de cay regularization, for instance, consists of adding to the loss a term proportional to the sum of the squared parameters. This can be interpreted as having a Gaussian Bayesian prior on the parameters, which favors smaller values and thereby reduces the influence of the data. This degrades performance on the train-",
+    "target": "예를 들어 <u>가중치 감쇠(weight decay)</u> 정규화는 파라미터 제곱합에 비례하는 항을 손실에 더하는 방식이다. 이는 파라미터에 가우시안 베이즈 사전 분포를 두는 것으로 해석할 수 있으며, 더 작은 값을 선호함으로써 데이터의 영향을 줄인다. 이는 훈련"
+  },
+  {
+    "id": "p28-b7",
+    "page": 28,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "28",
+    "target": ""
+  },
+  {
+    "id": "p29-b0",
+    "page": 29,
+    "bbox": [
+      8.24,
+      16.18,
+      220.29,
+      54.19
+    ],
+    "font_size": 11.01,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "ing set, but reduces the gap between the performance in training and that on new, unseen data.",
+    "target": "집합에서의 성능은 떨어뜨리지만, 훈련 성능과 새롭고 보지 못한 데이터에서의 성능 간 격차를 줄여 준다."
+  },
+  {
+    "id": "p29-b1",
+    "page": 29,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "29",
+    "target": ""
+  },
+  {
+    "id": "p30-b0",
+    "page": 30,
+    "bbox": [
+      8.24,
+      14.2,
+      164.37,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "3.2 Autoregressive models",
+    "target": "3.2 자기회귀 모델"
+  },
+  {
+    "id": "p30-b1",
+    "page": 30,
+    "bbox": [
+      7.69,
+      39.89,
+      220.3,
+      91.45
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A key class of methods, particularly for dealing with discrete sequences in natural language processing and computer vision, are the au au tore gres sive mod mod els els.",
+    "target": "특히 자연어 처리와 컴퓨터 비전에서 이산 시퀀스를 다루는 핵심 방법론군 중 하나가 <u>자기회귀 모델(autoregressive models)</u>이다."
+  },
+  {
+    "id": "p30-b2",
+    "page": 30,
+    "bbox": [
+      8.24,
+      108.34,
+      155.18,
+      120.29
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The chain rule for probabilities",
+    "target": "확률의 연쇄 법칙"
+  },
+  {
+    "id": "p30-b3",
+    "page": 30,
+    "bbox": [
+      8.24,
+      130.89,
+      220.29,
+      155.35
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Such models put to use the chain rule from probability theory:",
+    "target": "이러한 모델은 확률론의 연쇄 법칙을 활용한다:"
+  },
+  {
+    "id": "p30-b4",
+    "page": 30,
+    "bbox": [
+      13.63,
+      169.15,
+      181.01,
+      181.75
+    ],
+    "font_size": 10.23,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "P(X1 = x1,X2 = x2,...,XT = xT ) =",
+    "target": ""
+  },
+  {
+    "id": "p30-b5",
+    "page": 30,
+    "bbox": [
+      23.93,
+      185.69,
+      78.4,
+      198.23
+    ],
+    "font_size": 10.17,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "P(X1 = x1)",
+    "target": ""
+  },
+  {
+    "id": "p30-b6",
+    "page": 30,
+    "bbox": [
+      14.84,
+      202.08,
+      123.74,
+      214.77
+    ],
+    "font_size": 10.13,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×P(X2 = x2 | X1 = x1)",
+    "target": ""
+  },
+  {
+    "id": "p30-b7",
+    "page": 30,
+    "bbox": [
+      23.02,
+      218.76,
+      33.94,
+      229.67
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "...",
+    "target": ""
+  },
+  {
+    "id": "p30-b8",
+    "page": 30,
+    "bbox": [
+      14.84,
+      235.16,
+      213.07,
+      247.9
+    ],
+    "font_size": 9.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "×P(XT = xT | X1 = x1,...,XT−1 = xT−1).",
+    "target": ""
+  },
+  {
+    "id": "p30-b9",
+    "page": 30,
+    "bbox": [
+      7.86,
+      269.0,
+      220.29,
+      320.76
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Although this decomposition is valid for a random sequence of any type, it is particularly efficient when the signal of interest is a sequence of to toto kens kens from a finite vo vo cab ulary lary {1,...,K}.",
+    "target": "이 분해는 임의의 확률 시퀀스에 대해 성립하지만, 특히 관심 신호가 유한한 <u>어휘(vocabulary)</u> {1, …, <i>K</i>}에서 추출된 <u>토큰(tokens)</u> 시퀀스일 때 매우 효율적이다."
+  },
+  {
+    "id": "p30-b10",
+    "page": 30,
+    "bbox": [
+      7.72,
+      332.59,
+      220.29,
+      385.34
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "With the convention that the additional token ∅",
+    "target": "추가 토큰 ∅이 '알 수 없는' 값을 나타낸다는 규약을 두면, 사건 {<i>X</i><sub>1</sub> = <i>x</i><sub>1</sub>, …, <i>X</i><sub>t</sub> = <i>x</i><sub>t</sub>}를 벡터 (<i>x</i><sub>1</sub>, …, <i>x</i><sub>t</sub>, ∅, …, ∅)로 표현할 수 있다."
+  },
+  {
+    "id": "p30-b11",
+    "page": 30,
+    "bbox": [
+      7.97,
+      346.14,
+      220.29,
+      385.34
+    ],
+    "font_size": 10.81,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "stands for an “unknown” quantity, we can represent the event {X1 = x1,...,Xt = xt} as the vector (x1,...,xt,∅,...,∅).",
+    "target": ""
+  },
+  {
+    "id": "p30-b12",
+    "page": 30,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "30",
+    "target": ""
+  },
+  {
+    "id": "p31-b0",
+    "page": 31,
+    "bbox": [
+      7.91,
+      16.18,
+      71.39,
+      27.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Then, a model",
+    "target": "그러면 모델"
+  },
+  {
+    "id": "p31-b1",
+    "page": 31,
+    "bbox": [
+      59.78,
+      31.88,
+      165.85,
+      47.43
+    ],
+    "font_size": 10.56,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f : {∅,1,...,K}T →RK",
+    "target": ""
+  },
+  {
+    "id": "p31-b2",
+    "page": 31,
+    "bbox": [
+      7.84,
+      56.47,
+      218.66,
+      82.56
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "which, given such an input, computes a vector lt of K log its its corresponding to",
+    "target": "은 이러한 입력이 주어졌을 때 다음에 해당하는 <i>K</i>개의 <u>로짓(logits)</u> 벡터 <i>l</i><sub>t</sub>를 계산하여,"
+  },
+  {
+    "id": "p31-b3",
+    "page": 31,
+    "bbox": [
+      36.44,
+      87.61,
+      190.25,
+      102.91
+    ],
+    "font_size": 9.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ˆP(Xt | X1 = x1,...,Xt−1 = xt−1),",
+    "target": ""
+  },
+  {
+    "id": "p31-b4",
+    "page": 31,
+    "bbox": [
+      8.24,
+      110.31,
+      218.45,
+      134.76
+    ],
+    "font_size": 11.0,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "allows to sample one token given the previous ones.",
+    "target": "이전 토큰들이 주어졌을 때 다음 토큰 하나를 샘플링할 수 있게 한다."
+  },
+  {
+    "id": "p31-b5",
+    "page": 31,
+    "bbox": [
+      7.91,
+      146.8,
+      220.3,
+      211.9
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The chain rule ensures that by sampling T tokens xt, one at a time given the previously sampled x1,...,xt−1, we get a sequence that follows the joint distribution. This is an au au tore gres sive generative model.",
+    "target": "연쇄 법칙에 따라 이전에 샘플링된 <i>x</i><sub>1</sub>, …, <i>x</i><sub>t−1</sub>이 주어졌을 때 <i>T</i>개의 토큰 <i>x</i><sub>t</sub>를 하나씩 차례로 샘플링하면 결합 분포를 따르는 시퀀스를 얻을 수 있다. 이것이 바로 <u>자기회귀(autoregressive)</u> 생성 모델이다."
+  },
+  {
+    "id": "p31-b6",
+    "page": 31,
+    "bbox": [
+      7.91,
+      223.93,
+      220.29,
+      261.94
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Training such a model can be done by minimizing the sum across training sequences and time steps of the cross cross cross-en tropy loss loss",
+    "target": "이러한 모델의 훈련은 훈련 시퀀스와 시점 전체에 걸쳐 다음 <u>교차 엔트로피 손실(cross-entropy loss)</u>의 합을 최소화함으로써 수행할 수 있으며,"
+  },
+  {
+    "id": "p31-b7",
+    "page": 31,
+    "bbox": [
+      35.81,
+      271.38,
+      50.76,
+      283.28
+    ],
+    "font_size": 8.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "Lce",
+    "target": ""
+  },
+  {
+    "id": "p31-b8",
+    "page": 31,
+    "bbox": [
+      51.26,
+      270.39,
+      56.25,
+      281.29
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0000",
+    "target": ""
+  },
+  {
+    "id": "p31-b9",
+    "page": 31,
+    "bbox": [
+      56.26,
+      271.24,
+      182.36,
+      283.28
+    ],
+    "font_size": 10.36,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f(x1,...,xt−1,∅,...,∅;w),xt",
+    "target": ""
+  },
+  {
+    "id": "p31-b10",
+    "page": 31,
+    "bbox": [
+      182.85,
+      270.39,
+      187.85,
+      281.29
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0001",
+    "target": ""
+  },
+  {
+    "id": "p31-b11",
+    "page": 31,
+    "bbox": [
+      187.85,
+      271.38,
+      190.88,
+      282.29
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": ",",
+    "target": ""
+  },
+  {
+    "id": "p31-b12",
+    "page": 31,
+    "bbox": [
+      7.84,
+      291.32,
+      218.46,
+      316.98
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "which is formally equivalent to maximizing the likelihood of the true xts.",
+    "target": "이는 형식적으로 실제 <i>x</i><sub>t</sub>들의 가능도를 최대화하는 것과 동치이다."
+  },
+  {
+    "id": "p31-b13",
+    "page": 31,
+    "bbox": [
+      7.91,
+      327.81,
+      220.3,
+      406.47
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The value that is classically monitored is not the cross-entropy itself, but the per per plex ity , which is defined as the exponential of the cross-entropy. It corresponds to the number of values of a uniform distribution with the same entropy, which is generally more interpretable.",
+    "target": "전통적으로 모니터링하는 값은 교차 엔트로피 자체가 아니라 교차 엔트로피의 지수 값으로 정의되는 <u>혼잡도(perplexity)</u>이다. 이는 같은 엔트로피를 갖는 균등 분포의 값 개수에 해당하므로 일반적으로 해석하기가 더 쉽다."
+  },
+  {
+    "id": "p31-b14",
+    "page": 31,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "31",
+    "target": ""
+  },
+  {
+    "id": "p32-b0",
+    "page": 32,
+    "bbox": [
+      79.44,
+      95.68,
+      203.37,
+      104.99
+    ],
+    "font_size": 7.37,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "x1 x2 ... xT −2 xT −1",
+    "target": ""
+  },
+  {
+    "id": "p32-b1",
+    "page": 32,
+    "bbox": [
+      55.37,
+      15.58,
+      196.46,
+      24.89
+    ],
+    "font_size": 7.57,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "l1 l2 l3 ... lT −1 lT",
+    "target": ""
+  },
+  {
+    "id": "p32-b2",
+    "page": 32,
+    "bbox": [
+      26.46,
+      55.63,
+      30.93,
+      64.6
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f",
+    "target": ""
+  },
+  {
+    "id": "p32-b3",
+    "page": 32,
+    "bbox": [
+      8.24,
+      116.16,
+      219.54,
+      210.33
+    ],
+    "font_size": 9.94,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 3.1: An autoregressive model f is causal if a time step xt of the input sequence modulates the predicted logits ls only if s > t, as depicted by the blue arrows. This allows computing the distributions at all the time steps in one pass during training. During sampling, however, the lt and xt are computed sequentially, the latter sampled with the former, as depicted by the red arrows.",
+    "target": "그림 3.1: 자기회귀 모델 <i>f</i>가 입력 시퀀스의 시점 <i>x</i><sub>t</sub>가 <i>s</i> > <i>t</i>일 때만 예측 로짓 <i>l</i><sub>s</sub>에 영향을 미치면(파란 화살표) 인과적(causal)이라 한다. 이를 통해 훈련 중 한 번의 패스로 모든 시점의 분포를 계산할 수 있다. 그러나 샘플링 시에는 <i>l</i><sub>t</sub>와 <i>x</i><sub>t</sub>를 순차적으로 계산하며 <i>l</i><sub>t</sub>로부터 <i>x</i><sub>t</sub>를 샘플링한다(빨간 화살표)."
+  },
+  {
+    "id": "p32-b4",
+    "page": 32,
+    "bbox": [
+      8.24,
+      233.37,
+      77.41,
+      245.32
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Causal models",
+    "target": "인과적 모델"
+  },
+  {
+    "id": "p32-b5",
+    "page": 32,
+    "bbox": [
+      7.91,
+      255.92,
+      220.3,
+      321.03
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The training procedure we just described requires a different input for each t, and the bulk of the computation done for t < t′ is repeated for t′. This is extremely inefficient since T is often of the order of hundreds or thousands.",
+    "target": "방금 설명한 훈련 절차는 각 <i>t</i>마다 서로 다른 입력을 필요로 하므로, <i>t</i> < <i>t</i>′에 대해 수행된 연산의 상당 부분이 <i>t</i>′에서 반복된다. <i>T</i>가 종종 수백에서 수천에 달하므로 이는 극도로 비효율적이다."
+  },
+  {
+    "id": "p32-b6",
+    "page": 32,
+    "bbox": [
+      7.91,
+      333.06,
+      218.45,
+      372.75
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The standard strategy to address this issue is to design a model f that predicts all the vectors of logits l1,...,lT at once, that is:",
+    "target": "이 문제를 해결하는 표준 전략은 모든 로짓 벡터 <i>l</i><sub>1</sub>, …, <i>l</i><sub>T</sub>를 한 번에 예측하는 모델 <i>f</i>를 설계하는 것이다:"
+  },
+  {
+    "id": "p32-b7",
+    "page": 32,
+    "bbox": [
+      56.62,
+      380.22,
+      170.07,
+      395.78
+    ],
+    "font_size": 10.26,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f : {1,...,K}T →RT×K,",
+    "target": ""
+  },
+  {
+    "id": "p32-b8",
+    "page": 32,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "32",
+    "target": ""
+  },
+  {
+    "id": "p33-b0",
+    "page": 33,
+    "bbox": [
+      8.24,
+      16.18,
+      218.45,
+      55.38
+    ],
+    "font_size": 10.73,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "but with a computational structure such that the computed logits lt for xt depend only on the input values x1,...,xt−1.",
+    "target": "단, <i>x</i><sub>t</sub>에 대해 계산된 로짓 <i>l</i><sub>t</sub>가 입력값 <i>x</i><sub>1</sub>, …, <i>x</i><sub>t−1</sub>에만 의존하도록 연산 구조를 설계한다."
+  },
+  {
+    "id": "p33-b1",
+    "page": 33,
+    "bbox": [
+      8.24,
+      66.22,
+      220.3,
+      117.78
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Such a model is called causal , since it corresponds, in the case of temporal series, to not letting the future influence the past, as illustrated in Figure 3.1.",
+    "target": "이러한 모델은 시계열의 경우 미래가 과거에 영향을 미치지 않도록 한다는 점에서 그림 3.1과 같이 <u>인과적(causal)</u>이라 불린다."
+  },
+  {
+    "id": "p33-b2",
+    "page": 33,
+    "bbox": [
+      7.84,
+      129.81,
+      220.3,
+      235.56
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The consequence is that the output at every position is the one that would be obtained if the input were only available up to that position, excluded. During training, it allows one to compute the output for a full sequence and to maximize the predicted probabilities of all the tokens of that same sequence, which again boils down to minimizing the sum of the per-token cross-entropy.",
+    "target": "그 결과 모든 위치에서의 출력은 해당 위치를 제외한 이전 입력만 주어졌을 때 얻을 출력과 동일해진다. 훈련 중에는 전체 시퀀스에 대한 출력을 한 번에 계산해 그 시퀀스의 모든 토큰에 대한 예측 확률을 최대화할 수 있으며, 이는 다시 토큰별 교차 엔트로피의 합을 최소화하는 문제로 귀결된다."
+  },
+  {
+    "id": "p33-b3",
+    "page": 33,
+    "bbox": [
+      8.24,
+      247.59,
+      219.65,
+      312.7
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Note that, for the sake of simplicity, we have defined f as operating on sequences of a fixed length T. However, models used in practice, such as the transformers we will see in § 5.3, are able to process sequences of arbitrary length.",
+    "target": "단순화를 위해 여기서는 <i>f</i>가 고정 길이 <i>T</i>의 시퀀스에서 동작하는 것으로 정의했다. 그러나 § 5.3에서 살펴볼 트랜스포머 등 실제로 사용되는 모델은 임의 길이의 시퀀스를 처리할 수 있다."
+  },
+  {
+    "id": "p33-b4",
+    "page": 33,
+    "bbox": [
+      8.24,
+      329.59,
+      53.88,
+      341.54
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Tokenizer",
+    "target": "토크나이저"
+  },
+  {
+    "id": "p33-b5",
+    "page": 33,
+    "bbox": [
+      7.84,
+      352.14,
+      218.46,
+      403.7
+    ],
+    "font_size": 10.84,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "One important technical detail when dealing with natural languages is that the representation as tokens can be done in multiple ways, ranging from the finest granularity of individual symbols",
+    "target": "자연어를 다룰 때 중요한 기술적 세부 사항 중 하나는 토큰 표현 방식이 개별 기호라는 가장 세밀한 단위에서부터"
+  },
+  {
+    "id": "p33-b6",
+    "page": 33,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "33",
+    "target": ""
+  },
+  {
+    "id": "p34-b0",
+    "page": 34,
+    "bbox": [
+      8.24,
+      16.18,
+      218.45,
+      54.19
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "to entire words. The conversion to and from the token representation is carried out by a separate algorithm called a to toto kenizer enizer enizer.",
+    "target": "전체 단어에 이르기까지 여러 수준으로 이루어질 수 있다는 점이다. 토큰 표현으로의 변환과 역변환은 <u>토크나이저(tokenizer)</u>라 불리는 별도의 알고리즘이 수행한다."
+  },
+  {
+    "id": "p34-b1",
+    "page": 34,
+    "bbox": [
+      7.86,
+      66.22,
+      220.3,
+      158.42
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A standard method is the Byte Pair En cod ing (BPE ) [Sennrich et al., 2015] that constructs tokens by hierarchically merging groups of characters. It aims to get tokens that represent fragments of words of various lengths but of similar frequencies, allocating tokens to long frequent fragments as well as to rare individual symbols.",
+    "target": "표준 방법 중 하나는 문자 그룹을 계층적으로 병합해 토큰을 구성하는 <u>바이트 페어 인코딩(BPE, Byte Pair Encoding)</u> [Sennrich et al., 2015]이다. 이는 길이는 다르지만 빈도가 비슷한 단어 조각을 나타내는 토큰을 얻는 것을 목표로 하며, 자주 등장하는 긴 조각과 드문 개별 기호 모두에 토큰을 할당한다."
+  },
+  {
+    "id": "p34-b2",
+    "page": 34,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "34",
+    "target": ""
+  },
+  {
+    "id": "p35-b0",
+    "page": 35,
+    "bbox": [
+      8.24,
+      14.2,
+      134.06,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "3.3 Gradient descent",
+    "target": "3.3 경사 하강법"
+  },
+  {
+    "id": "p35-b1",
+    "page": 35,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      172.74
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Except in specific cases like the linear regression we saw in § 1.2, the optimal parameters w∗do not have a closed-form expression. In the general case, the tool of choice to minimize a function is gra didi dient de de scent . It starts by initializing the parameters with a random w0, and then improves this estimate by iterating gra didi dient steps , each consisting of computing the gradient of the loss with respect to the parameters, and subtracting a fraction of it:",
+    "target": "§ 1.2에서 본 선형 회귀 같은 특수한 경우를 제외하면 최적 파라미터 <i>w</i><sup>*</sup>는 닫힌 형태의 식을 갖지 않는다. 일반적인 경우 함수를 최소화하기 위해 선택하는 도구는 <u>경사 하강법(gradient descent)</u>이다. 파라미터를 무작위 <i>w</i><sub>0</sub>로 초기화한 뒤, 파라미터에 대한 손실의 기울기를 계산하고 그 일부를 빼는 <u>기울기 단계(gradient steps)</u>를 반복하며 추정치를 개선한다:"
+  },
+  {
+    "id": "p35-b2",
+    "page": 35,
+    "bbox": [
+      53.22,
+      186.34,
+      219.11,
+      199.09
+    ],
+    "font_size": 10.01,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "wn+1 = wn −η∇ℒ|w(wn). (3.1)",
+    "target": ""
+  },
+  {
+    "id": "p35-b3",
+    "page": 35,
+    "bbox": [
+      7.91,
+      210.85,
+      220.3,
+      262.41
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "This procedure corresponds to moving the current estimate a bit in the direction that locally decreases ℒ(w) maximally, as illustrated in Figure 3.2.",
+    "target": "이 절차는 그림 3.2에 나타난 것처럼 현재 추정치를 <i>L</i>(<i>w</i>)를 국소적으로 가장 크게 줄이는 방향으로 조금씩 이동시키는 것에 해당한다."
+  },
+  {
+    "id": "p35-b4",
+    "page": 35,
+    "bbox": [
+      8.24,
+      279.29,
+      71.46,
+      291.25
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Learning rate",
+    "target": "학습률"
+  },
+  {
+    "id": "p35-b5",
+    "page": 35,
+    "bbox": [
+      7.69,
+      301.85,
+      219.0,
+      353.4
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The hy per -pa ram eter ter η is called the learn ing rate . It is a positive value that modulates how quickly the minimization is done, and must be chosen carefully.",
+    "target": "<u>하이퍼파라미터</u> <i>η</i>는 <u>학습률(learning rate)</u>이라 불린다. 이는 최소화가 얼마나 빠르게 진행되는지 조절하는 양수 값이며 신중하게 선택해야 한다."
+  },
+  {
+    "id": "p35-b6",
+    "page": 35,
+    "bbox": [
+      8.24,
+      365.44,
+      219.0,
+      403.44
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "If it is too small, the optimization will be slow at best, and may be trapped in a lolololo lolo local min min imum mum early. If it is too large, the optimization may",
+    "target": "학습률이 너무 작으면 최적화가 기껏해야 매우 느려지고, 일찍 <u>국소 최솟값(local minimum)</u>에 갇힐 수 있다. 반대로 너무 크면 최적화가"
+  },
+  {
+    "id": "p35-b7",
+    "page": 35,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "35",
+    "target": ""
+  },
+  {
+    "id": "p36-b0",
+    "page": 36,
+    "bbox": [
+      114.63,
+      173.89,
+      120.87,
+      182.61
+    ],
+    "font_size": 8.73,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "w",
+    "target": ""
+  },
+  {
+    "id": "p36-b1",
+    "page": 36,
+    "bbox": [
+      85.38,
+      310.37,
+      91.24,
+      318.55
+    ],
+    "font_size": 8.18,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "w",
+    "target": ""
+  },
+  {
+    "id": "p36-b2",
+    "page": 36,
+    "bbox": [
+      14.91,
+      261.3,
+      35.46,
+      269.66
+    ],
+    "font_size": 8.18,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ℒ(w)",
+    "target": ""
+  },
+  {
+    "id": "p36-b3",
+    "page": 36,
+    "bbox": [
+      8.24,
+      327.45,
+      219.44,
+      397.7
+    ],
+    "font_size": 9.92,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 3.2: At every point w, the gradient ∇ℒ|w(w) is in the direction that maximizes the increase of ℒ, orthogonal to the level curves (top). The gradient descent minimizes ℒ(w) iteratively by subtracting a fraction of the gradient at every step, resulting in a trajectory that follows the steepest descent (bottom).",
+    "target": "그림 3.2: 모든 점 <i>w</i>에서 기울기 ∇<i>L</i>|<sub>w</sub>(<i>w</i>)는 <i>L</i>의 증가를 최대화하는 방향이며 등고선에 직교한다(위). 경사 하강법은 매 단계마다 기울기의 일부를 빼면서 <i>L</i>(<i>w</i>)를 반복적으로 최소화하며, 그 결과 가장 가파른 하강 경로를 따라가는 궤적을 만든다(아래)."
+  },
+  {
+    "id": "p36-b4",
+    "page": 36,
+    "bbox": [
+      109.17,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "36",
+    "target": ""
+  },
+  {
+    "id": "p37-b0",
+    "page": 37,
+    "bbox": [
+      8.24,
+      16.18,
+      220.29,
+      54.39
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "bounce around a good minimum and never descend into it. As we will see in § 3.6, it can depend on the iteration number n.",
+    "target": "좋은 최솟값 주변을 맴돌기만 할 뿐 내려가지 못할 수 있다. § 3.6에서 살펴보겠지만 학습률은 반복 횟수 <i>n</i>에 따라 달라질 수 있다."
+  },
+  {
+    "id": "p37-b1",
+    "page": 37,
+    "bbox": [
+      8.24,
+      71.08,
+      140.92,
+      83.03
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Stochastic Gradient Descent",
+    "target": "확률적 경사 하강법"
+  },
+  {
+    "id": "p37-b2",
+    "page": 37,
+    "bbox": [
+      7.86,
+      93.63,
+      219.65,
+      131.64
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "All the losses used in practice can be expressed as an average of a loss per small group of samples, or per sample such as:",
+    "target": "실제로 사용되는 모든 손실 함수는 작은 샘플 그룹별 손실이나 다음과 같은 샘플별 손실의 평균으로 표현할 수 있다:"
+  },
+  {
+    "id": "p37-b3",
+    "page": 37,
+    "bbox": [
+      63.13,
+      146.46,
+      112.15,
+      165.0
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ℒ(w) = 1",
+    "target": ""
+  },
+  {
+    "id": "p37-b4",
+    "page": 37,
+    "bbox": [
+      104.45,
+      161.33,
+      113.22,
+      172.23
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N",
+    "target": ""
+  },
+  {
+    "id": "p37-b5",
+    "page": 37,
+    "bbox": [
+      116.61,
+      142.5,
+      132.36,
+      162.23
+    ],
+    "font_size": 9.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N X",
+    "target": ""
+  },
+  {
+    "id": "p37-b6",
+    "page": 37,
+    "bbox": [
+      116.51,
+      169.09,
+      132.46,
+      177.06
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "n=1",
+    "target": ""
+  },
+  {
+    "id": "p37-b7",
+    "page": 37,
+    "bbox": [
+      133.38,
+      153.84,
+      163.57,
+      165.75
+    ],
+    "font_size": 10.42,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "𝓁n(w),",
+    "target": ""
+  },
+  {
+    "id": "p37-b8",
+    "page": 37,
+    "bbox": [
+      7.84,
+      186.04,
+      218.45,
+      210.5
+    ],
+    "font_size": 10.73,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "where 𝓁n(w) = L(f(xn;w),yn) for some L, and the gradient is then:",
+    "target": "여기서 어떤 <i>L</i>에 대해 <i>ℓ</i><sub>n</sub>(<i>w</i>) = <i>L</i>(<i>f</i>(<i>x</i><sub>n</sub>; <i>w</i>), <i>y</i><sub>n</sub>)이며, 기울기는 다음과 같다:"
+  },
+  {
+    "id": "p37-b9",
+    "page": 37,
+    "bbox": [
+      45.8,
+      225.33,
+      112.15,
+      245.2
+    ],
+    "font_size": 10.32,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "∇ℒ|w(w) = 1",
+    "target": ""
+  },
+  {
+    "id": "p37-b10",
+    "page": 37,
+    "bbox": [
+      104.45,
+      240.19,
+      113.22,
+      251.1
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N",
+    "target": ""
+  },
+  {
+    "id": "p37-b11",
+    "page": 37,
+    "bbox": [
+      116.61,
+      221.37,
+      132.36,
+      241.1
+    ],
+    "font_size": 9.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "N X",
+    "target": ""
+  },
+  {
+    "id": "p37-b12",
+    "page": 37,
+    "bbox": [
+      116.51,
+      247.96,
+      132.46,
+      255.93
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "n=1",
+    "target": ""
+  },
+  {
+    "id": "p37-b13",
+    "page": 37,
+    "bbox": [
+      133.38,
+      232.51,
+      219.11,
+      245.2
+    ],
+    "font_size": 10.28,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "∇𝓁n|w(w). (3.2)",
+    "target": ""
+  },
+  {
+    "id": "p37-b14",
+    "page": 37,
+    "bbox": [
+      7.91,
+      273.61,
+      220.3,
+      406.47
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The resulting gra gra didi dient de de scent would compute exactly the sum in Equation 3.2, which is usually computationally heavy, and then update the parameters according to Equation 3.1. However, under reasonable assumptions of exchangeability, for instance, if the samples have been properly shuffled, any partial sum of Equation 3.2 is an unbiased estimator of the full sum, albeit noisy. So, updating the parameters from partial sums corresponds to doing more gradient steps",
+    "target": "이에 따른 <u>경사 하강법(gradient descent)</u>은 보통 연산량이 매우 큰 식 3.2의 합을 정확히 계산한 뒤 식 3.1에 따라 파라미터를 갱신한다. 그러나 샘플이 적절히 섞여 있는 등 합리적인 교환 가능성 가정 아래에서는, 식 3.2의 임의의 부분합도 잡음은 있지만 전체 합의 불편 추정량이다. 따라서 부분합으로 파라미터를 갱신하는 것은"
+  },
+  {
+    "id": "p37-b15",
+    "page": 37,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "37",
+    "target": ""
+  },
+  {
+    "id": "p38-b0",
+    "page": 38,
+    "bbox": [
+      8.24,
+      16.18,
+      218.73,
+      67.74
+    ],
+    "font_size": 10.81,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "for the same computational budget, with noisier estimates of the gradient. Due to the redundancy in the data, this happens to be a far more efficient strategy.",
+    "target": "동일한 연산 예산으로 잡음이 더 큰 기울기 추정치를 사용해 더 많은 기울기 단계를 수행하는 것에 해당한다. 데이터의 중복성 덕분에 이는 훨씬 더 효율적인 전략이 된다."
+  },
+  {
+    "id": "p38-b1",
+    "page": 38,
+    "bbox": [
+      7.69,
+      79.77,
+      220.29,
+      199.07
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "We saw in § 2.1 that processing a batch of sam-",
+    "target": "§ 2.1에서 보았듯이 연산 장치의 메모리에 들어갈 만큼 작은 샘플 배치를 처리하는 속도는 대개 단일 샘플 하나를 처리하는 속도와 비슷하다. 따라서 표준 접근법은 전체 집합 <i>D</i>를 <u>배치(batches)</u>로 나누고, 각 배치에서 계산한 기울기 추정치로 파라미터를 갱신하는 것이다. 이를 미니배치 확률적 경사 하강법, 줄여서 <u>확률적 경사 하강법(SGD)</u>이라 한다."
+  },
+  {
+    "id": "p38-b2",
+    "page": 38,
+    "bbox": [
+      7.69,
+      93.32,
+      220.29,
+      199.07
+    ],
+    "font_size": 10.92,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ples small enough to fit in the computing device’s memory is generally as fast as processing a single one. Hence, the standard approach is to split the full set 𝒟into batches batches , and to update the parameters from the estimate of the gradient computed from each. This is called mini-batch stochastic gradient descent, or stochas stochas tic gra gra didi dient de de scent scent (SGD SGD) for short.",
+    "target": ""
+  },
+  {
+    "id": "p38-b3",
+    "page": 38,
+    "bbox": [
+      8.24,
+      211.1,
+      220.29,
+      262.66
+    ],
+    "font_size": 11.0,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "It is important to note that this process is extremely gradual, and that the number of mini-batches and gradient steps are typically of the order of several million.",
+    "target": "이 과정은 극도로 점진적이며, 미니배치 수와 기울기 단계 수가 보통 수백만 회에 달한다는 점을 유념해야 한다."
+  },
+  {
+    "id": "p38-b4",
+    "page": 38,
+    "bbox": [
+      7.86,
+      274.69,
+      218.65,
+      366.89
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "As with many algorithms, intuition breaks down in high dimensions, and although it may seem that this procedure would be easily trapped in a local minimum, in reality, due to the number of parameters, the design of the models, and the stochasticity of the data, its efficiency is far greater than one might expect.",
+    "target": "많은 알고리즘이 그렇듯 고차원에서는 직관이 통하지 않는다. 이 절차가 국소 최솟값에 쉽게 갇힐 것처럼 보일 수 있지만, 실제로는 파라미터 수, 모델 설계, 데이터의 확률성 덕분에 예상보다 훨씬 높은 효율을 보인다."
+  },
+  {
+    "id": "p38-b5",
+    "page": 38,
+    "bbox": [
+      8.24,
+      378.93,
+      218.73,
+      403.38
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Plenty of variations of this standard strategy have been proposed. The most popular one is",
+    "target": "이 표준 전략에 대해서는 수많은 변형이 제안되었다. 그중 가장 널리 쓰이는 것은"
+  },
+  {
+    "id": "p38-b6",
+    "page": 38,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "38",
+    "target": ""
+  },
+  {
+    "id": "p39-b0",
+    "page": 39,
+    "bbox": [
+      7.69,
+      16.18,
+      220.3,
+      81.29
+    ],
+    "font_size": 10.82,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Adam [Kingma and Ba, 2014], which keeps running estimates of the mean and variance of each component of the gradient, and normalizes them automatically, avoiding scaling issues and different training speeds in different parts of a model.",
+    "target": "Adam [Kingma and Ba, 2014]으로, 기울기 각 성분의 평균과 분산의 이동 추정치를 유지하며 자동으로 정규화함으로써 스케일 문제와 모델 각 부위의 학습 속도 차이를 방지한다."
+  },
+  {
+    "id": "p39-b1",
+    "page": 39,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "39",
+    "target": ""
+  },
+  {
+    "id": "p40-b0",
+    "page": 40,
+    "bbox": [
+      8.24,
+      14.2,
+      135.09,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "3.4 Backpropagation",
+    "target": "3.4 역전파"
+  },
+  {
+    "id": "p40-b1",
+    "page": 40,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      132.09
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Using gra didi dient de scent requires a technical means to compute ∇𝓁|w(w) where 𝓁= L(f(x;w);y). Given that f and L are both compositions of standard tensor operations, as for any mathematical expression, the chain rule rule from differential calculus allows us to get an expression of it.",
+    "target": "<u>경사 하강법</u>을 사용하려면 <i>ℓ</i> = <i>L</i>(<i>f</i>(<i>x</i>; <i>w</i>); <i>y</i>)에 대해 ∇<i>ℓ</i>|<sub>w</sub>(<i>w</i>)를 계산할 기술적 수단이 필요하다. <i>f</i>와 <i>L</i>이 모두 표준 텐서 연산의 합성이므로, 여느 수학식과 마찬가지로 미분학의 <u>연쇄 법칙(chain rule)</u>을 통해 그 표현식을 얻을 수 있다."
+  },
+  {
+    "id": "p40-b2",
+    "page": 40,
+    "bbox": [
+      8.24,
+      144.13,
+      220.29,
+      182.13
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "For the sake of making notation lighter, we will not specify at which point gradients are computed, since the context makes it clear.",
+    "target": "표기를 간결하게 하기 위해, 문맥상 명확하므로 기울기가 어느 지점에서 계산되는지는 생략한다."
+  },
+  {
+    "id": "p40-b3",
+    "page": 40,
+    "bbox": [
+      27.98,
+      205.83,
+      196.8,
+      230.97
+    ],
+    "font_size": 9.15,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "x(d−1) x(d) f(d)(·;wd)",
+    "target": ""
+  },
+  {
+    "id": "p40-b4",
+    "page": 40,
+    "bbox": [
+      14.42,
+      247.42,
+      211.28,
+      260.9
+    ],
+    "font_size": 7.71,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "∇𝓁|x(d−1) ∇𝓁|x(d)",
+    "target": ""
+  },
+  {
+    "id": "p40-b5",
+    "page": 40,
+    "bbox": [
+      99.45,
+      231.42,
+      110.89,
+      242.44
+    ],
+    "font_size": 8.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "J T",
+    "target": ""
+  },
+  {
+    "id": "p40-b6",
+    "page": 40,
+    "bbox": [
+      105.5,
+      231.38,
+      136.65,
+      246.42
+    ],
+    "font_size": 7.54,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f(d)|x×",
+    "target": ""
+  },
+  {
+    "id": "p40-b7",
+    "page": 40,
+    "bbox": [
+      103.95,
+      294.62,
+      131.16,
+      308.22
+    ],
+    "font_size": 8.75,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "∇𝓁|wd",
+    "target": ""
+  },
+  {
+    "id": "p40-b8",
+    "page": 40,
+    "bbox": [
+      121.93,
+      264.9,
+      133.37,
+      275.92
+    ],
+    "font_size": 8.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "J T",
+    "target": ""
+  },
+  {
+    "id": "p40-b9",
+    "page": 40,
+    "bbox": [
+      127.98,
+      264.87,
+      160.65,
+      279.9
+    ],
+    "font_size": 7.54,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f(d)|w×",
+    "target": ""
+  },
+  {
+    "id": "p40-b10",
+    "page": 40,
+    "bbox": [
+      7.63,
+      315.22,
+      219.45,
+      389.04
+    ],
+    "font_size": 9.76,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 3.3: Given a model f = f (D) ◦··· ◦f (1), the forward pass computes the outputs x(d) of f (d) in order (top, black). The backward pass computes the gradi-",
+    "target": "그림 3.3: 모델 <i>f</i> = <i>f</i><sup>(D)</sup> ∘ ⋯ ∘ <i>f</i><sup>(1)</sup>가 주어지면, 순전파는 <i>f</i><sup>(d)</sup>의 출력 <i>x</i><sup>(d)</sup>를 순서대로 계산한다(위, 검은색). 역전파는 야코비안을 곱해 활성화 <i>x</i><sup>(d−1)</sup>(아래, 파란색)와 파라미터 <i>w</i><sub>d</sub>(아래, 빨간색)에 대한 손실의 기울기를 거꾸로 계산한다."
+  },
+  {
+    "id": "p40-b11",
+    "page": 40,
+    "bbox": [
+      8.24,
+      353.46,
+      218.89,
+      365.15
+    ],
+    "font_size": 9.77,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "ents of the loss with respect to the activations x(d−1)",
+    "target": ""
+  },
+  {
+    "id": "p40-b12",
+    "page": 40,
+    "bbox": [
+      7.63,
+      366.79,
+      219.08,
+      378.6
+    ],
+    "font_size": 9.99,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "(bottom, blue) and the parameters wd (bottom, red)",
+    "target": ""
+  },
+  {
+    "id": "p40-b13",
+    "page": 40,
+    "bbox": [
+      8.24,
+      379.07,
+      200.5,
+      389.04
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "backward by multiplying them by the Jacobians.",
+    "target": ""
+  },
+  {
+    "id": "p40-b14",
+    "page": 40,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "40",
+    "target": ""
+  },
+  {
+    "id": "p41-b0",
+    "page": 41,
+    "bbox": [
+      8.24,
+      15.98,
+      149.55,
+      27.94
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Forward and backward passes",
+    "target": "순전파와 역전파"
+  },
+  {
+    "id": "p41-b1",
+    "page": 41,
+    "bbox": [
+      8.24,
+      38.54,
+      218.46,
+      62.99
+    ],
+    "font_size": 11.0,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Consider the simple case of a composition of mappings:",
+    "target": "사상들이 합성된 단순한 경우를 생각해 보자:"
+  },
+  {
+    "id": "p41-b2",
+    "page": 41,
+    "bbox": [
+      48.92,
+      71.63,
+      177.77,
+      87.19
+    ],
+    "font_size": 9.56,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "f = f(D) ◦f(D−1) ◦··· ◦f(1).",
+    "target": ""
+  },
+  {
+    "id": "p41-b3",
+    "page": 41,
+    "bbox": [
+      7.91,
+      100.07,
+      220.29,
+      124.73
+    ],
+    "font_size": 10.75,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The output of f(x;w) can be computed by starting with x(0) = x and applying iteratively:",
+    "target": "<i>f</i>(<i>x</i>; <i>w</i>)의 출력은 <i>x</i><sup>(0)</sup> = <i>x</i>에서 시작해 다음을 반복 적용하여 계산할 수 있으며,"
+  },
+  {
+    "id": "p41-b4",
+    "page": 41,
+    "bbox": [
+      58.58,
+      135.86,
+      113.46,
+      151.27
+    ],
+    "font_size": 9.15,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "x(d) = f(d)\u0010",
+    "target": ""
+  },
+  {
+    "id": "p41-b5",
+    "page": 41,
+    "bbox": [
+      113.46,
+      138.05,
+      158.07,
+      152.41
+    ],
+    "font_size": 8.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "x(d−1);wd",
+    "target": ""
+  },
+  {
+    "id": "p41-b6",
+    "page": 41,
+    "bbox": [
+      158.56,
+      136.1,
+      165.07,
+      147.01
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "\u0011",
+    "target": ""
+  },
+  {
+    "id": "p41-b7",
+    "page": 41,
+    "bbox": [
+      165.08,
+      140.36,
+      168.11,
+      151.27
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": ",",
+    "target": ""
+  },
+  {
+    "id": "p41-b8",
+    "page": 41,
+    "bbox": [
+      7.84,
+      164.67,
+      131.96,
+      179.74
+    ],
+    "font_size": 10.58,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "with x(D) as the final value.",
+    "target": "최종값은 <i>x</i><sup>(D)</sup>이다."
+  },
+  {
+    "id": "p41-b9",
+    "page": 41,
+    "bbox": [
+      7.69,
+      191.57,
+      220.3,
+      283.77
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "The individual scalar values of these intermediate results x(d) are traditionally called ac acac tititititititititititiva tions in reference to neuron activations, the value D is the depth of the model, the individual mappings f(d) are referred to as lay lay ers , as we will see in § 4.1, and their sequential evaluation is the for for ward pass pass pass (see Figure 3.3, top).",
+    "target": "이 중간 결과 <i>x</i><sup>(d)</sup>의 개별 스칼라 값은 전통적으로 뉴런의 활성화에 빗대어 <u>활성화(activations)</u>라 불리며, <i>D</i>는 모델의 깊이, 개별 사상 <i>f</i><sup>(d)</sup>는 § 4.1에서 보게 될 <u>계층(layers)</u>, 그리고 이들의 순차적 계산을 <u>순전파(forward pass)</u>라 한다(그림 3.3 위쪽 참고)."
+  },
+  {
+    "id": "p41-b10",
+    "page": 41,
+    "bbox": [
+      7.84,
+      295.8,
+      219.66,
+      409.1
+    ],
+    "font_size": 10.44,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Conversely, the gradient ∇𝓁|x(d−1) of the loss with respect to the output x(d−1) of f(d−1) is the product of the gradient ∇𝓁|x(d) with respect to the output of f(d) multiplied by the Jacobian Jf(d)|x of f(d) with respect to its variable x. Thus, the gradients with respect to the outputs of all the f(d)s can be computed recursively backward, starting with ∇𝓁|x(D) = ∇L|x.",
+    "target": "반대로 <i>f</i><sup>(d−1)</sup>의 출력 <i>x</i><sup>(d−1)</sup>에 대한 손실의 기울기 ∇<i>ℓ</i>|<sub>x<sup>(d−1)</sup></sub>는 <i>f</i><sup>(d)</sup>의 출력에 대한 기울기 ∇<i>ℓ</i>|<sub>x<sup>(d)</sup></sub>에 변수 <i>x</i>에 대한 <i>f</i><sup>(d)</sup>의 야코비안 <i>J</i><sub>f<sup>(d)</sup>|x</sub>를 곱한 값이다. 따라서 모든 <i>f</i><sup>(d)</sup> 출력에 대한 기울기는 ∇<i>ℓ</i>|<sub>x<sup>(D)</sup></sub> = ∇<i>L</i>|<sub>x</sub>에서 시작해 역방향으로 재귀 계산할 수 있다."
+  },
+  {
+    "id": "p41-b11",
+    "page": 41,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "41",
+    "target": ""
+  },
+  {
+    "id": "p42-b0",
+    "page": 42,
+    "bbox": [
+      7.86,
+      16.18,
+      220.3,
+      82.88
+    ],
+    "font_size": 10.68,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "And the gradient that we are interested in for training, that is ∇𝓁|wd, is the gradient with respect to the output of f(d) multiplied by the Jacobian Jf(d)|w of f(d) with respect to the parameters.",
+    "target": "그리고 훈련에서 우리가 구하고자 하는 기울기인 ∇<i>ℓ</i>|<sub>w<sub>d</sub></sub>는 <i>f</i><sup>(d)</sup>의 출력에 대한 기울기에 파라미터에 대한 <i>f</i><sup>(d)</sup>의 야코비안 <i>J</i><sub>f<sup>(d)</sup>|w</sub>를 곱한 값이다."
+  },
+  {
+    "id": "p42-b1",
+    "page": 42,
+    "bbox": [
+      7.91,
+      94.91,
+      220.29,
+      187.12
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "This iterative computation of the gradients with respect to the intermediate activations, combined with that of the gradients with respect to the layers’ parameters, is the back back ward pass pass (see Figure 3.3, bottom). The combination of this computation with the procedure of gradient descent is called back back prop aga ga tion tion.",
+    "target": "중간 활성화에 대한 기울기와 각 계층의 파라미터에 대한 기울기를 이렇게 반복적으로 계산하는 과정을 <u>역전파 패스(backward pass)</u>라 한다(그림 3.3 아래쪽 참고). 이 계산과 경사 하강법 절차를 결합한 것을 <u>역전파(backpropagation)</u>라 부른다."
+  },
+  {
+    "id": "p42-b2",
+    "page": 42,
+    "bbox": [
+      8.24,
+      199.15,
+      218.46,
+      264.25
+    ],
+    "font_size": 10.98,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "In practice, the implementation details of the forward and backward passes are hidden from programmers. Deep learning frameworks are able to automatically construct the sequence of operations to compute gradients.",
+    "target": "실제로 순전파와 역전파의 구현 세부 사항은 프로그래머에게 감추어져 있다. 딥러닝 프레임워크는 기울기를 계산하는 연산 시퀀스를 자동으로 구성해 준다."
+  },
+  {
+    "id": "p42-b3",
+    "page": 42,
+    "bbox": [
+      7.86,
+      276.29,
+      220.3,
+      368.49
+    ],
+    "font_size": 10.9,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A particularly convenient algorithm is Au to toto grad [Baydin et al., 2015], which tracks tensor operations and builds, on the fly, the combination of operators for gradients. Thanks to this, a piece of imperative programming that manipulates tensors can automatically compute the gradient of any quantity with respect to any other.",
+    "target": "특히 편리한 알고리즘은 <u>Autograd</u> [Baydin et al., 2015]로, 텐서 연산을 추적해 기울기 계산용 연산자 조합을 즉석에서 구성한다. 덕분에 텐서를 다루는 명령형 프로그램만으로 어떤 양의 다른 양에 대한 기울기든 자동으로 계산할 수 있다."
+  },
+  {
+    "id": "p42-b4",
+    "page": 42,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "42",
+    "target": ""
+  },
+  {
+    "id": "p43-b0",
+    "page": 43,
+    "bbox": [
+      8.24,
+      15.98,
+      80.28,
+      27.94
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Resource usage",
+    "target": "자원 사용량"
+  },
+  {
+    "id": "p43-b1",
+    "page": 43,
+    "bbox": [
+      8.24,
+      38.54,
+      218.73,
+      117.19
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Regarding the com pu tata tational cost , as we will see, the bulk of the computation goes into linear operations, each requiring one matrix product for the forward pass and two for the products by the Jacobians for the backward pass, making the latter roughly twice as costly as the former.",
+    "target": "<u>연산 비용(computational cost)</u> 측면에서 보자면, 연산의 대부분은 선형 연산에 쓰이며 각 선형 연산은 순전파에 행렬 곱 1회, 역전파의 야코비안 곱에 2회가 필요하므로 역전파는 순전파보다 대략 2배 더 비용이 든다."
+  },
+  {
+    "id": "p43-b2",
+    "page": 43,
+    "bbox": [
+      7.84,
+      129.22,
+      220.3,
+      316.27
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The mem ory rere require ment during inference is roughly equal to that of the most demanding individual layer. For training, however, the backward pass requires keeping the activations computed during the forward pass to compute the Jacobians, which results in a memory usage that grows proportionally to the model’s depth. Techniques exist to trade the memory usage for computation by either relying on rere rere reversible lay lay ers [Gomez et al., 2017], or using check point ing , which consists of storing activations for some layers only and recomputing the others on the fly with partial forward passes during the backward pass [Chen et al., 2016].",
+    "target": "추론 시의 <u>메모리 요구량(memory requirement)</u>은 가장 메모리를 많이 쓰는 단일 계층의 요구량과 대략 같다. 반면 훈련 시에는 역전파에서 야코비안을 계산하기 위해 순전파 중 계산한 활성화를 보관해야 하므로 메모리 사용량이 모델의 깊이에 비례해 증가한다. <u>가역 계층(reversible layers)</u> [Gomez et al., 2017]을 사용하거나, 일부 계층의 활성화만 저장하고 나머지는 역전파 중 부분 순전파로 즉석에서 재계산하는 <u>체크포인팅(checkpointing)</u> [Chen et al., 2016]을 통해 메모리와 연산량을 맞바꾸는 기법도 존재한다."
+  },
+  {
+    "id": "p43-b3",
+    "page": 43,
+    "bbox": [
+      8.24,
+      333.16,
+      96.96,
+      345.11
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Vanishing gradient",
+    "target": "기울기 소실"
+  },
+  {
+    "id": "p43-b4",
+    "page": 43,
+    "bbox": [
+      7.84,
+      355.71,
+      220.3,
+      393.72
+    ],
+    "font_size": 10.81,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "A key historical issue when training a large network is that when the gradient propagates backwards through an operator, it may be scaled by a",
+    "target": "대규모 신경망을 훈련할 때 역사적으로 핵심이 된 문제는 기울기가 연산자를 거쳐 역방향으로 전파될 때 어떤 곱셈 인자로 스케일링되어,"
+  },
+  {
+    "id": "p43-b5",
+    "page": 43,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "43",
+    "target": ""
+  },
+  {
+    "id": "p44-b0",
+    "page": 44,
+    "bbox": [
+      8.24,
+      16.18,
+      220.3,
+      108.38
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "multiplicative factor, and consequently decrease or increase exponentially when it traverses many layers. A standard method to prevent it from exploding is gra gra didi dient norm norm clip clip ping , which consists of re-scaling the gradient to set its norm to a fixed threshold if it is above it [Pascanu et al., 2013].",
+    "target": "많은 계층을 통과하면서 기하급수적으로 감소하거나 증가할 수 있다는 점이다. 기울기 폭주를 막는 표준 방법은 기울기 노름이 고정 임곗값을 넘으면 해당 임곗값으로 재조정하는 <u>기울기 노름 클리핑(gradient norm clipping)</u> [Pascanu et al., 2013]이다."
+  },
+  {
+    "id": "p44-b1",
+    "page": 44,
+    "bbox": [
+      7.72,
+      120.42,
+      220.29,
+      199.07
+    ],
+    "font_size": 10.83,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "When the gradient decreases exponentially, this",
+    "target": "기울기가 기하급수적으로 감소하는 현상을 <u>기울기 소실(vanishing gradient)</u>이라 하며, 이는 훈련을 불가능하게 만들거나 약한 형태라도 모델 각 부위가 서로 다른 속도로 갱신되게 하여 상호 적응을 해친다 [Glorot and Bengio, 2010]."
+  },
+  {
+    "id": "p44-b2",
+    "page": 44,
+    "bbox": [
+      8.24,
+      133.96,
+      220.29,
+      199.07
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "is called the van ish ing gra didi dient , and it may make the training impossible, or, in its milder form, cause different parts of the model to be updated at different speeds, degrading their coadaptation [Glorot and Bengio, 2010].",
+    "target": ""
+  },
+  {
+    "id": "p44-b3",
+    "page": 44,
+    "bbox": [
+      7.84,
+      211.1,
+      220.3,
+      303.31
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "As we will see in Chapter 4, multiple techniques have been developed to prevent this from happening, reflecting a change in perspective that was crucial to the success of deep-learning: instead of trying to improve generic optimization methods, the effort shifted to engineering the models themselves to make them optimizable.",
+    "target": "4장에서 살펴보겠지만 이를 방지하기 위한 다양한 기법이 개발되었으며, 이는 딥러닝 성공에 결정적이었던 관점의 전환을 반영한다. 즉, 범용 최적화 기법을 개선하려 하기보다 모델 자체를 최적화하기 쉽게 설계하는 방향으로 노력이 이동했다."
+  },
+  {
+    "id": "p44-b4",
+    "page": 44,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "44",
+    "target": ""
+  },
+  {
+    "id": "p45-b0",
+    "page": 45,
+    "bbox": [
+      8.24,
+      14.2,
+      144.24,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "3.5 The value of depth",
+    "target": "3.5 깊이의 가치"
+  },
+  {
+    "id": "p45-b1",
+    "page": 45,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      118.55
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "As the term “deep learning” indicates, useful models are generally compositions of long series of mappings. Training them with gra gra didi dient de scent scent results in a sophisticated co-adaptation of the mappings, even though this procedure is gradual and local.",
+    "target": "'딥러닝'이라는 용어가 시사하듯 유용한 모델은 대개 긴 사상 열의 합성이다. 이러한 모델을 <u>경사 하강법</u>으로 훈련하면, 그 절차가 점진적이고 국소적임에도 불구하고 사상들 사이에 정교한 상호 적응이 일어난다."
+  },
+  {
+    "id": "p45-b2",
+    "page": 45,
+    "bbox": [
+      7.72,
+      130.58,
+      220.29,
+      222.78
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "We can illustrate this behavior with a simple",
+    "target": "입력에 2×2 행렬을 곱하고 성분별로 Tanh를 적용하는 8개 계층과 최종 선형 분류기를 결합한 단순한 모델 ℝ<sup>2</sup> → ℝ<sup>2</sup>로 이 동작을 살펴볼 수 있다. 이는 § 5.1에서 볼 표준 <u>다층 퍼셉트론(Multi-Layer Perceptron)</u>의 단순화 버전이다.",
+    "protected_reason": "bbox_overlap_with_protected"
+  },
+  {
+    "id": "p45-b3",
+    "page": 45,
+    "bbox": [
+      8.24,
+      140.17,
+      220.29,
+      222.78
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "model R2 →R2 that combines eight layers, each multiplying its input by a 2×2 matrix and applying Tanh per component, with a final linear classifier. This is a simplified version of the standard Multi Multi -Layer Per Per cep tron that we will see in § 5.1.",
+    "target": ""
+  },
+  {
+    "id": "p45-b4",
+    "page": 45,
+    "bbox": [
+      7.69,
+      234.81,
+      220.29,
+      327.02
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "If we train this model with SGD SGD and cross cross -en tropy on a toy binary classification task (Figure 3.4, top left), the matrices co-adapt to deform the space until the classification is correct, which implies that the data have been made linearly separable before the final affine operation (Figure 3.4, bottom right).",
+    "target": "이 모델을 <u>SGD</u>와 <u>교차 엔트로피</u>로 간단한 이진 분류 과제(그림 3.4 왼쪽 위)에 훈련시키면, 행렬들이 상호 적응해 분류가 정확해질 때까지 공간을 변형하며, 이는 최종 아핀 연산 직전에 데이터가 선형 분리 가능해졌음을 뜻한다(그림 3.4 오른쪽 아래)."
+  },
+  {
+    "id": "p45-b5",
+    "page": 45,
+    "bbox": [
+      8.24,
+      339.05,
+      220.29,
+      404.15
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Such an example gives a glimpse of what a deep model can achieve; however, it is partially misleading due to the low dimension of both the signal to process and the internal representations. Everything is kept in 2D here for the sake of",
+    "target": "이러한 예시는 심층 모델이 무엇을 해낼 수 있는지 엿보게 해 주지만, 처리할 신호와 내부 표현이 모두 저차원이라는 점에서 부분적으로 오해를 부를 수 있다. 여기서는 모두 2차원으로 유지했는데 이는"
+  },
+  {
+    "id": "p45-b6",
+    "page": 45,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "45",
+    "target": ""
+  },
+  {
+    "id": "p46-b0",
+    "page": 46,
+    "bbox": [
+      33.38,
+      114.17,
+      193.3,
+      125.08
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "d = 0 d = 1 d = 2",
+    "target": ""
+  },
+  {
+    "id": "p46-b1",
+    "page": 46,
+    "bbox": [
+      33.38,
+      197.15,
+      193.3,
+      208.06
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "d = 3 d = 4 d = 5",
+    "target": ""
+  },
+  {
+    "id": "p46-b2",
+    "page": 46,
+    "bbox": [
+      33.38,
+      280.13,
+      193.3,
+      291.03
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "d = 6 d = 7 d = 8",
+    "target": ""
+  },
+  {
+    "id": "p46-b3",
+    "page": 46,
+    "bbox": [
+      8.24,
+      301.8,
+      218.45,
+      372.05
+    ],
+    "font_size": 9.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Figure 3.4: Each plot shows the deformation of the space and the resulting positioning of the training points in R2 after d layers of processing, starting with the input to the model itself (top left). The oblique line in the last plot (bottom right) shows the final affine decision.",
+    "target": "그림 3.4: 각 그래프는 모델 입력 자체(왼쪽 위)에서 시작해 <i>d</i>개 계층을 거친 뒤 ℝ<sup>2</sup>에서 공간이 변형되고 훈련 점들이 재배치된 모습을 보여 준다. 마지막 그래프(오른쪽 아래)의 사선은 최종 아핀 결정 경계를 나타낸다."
+  },
+  {
+    "id": "p46-b4",
+    "page": 46,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "46",
+    "target": ""
+  },
+  {
+    "id": "p47-b0",
+    "page": 47,
+    "bbox": [
+      7.97,
+      16.18,
+      220.29,
+      67.74
+    ],
+    "font_size": 10.85,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "visualization, while real models take advantage of representations in high dimensions, which, in particular, facilitates the optimization by providing many degrees of freedom.",
+    "target": "시각화를 위한 것이며, 실제 모델은 고차원 표현을 활용한다. 특히 고차원 표현은 많은 자유도를 제공해 최적화를 용이하게 한다."
+  },
+  {
+    "id": "p47-b1",
+    "page": 47,
+    "bbox": [
+      7.69,
+      79.77,
+      220.3,
+      144.87
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Empirical evidence accumulated over twenty years demonstrates that state-of-the-art performance across application domains necessitates models with tens of layers, such as resid resid ual net net works works (see § 5.2) or Trans Trans form ers ers (see § 5.3).",
+    "target": "20년에 걸쳐 축적된 경험적 증거는 다양한 응용 분야에서 최고 수준의 성능을 내려면 <u>잔차 신경망(residual networks)</u>(§ 5.2 참고)이나 <u>트랜스포머(Transformers)</u>(§ 5.3 참고)처럼 수십 개 계층을 가진 모델이 필수적임을 보여 준다."
+  },
+  {
+    "id": "p47-b2",
+    "page": 47,
+    "bbox": [
+      7.91,
+      156.91,
+      220.3,
+      208.46
+    ],
+    "font_size": 10.93,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Theoretical results show that, for a fixed computational budget or number of parameters, increasing the depth leads to a greater complexity of the resulting mapping [Telgarsky, 2016].",
+    "target": "이론적 결과 역시 고정된 연산 예산이나 파라미터 수에서 깊이를 늘리면 결과 사상의 복잡도가 더 커짐을 보여 준다 [Telgarsky, 2016]."
+  },
+  {
+    "id": "p47-b3",
+    "page": 47,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "47",
+    "target": ""
+  },
+  {
+    "id": "p48-b0",
+    "page": 48,
+    "bbox": [
+      8.24,
+      14.2,
+      142.33,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "3.6 Training protocols",
+    "target": "3.6 훈련 프로토콜"
+  },
+  {
+    "id": "p48-b1",
+    "page": 48,
+    "bbox": [
+      7.91,
+      39.89,
+      220.3,
+      91.45
+    ],
+    "font_size": 10.82,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Training a deep network requires defining a protocol to make the most of computation and data, and to ensure that performance will be good on new data.",
+    "target": "심층 신경망을 훈련하려면 연산과 데이터를 최대한 활용하고 새로운 데이터에서도 좋은 성능을 보장할 수 있는 프로토콜을 정의해야 한다."
+  },
+  {
+    "id": "p48-b2",
+    "page": 48,
+    "bbox": [
+      7.86,
+      103.48,
+      220.3,
+      182.13
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "As we saw in § 1.3, the performance on the training samples may be misleading, so in the simplest setup one needs at least two sets of samples: one is a train train ing set set , used to optimize the model parameters, and the other is a test set , to evaluate the performance of the trained model.",
+    "target": "§ 1.3에서 보았듯이 훈련 샘플에서의 성능은 오해를 부를 수 있으므로, 가장 단순한 설정에서도 최소 두 개의 샘플 집합이 필요하다. 하나는 모델 파라미터를 최적화하는 데 쓰는 <u>훈련 집합(training set)</u>이고, 다른 하나는 훈련된 모델의 성능을 평가하는 <u>테스트 집합(test set)</u>이다."
+  },
+  {
+    "id": "p48-b3",
+    "page": 48,
+    "bbox": [
+      7.69,
+      194.17,
+      220.29,
+      286.37
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Additionally, there are usually hy per -pa ram eters to adapt, in particular, those related to the model architecture, the learning rate, and the regularization terms in the loss. In that case, one needs a val val ida da tion set set that is disjoint from both the training and test sets to assess the best configuration.",
+    "target": "여기에 더해 보통 모델 아키텍처, 학습률, 손실 함수의 정규화 항과 관련된 <u>하이퍼파라미터</u>도 조정해야 한다. 이 경우 최적의 구성을 평가하기 위해 훈련 집합과 테스트 집합 모두와 겹치지 않는 <u>검증 집합(validation set)</u>이 필요하다."
+  },
+  {
+    "id": "p48-b4",
+    "page": 48,
+    "bbox": [
+      7.69,
+      298.4,
+      219.66,
+      404.15
+    ],
+    "font_size": 10.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The full training is usually decomposed into epochs , each of which corresponds to going through all the training examples once. The usual dynamic of the losses is that the training loss decreases as long as the optimization runs, while the validation loss may reach a minimum after a certain number of epochs and then start to increase, reflecting an over over fit fitfit ting regime, as",
+    "target": "전체 훈련은 대개 <u>에폭(epochs)</u>으로 나뉘며, 각 에폭은 모든 훈련 예제를 한 번씩 훑는 것에 해당한다. 손실의 일반적인 변화 양상은 최적화가 진행되는 동안 훈련 손실은 계속 감소하는 반면, 검증 손실은 일정 에폭 이후 최솟값에 도달했다가 다시 증가하기 시작하며, 이는 § 1.3에서 소개하고"
+  },
+  {
+    "id": "p48-b5",
+    "page": 48,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "48",
+    "target": ""
+  },
+  {
+    "id": "p49-b0",
+    "page": 49,
+    "bbox": [
+      14.97,
+      73.3,
+      31.63,
+      83.26
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Loss",
+    "target": ""
+  },
+  {
+    "id": "p49-b1",
+    "page": 49,
+    "bbox": [
+      78.1,
+      143.17,
+      148.72,
+      153.13
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Number of epochs",
+    "target": "에폭 수",
+    "align": "center"
+  },
+  {
+    "id": "p49-b2",
+    "page": 49,
+    "bbox": [
+      140.07,
+      17.07,
+      183.4,
+      27.03
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Overfitting",
+    "target": "과대적합",
+    "align": "center"
+  },
+  {
+    "id": "p49-b3",
+    "page": 49,
+    "bbox": [
+      174.26,
+      125.15,
+      208.45,
+      135.11
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Training",
+    "target": ""
+  },
+  {
+    "id": "p49-b4",
+    "page": 49,
+    "bbox": [
+      170.99,
+      79.66,
+      211.72,
+      89.62
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Validation",
+    "target": ""
+  },
+  {
+    "id": "p49-b5",
+    "page": 49,
+    "bbox": [
+      8.24,
+      163.8,
+      219.45,
+      269.92
+    ],
+    "font_size": 10.03,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 3.5: As training progresses, a model’s performance is usually monitored through losses. The training loss is the one driving the optimization process and goes down, while the validation loss is estimated on another set of examples to assess the overfitting of the model. Overfitting appears when the model starts to take into account random structures specific to the training set at hand, resulting in the validation loss starting to increase.",
+    "target": "그림 3.5: 훈련이 진행됨에 따라 모델의 성능은 보통 손실을 통해 모니터링된다. 훈련 손실은 최적화 과정을 이끌며 계속 감소하는 반면, 검증 손실은 모델의 과대적합을 평가하기 위해 별도의 예제 집합에서 추정된다. 모델이 주어진 훈련 집합 특유의 무작위 구조를 반영하기 시작하면 과대적합이 나타나며 검증 손실이 증가하기 시작한다."
+  },
+  {
+    "id": "p49-b6",
+    "page": 49,
+    "bbox": [
+      8.24,
+      293.16,
+      218.7,
+      304.07
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "introduced in § 1.3 and illustrated in Figure 3.5.",
+    "target": "그림 3.5에 나타난 <u>과대적합(overfitting)</u> 구간을 반영한다."
+  },
+  {
+    "id": "p49-b7",
+    "page": 49,
+    "bbox": [
+      7.69,
+      316.1,
+      219.0,
+      394.75
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Paradoxically, although they should suffer from severe overfitting due to their capacity, large models usually continue to improve as training progresses. This may be due to the inin induc tive bias of the model becoming the main driver of optimization when performance is near perfect",
+    "target": "역설적이게도 대형 모델은 큰 용량 때문에 심각한 과대적합을 겪어야 할 것 같지만, 훈련이 진행될수록 보통 성능이 계속 향상된다. 이는 훈련 집합에서의 성능이 거의 완벽해진 이후에는 모델의 <u>귀납 편향(inductive bias)</u>이 최적화의 주된 동인이 되기 때문일 수 있다"
+  },
+  {
+    "id": "p49-b8",
+    "page": 49,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "49",
+    "target": ""
+  },
+  {
+    "id": "p50-b0",
+    "page": 50,
+    "bbox": [
+      8.24,
+      16.18,
+      181.27,
+      27.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "on the training set [Belkin et al., 2018].",
+    "target": "[Belkin et al., 2018]."
+  },
+  {
+    "id": "p50-b1",
+    "page": 50,
+    "bbox": [
+      7.69,
+      39.12,
+      220.29,
+      171.97
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "An important design choice is the learn learn ing rate rate sched ule during training, that is, the specification of the value of the learn learn ing rate rate at each iteration of the gradient descent. The general policy is that the learning rate should be initially large to avoid having the optimization be trapped in a bad local minimum early, and that it should get smaller so that the optimized parameter values do not bounce around and reach a good minimum in a narrow valley of the loss landscape.",
+    "target": "중요한 설계 선택 중 하나는 훈련 중의 <u>학습률 스케줄(learning rate schedule)</u>, 즉 경사 하강법의 각 반복에서 사용할 <u>학습률</u> 값을 지정하는 것이다. 일반적인 방침은 최적화가 초반에 나쁜 국소 최솟값에 갇히지 않도록 초기 학습률을 크게 두고, 이후에는 최적화된 파라미터 값이 튕기지 않고 손실 지형의 좁은 골짜기에 있는 좋은 최솟값에 도달하도록 점차 줄이는 것이다."
+  },
+  {
+    "id": "p50-b2",
+    "page": 50,
+    "bbox": [
+      7.91,
+      184.0,
+      220.3,
+      262.66
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The training of very large models may take months on thousands of powerful GPUs and have a financial cost of several million dollars. At this scale, the training may involve many manual interventions, informed, in particular, by the dynamics of the loss evolution.",
+    "target": "초대형 모델의 훈련은 수천 개의 고성능 GPU에서 몇 달이 걸릴 수 있으며 수백만 달러의 비용이 든다. 이 규모에서는 특히 손실 변화 양상을 바탕으로 많은 수동 개입이 이루어지기도 한다."
+  },
+  {
+    "id": "p50-b3",
+    "page": 50,
+    "bbox": [
+      8.24,
+      279.55,
+      62.74,
+      291.5
+    ],
+    "font_size": 11.96,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Fine-tuning",
+    "target": "미세 조정"
+  },
+  {
+    "id": "p50-b4",
+    "page": 50,
+    "bbox": [
+      7.69,
+      302.1,
+      219.0,
+      340.11
+    ],
+    "font_size": 10.86,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "It is often beneficial to adapt an already trained model to a new task, referred to as a down stream task task.",
+    "target": "이미 훈련된 모델을 <u>다운스트림 과제(downstream task)</u>라 불리는 새로운 과제에 적응시키는 것이 유익한 경우가 많다."
+  },
+  {
+    "id": "p50-b5",
+    "page": 50,
+    "bbox": [
+      8.24,
+      352.14,
+      218.66,
+      403.7
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "It can be because the amount of data for the original task is plentiful, while it is limited for the downstream task, and the two tasks share enough similarities that statistical structures",
+    "target": "원래 과제의 데이터는 풍부하지만 다운스트림 과제의 데이터는 제한적이고, 두 과제가 충분히 유사하여 첫 번째 과제에서 학습한 통계적 구조가"
+  },
+  {
+    "id": "p50-b6",
+    "page": 50,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "50",
+    "target": ""
+  },
+  {
+    "id": "p51-b0",
+    "page": 51,
+    "bbox": [
+      8.24,
+      16.18,
+      218.46,
+      67.74
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "learned for the first provide a good inductive bias for the second. It can also be to limit the training cost by reusing the patterns encoded in an existing model.",
+    "target": "두 번째 과제에 좋은 귀납 편향을 제공하기 때문일 수 있다. 또한 기존 모델에 인코딩된 패턴을 재사용해 훈련 비용을 줄이기 위해서일 수도 있다."
+  },
+  {
+    "id": "p51-b1",
+    "page": 51,
+    "bbox": [
+      7.84,
+      79.77,
+      218.74,
+      144.87
+    ],
+    "font_size": 10.87,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Adapting a pre pre -trained model model to a specific task is achieved with fine -tun ing , which is a standard training procedure for the downstream task, but which starts from the pre-trained model instead of using a random initialization.",
+    "target": "<u>사전 훈련 모델(pre-trained model)</u>을 특정 과제에 적응시키는 것은 <u>미세 조정(fine-tuning)</u>으로 이루어지며, 이는 무작위 초기화 대신 사전 훈련 모델에서 시작한다는 점만 빼면 다운스트림 과제에 대한 표준 훈련 절차와 같다."
+  },
+  {
+    "id": "p51-b2",
+    "page": 51,
+    "bbox": [
+      7.69,
+      156.91,
+      220.3,
+      262.66
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "This is the main strategy for most computer vision applications which generally use a model pre-trained for classification on ImageNet [Deng et al., 2009] (see § 6.3 and § 6.4), and it is also how purely generative pre-trained Large Lan guage Mod Mod els are re-purposed as assistant-like models, able to produce interactive dialogues (see § 7.1).",
+    "target": "이는 ImageNet [Deng et al., 2009] 분류로 사전 훈련된 모델을 주로 사용하는 대부분의 컴퓨터 비전 응용에서 핵심 전략이며(§ 6.3, § 6.4 참고), 순수 생성형 사전 훈련 <u>대규모 언어 모델(Large Language Models)</u>을 대화형 어시스턴트 모델로 재활용하는 방식이기도 하다(§ 7.1 참고)."
+  },
+  {
+    "id": "p51-b3",
+    "page": 51,
+    "bbox": [
+      7.72,
+      274.69,
+      220.29,
+      312.7
+    ],
+    "font_size": 11.02,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "We come back to techniques to cope with lim-",
+    "target": "추론과 미세 조정에서 제한된 자원에 대응하는 기법은 8장에서 다시 다룬다."
+  },
+  {
+    "id": "p51-b4",
+    "page": 51,
+    "bbox": [
+      8.24,
+      288.24,
+      218.46,
+      312.7
+    ],
+    "font_size": 11.0,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "ited resources in inference and for fine-tuning in Chapter 8.",
+    "target": ""
+  },
+  {
+    "id": "p51-b5",
+    "page": 51,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "51",
+    "target": ""
+  },
+  {
+    "id": "p52-b0",
+    "page": 52,
+    "bbox": [
+      8.24,
+      14.2,
+      154.33,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "3.7 The benefits of scale",
+    "target": "3.7 규모의 이점"
+  },
+  {
+    "id": "p52-b1",
+    "page": 52,
+    "bbox": [
+      7.69,
+      39.89,
+      220.29,
+      132.09
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "There is an accumulation of empirical results showing that performance, for instance, estimated through the loss on test data, improves with the amount of data according to remarkable scal ing laws laws , as long as the model size increases correspondingly [Kaplan et al., 2020] (see Figure 3.6).",
+    "target": "모델 크기를 이에 맞춰 함께 키우기만 하면 테스트 데이터 손실 등으로 평가한 성능이 데이터 양에 따라 놀라운 <u>스케일링 법칙(scaling laws)</u>을 따르며 향상된다는 경험적 결과가 축적되고 있다 [Kaplan et al., 2020] (그림 3.6 참고)."
+  },
+  {
+    "id": "p52-b2",
+    "page": 52,
+    "bbox": [
+      8.24,
+      144.13,
+      220.3,
+      331.17
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Benefiting from these scaling laws in the multibillion sample regime is possible in part thanks to the structure of deep models, which can be scaled up arbitrarily, as we will see, by increasing the number of layers or feature dimensions. But it is also made possible by the distributed nature of the computation these models implement, and by stochas tic gra didi dient de scent , which requires only a fraction of the data at a time and can operate with datasets whose size is orders of magnitude greater than that of the computing device’s memory. This has resulted in an exponential growth of the models, as illustrated in Figure 3.7.",
+    "target": "수십억 샘플 영역에서 이러한 스케일링 법칙의 혜택을 누릴 수 있는 것은 부분적으로 계층 수나 특징 차원을 늘려 임의로 확장할 수 있는 심층 모델의 구조 덕분이다. 또한 이러한 모델이 구현하는 연산의 분산적 성격과, 한 번에 데이터의 일부만 필요로 하여 연산 장치 메모리보다 훨씬 큰 데이터셋에서도 동작할 수 있는 <u>확률적 경사 하강법</u> 덕분이기도 하다. 그 결과 그림 3.7에서 보듯 모델의 기하급수적 성장이 일어났다."
+  },
+  {
+    "id": "p52-b3",
+    "page": 52,
+    "bbox": [
+      7.69,
+      343.21,
+      220.29,
+      394.97
+    ],
+    "font_size": 10.82,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "Typical vision models have 10–100 million train able pa ram eters ters and require 1018–1019 FLOPs for training [He et al., 2015; Sevilla et al., 2022]. Language models have from 100 million to hun-",
+    "target": "일반적인 비전 모델은 1천만~1억 개의 <u>학습 가능한 파라미터</u>를 가지며 훈련에 10<sup>18</sup>–10<sup>19</sup> FLOPs가 필요하다 [He et al., 2015; Sevilla et al., 2022]. 언어 모델은 1억 개에서 수천억"
+  },
+  {
+    "id": "p52-b4",
+    "page": 52,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "52",
+    "target": ""
+  },
+  {
+    "id": "p53-b0",
+    "page": 53,
+    "bbox": [
+      33.33,
+      49.25,
+      43.3,
+      302.34
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Test loss Test loss Test loss",
+    "target": ""
+  },
+  {
+    "id": "p53-b1",
+    "page": 53,
+    "bbox": [
+      58.37,
+      113.81,
+      168.32,
+      123.77
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Compute (peta-FLOP/s-day)",
+    "target": "연산량 (peta-FLOP/s-day)",
+    "align": "center"
+  },
+  {
+    "id": "p53-b2",
+    "page": 53,
+    "bbox": [
+      72.98,
+      224.5,
+      153.71,
+      234.46
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Dataset size (tokens)",
+    "target": "데이터셋 크기 (토큰)",
+    "align": "center"
+  },
+  {
+    "id": "p53-b3",
+    "page": 53,
+    "bbox": [
+      69.03,
+      334.95,
+      157.66,
+      344.91
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Number of parameters",
+    "target": "파라미터 수",
+    "align": "center"
+  },
+  {
+    "id": "p53-b4",
+    "page": 53,
+    "bbox": [
+      8.24,
+      355.59,
+      218.45,
+      401.93
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 3.6: Test loss of a language model vs. the amount of computation in petaflop/s-day, the dataset size in tokens, that is fragments of words, and the model size in parameters [Kaplan et al., 2020].",
+    "target": "그림 3.6: 언어 모델의 테스트 손실을 연산량(petaflop/s-day), 데이터셋 크기(단어 조각인 토큰 수), 모델 크기(파라미터 수)에 따라 나타낸 그래프 [Kaplan et al., 2020]."
+  },
+  {
+    "id": "p53-b5",
+    "page": 53,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "53",
+    "target": ""
+  },
+  {
+    "id": "p54-b0",
+    "page": 54,
+    "bbox": [
+      19.55,
+      14.86,
+      207.15,
+      56.69
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Dataset Year Nb. of images Size ImageNet 2012 1.2M 150Gb Cityscape 2016 25K 60Gb LAION-5B 2022 5.8B 240Tb",
+    "target": ""
+  },
+  {
+    "id": "p54-b1",
+    "page": 54,
+    "bbox": [
+      19.55,
+      66.79,
+      207.15,
+      108.62
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Dataset Year Nb. of books Size WMT-18-de-en 2018 14M 8Gb The Pile 2020 1.6B 825Gb OSCAR 2020 12B 6Tb",
+    "target": ""
+  },
+  {
+    "id": "p54-b2",
+    "page": 54,
+    "bbox": [
+      7.94,
+      117.28,
+      219.53,
+      151.67
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Table 3.1: Some examples of publicly available datasets. The equivalent number of books is an indicative estimate for 250 pages of 2000 characters per book.",
+    "target": "표 3.1: 공개 데이터셋의 예시. 도서 권수 환산치는 1권당 250쪽, 쪽당 2,000자 기준의 대략적 추정치이다."
+  },
+  {
+    "id": "p54-b3",
+    "page": 54,
+    "bbox": [
+      8.24,
+      174.91,
+      220.29,
+      240.01
+    ],
+    "font_size": 10.82,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": true,
+    "source": "dreds of billions of trainable parameters and require 1020–1023 FLOPs for training [Devlin et al., 2018; Brown et al., 2020; Chowdhery et al., 2022; Sevilla et al., 2022]. These latter models require machines with multiple high-end GPUs.",
+    "target": "개의 학습 가능한 파라미터를 가지며 훈련에 10<sup>20</sup>–10<sup>23</sup> FLOPs가 필요하다 [Devlin et al., 2018; Brown et al., 2020; Chowdhery et al., 2022; Sevilla et al., 2022]. 이러한 모델은 고성능 GPU가 여러 장 탑재된 머신을 필요로 한다."
+  },
+  {
+    "id": "p54-b4",
+    "page": 54,
+    "bbox": [
+      7.91,
+      252.04,
+      220.29,
+      384.9
+    ],
+    "font_size": 10.94,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Training these large models is impossible using datasets with a detailed ground-truth, which is costly to produce and can only be of moderate size. Instead, it is done with datasets automatically produced by combining data available on the internet with minimal curation, if any. These sets may combine multiple modalities, such as text and images from web pages, or sound and images from videos, which can be used for largescale supervised training.",
+    "target": "이러한 대형 모델은 제작 비용이 높고 규모가 제한적인 상세 정답 데이터셋으로는 훈련할 수 없다. 대신 인터넷에서 구할 수 있는 데이터를 최소한의 정제만 거쳐(또는 거의 거치지 않고) 자동으로 결합한 데이터셋으로 훈련한다. 이러한 집합은 웹페이지의 텍스트와 이미지, 동영상의 소리와 이미지 등 여러 모달리티를 결합해 대규모 지도 학습에 활용될 수 있다."
+  },
+  {
+    "id": "p54-b5",
+    "page": 54,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "54",
+    "target": ""
+  },
+  {
+    "id": "p55-b0",
+    "page": 55,
+    "bbox": [
+      88.76,
+      252.28,
+      168.02,
+      259.26
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "2015 2020",
+    "target": ""
+  },
+  {
+    "id": "p55-b1",
+    "page": 55,
+    "bbox": [
+      28.66,
+      220.15,
+      43.38,
+      228.58
+    ],
+    "font_size": 5.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1018",
+    "target": ""
+  },
+  {
+    "id": "p55-b2",
+    "page": 55,
+    "bbox": [
+      28.66,
+      146.48,
+      43.38,
+      154.9
+    ],
+    "font_size": 5.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1021",
+    "target": ""
+  },
+  {
+    "id": "p55-b3",
+    "page": 55,
+    "bbox": [
+      28.66,
+      72.81,
+      43.38,
+      81.23
+    ],
+    "font_size": 5.98,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "1024",
+    "target": ""
+  },
+  {
+    "id": "p55-b4",
+    "page": 55,
+    "bbox": [
+      49.77,
+      197.17,
+      67.43,
+      204.14
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "1KWh",
+    "target": ""
+  },
+  {
+    "id": "p55-b5",
+    "page": 55,
+    "bbox": [
+      49.27,
+      123.5,
+      67.93,
+      130.47
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "1MWh",
+    "target": ""
+  },
+  {
+    "id": "p55-b6",
+    "page": 55,
+    "bbox": [
+      49.76,
+      49.82,
+      67.44,
+      56.8
+    ],
+    "font_size": 6.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "1GWh",
+    "target": ""
+  },
+  {
+    "id": "p55-b7",
+    "page": 55,
+    "bbox": [
+      46.02,
+      221.8,
+      71.34,
+      229.77
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "AlexNet",
+    "target": ""
+  },
+  {
+    "id": "p55-b8",
+    "page": 55,
+    "bbox": [
+      86.01,
+      187.15,
+      107.39,
+      195.12
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "ResNet",
+    "target": ""
+  },
+  {
+    "id": "p55-b9",
+    "page": 55,
+    "bbox": [
+      95.27,
+      131.38,
+      123.47,
+      139.35
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "AlphaGo",
+    "target": ""
+  },
+  {
+    "id": "p55-b10",
+    "page": 55,
+    "bbox": [
+      105.3,
+      99.8,
+      138.79,
+      107.77
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "AlphaZero",
+    "target": ""
+  },
+  {
+    "id": "p55-b11",
+    "page": 55,
+    "bbox": [
+      102.53,
+      170.55,
+      141.56,
+      178.52
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Transformer",
+    "target": ""
+  },
+  {
+    "id": "p55-b12",
+    "page": 55,
+    "bbox": [
+      127.91,
+      183.16,
+      141.52,
+      191.13
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "GPT",
+    "target": ""
+  },
+  {
+    "id": "p55-b13",
+    "page": 55,
+    "bbox": [
+      126.02,
+      153.46,
+      143.41,
+      161.43
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "BERT",
+    "target": ""
+  },
+  {
+    "id": "p55-b14",
+    "page": 55,
+    "bbox": [
+      137.72,
+      135.82,
+      157.05,
+      143.79
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "GPT-2",
+    "target": ""
+  },
+  {
+    "id": "p55-b15",
+    "page": 55,
+    "bbox": [
+      150.4,
+      77.4,
+      169.72,
+      85.37
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "GPT-3",
+    "target": ""
+  },
+  {
+    "id": "p55-b16",
+    "page": 55,
+    "bbox": [
+      154.41,
+      112.8,
+      165.71,
+      120.77
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "ViT",
+    "target": ""
+  },
+  {
+    "id": "p55-b17",
+    "page": 55,
+    "bbox": [
+      176.21,
+      56.5,
+      194.6,
+      64.47
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "PaLM",
+    "target": ""
+  },
+  {
+    "id": "p55-b18",
+    "page": 55,
+    "bbox": [
+      173.0,
+      77.45,
+      197.82,
+      85.42
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "LaMDA",
+    "target": ""
+  },
+  {
+    "id": "p55-b19",
+    "page": 55,
+    "bbox": [
+      172.21,
+      97.28,
+      198.6,
+      105.25
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Whisper",
+    "target": ""
+  },
+  {
+    "id": "p55-b20",
+    "page": 55,
+    "bbox": [
+      72.95,
+      205.58,
+      95.1,
+      213.55
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "VGG16",
+    "target": ""
+  },
+  {
+    "id": "p55-b21",
+    "page": 55,
+    "bbox": [
+      79.42,
+      223.69,
+      113.98,
+      231.66
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "GoogLeNet",
+    "target": ""
+  },
+  {
+    "id": "p55-b22",
+    "page": 55,
+    "bbox": [
+      158.33,
+      129.68,
+      187.14,
+      137.65
+    ],
+    "font_size": 7.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "CLIP-ViT",
+    "target": ""
+  },
+  {
+    "id": "p55-b23",
+    "page": 55,
+    "bbox": [
+      119.47,
+      264.34,
+      136.65,
+      274.3
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Year",
+    "target": ""
+  },
+  {
+    "id": "p55-b24",
+    "page": 55,
+    "bbox": [
+      11.36,
+      104.17,
+      21.32,
+      185.76
+    ],
+    "font_size": 9.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "Training cost (FLOP)",
+    "target": "",
+    "align": "center"
+  },
+  {
+    "id": "p55-b25",
+    "page": 55,
+    "bbox": [
+      7.63,
+      282.67,
+      219.45,
+      376.83
+    ],
+    "font_size": 10.0,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Figure 3.7: Training costs in number of FLOP of some landmark models [Sevilla et al., 2023]. The colors indicate the domains of application: Computer Vision (blue), Natural Language Processing (red), or other (black). The dashed lines correspond to the energy con-",
+    "target": "그림 3.7: 주요 이정표 모델의 훈련 비용(FLOP 수) [Sevilla et al., 2023]. 색상은 응용 분야를 나타낸다: 컴퓨터 비전(파란색), 자연어 처리(빨간색), 기타(검은색). 점선은 A100 SXM 16비트 정밀도 기준 에너지 소비량에 해당한다. 참고로 2021년 미국 전체 전력 소비량은 3920TWh였다."
+  },
+  {
+    "id": "p55-b26",
+    "page": 55,
+    "bbox": [
+      8.24,
+      342.88,
+      218.45,
+      376.83
+    ],
+    "font_size": 9.95,
+    "is_bold": false,
+    "has_inline_math": true,
+    "allow_replace": false,
+    "source": "sumption using A100s SXM in 16-bit precision. For reference, the total electricity consumption in the US in 2021 was 3920TWh.",
+    "target": ""
+  },
+  {
+    "id": "p55-b27",
+    "page": 55,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "55",
+    "target": ""
+  },
+  {
+    "id": "p56-b0",
+    "page": 56,
+    "bbox": [
+      7.84,
+      16.18,
+      220.3,
+      67.74
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "As of 2024, the most powerful models are the so-called Large Lan guage Mod els (LLMs ), which we will see in § 5.3 and § 7.1, trained on extremely large text datasets (see Table 3.1).",
+    "target": "2024년 현재 가장 강력한 모델은 초대규모 텍스트 데이터셋(표 3.1 참고)으로 훈련된 이른바 <u>대규모 언어 모델(LLM, Large Language Models)</u>이며, § 5.3과 § 7.1에서 자세히 다룬다."
+  },
+  {
+    "id": "p56-b1",
+    "page": 56,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "56",
+    "target": ""
+  },
+  {
+    "id": "p57-b0",
+    "page": 57,
+    "bbox": [
+      8.24,
+      14.2,
+      202.85,
+      28.54
+    ],
+    "font_size": 14.35,
+    "is_bold": true,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "3.8 Large-Scale Parallel Training",
+    "target": "3.8 대규모 병렬 훈련"
+  },
+  {
+    "id": "p57-b1",
+    "page": 57,
+    "bbox": [
+      7.91,
+      39.89,
+      218.46,
+      105.0
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "Training very large models requires amounts of memory and computation that exceed what a single GPU can provide. The work has then to be distributed across multiple devices, and several strategies have been developed to do so.",
+    "target": "초대형 모델을 훈련하려면 단일 GPU가 제공할 수 있는 수준을 넘어서는 메모리와 연산량이 필요하다. 따라서 작업을 여러 장치에 분산해야 하며, 이를 위한 여러 전략이 개발되었다."
+  },
+  {
+    "id": "p57-b2",
+    "page": 57,
+    "bbox": [
+      7.69,
+      117.03,
+      220.3,
+      263.43
+    ],
+    "font_size": 10.88,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "The simplest strategy is Dis Dis tributed Data Data Par Par alalalalalalalal alalallelism (DDP): the model is replicated entirely on each GPU, and every replica processes a different portion of the batch batch of samples. During the backward pass, each GPU communicates the gradient it has computed to all the others so that the replicas are all updated identically and remain in sync. Data parallelism scales the effective batch size linearly with the number of devices, but requires that the full model fit in the memory of every device.",
+    "target": "가장 단순한 전략은 <u>분산 데이터 병렬화(DDP, Distributed Data Parallelism)</u>이다. 모델 전체를 각 GPU에 복제하고, 각 복제본이 샘플 <u>배치</u>의 서로 다른 부분을 처리한다. 역전파 중 각 GPU는 자신이 계산한 기울기를 다른 모든 GPU와 통신하여 모든 복제본이 동일하게 갱신되고 동기화를 유지하도록 한다. 데이터 병렬화는 유효 배치 크기를 장치 수에 비례해 선형적으로 늘려 주지만, 전체 모델이 모든 장치의 메모리에 들어가야 한다는 제약이 있다."
+  },
+  {
+    "id": "p57-b3",
+    "page": 57,
+    "bbox": [
+      7.72,
+      275.46,
+      220.29,
+      394.76
+    ],
+    "font_size": 10.8,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "When the model becomes too large to fit on a sin-",
+    "target": "모델이 너무 커져 단일 GPU에 들어가지 못할 때, <u>완전 샤딩 데이터 병렬화(FSDP, Fully Sharded Data Parallelism)</u>는 학습 가능한 파라미터를 여러 장치에 분산함으로써 데이터 병렬화의 확장성과 메모리 절약을 결합한다 [Zhao et al., 2023]. 각 장치는 <u>샤드(shards)</u>라 불리는 파라미터·기울기·옵티마이저 상태의 조각만 저장한다. 연산에 파라미터 텐서가 필요해지면 모든 샤드를 일시적으로"
+  },
+  {
+    "id": "p57-b4",
+    "page": 57,
+    "bbox": [
+      8.24,
+      289.01,
+      220.29,
+      394.76
+    ],
+    "font_size": 10.91,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "gle GPU, Fully Fully Sharded Sharded Data Data Par Par alalalalalalalal alalallelism (FSDP) combines the scalability of data parallelism with memory savings by distributing the trainable parameters across devices [Zhao et al., 2023]. Each device stores only fragments of the parameters, gradients, and optimizer states which are called shards shards . When a computation requires a parameter tensor, all the shards are temporarily",
+    "target": ""
+  },
+  {
+    "id": "p57-b5",
+    "page": 57,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "57",
+    "target": ""
+  },
+  {
+    "id": "p58-b0",
+    "page": 58,
+    "bbox": [
+      8.24,
+      16.18,
+      218.46,
+      81.29
+    ],
+    "font_size": 10.95,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "gathered, used, and then released. This makes the maximum model size increase linearly with the number of devices, but comes at the cost of greater inter-GPU communication that may be overlapped with computation.",
+    "target": "모아 사용한 뒤 해제한다. 이를 통해 최대 모델 크기가 장치 수에 비례해 선형적으로 증가하지만, GPU 간 통신량이 늘어나며 이는 연산과 중첩해 숨길 수 있다."
+  },
+  {
+    "id": "p58-b1",
+    "page": 58,
+    "bbox": [
+      7.84,
+      93.32,
+      220.29,
+      144.87
+    ],
+    "font_size": 10.96,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "An alternative to FSDP is pipeline par alalalalalalalal alalallelism , which consists of dispatching entire lay ers across different GPUs, trading the communication of parameters for that of activations.",
+    "target": "FSDP의 대안은 <u>파이프라인 병렬화(pipeline parallelism)</u>로, 전체 <u>계층</u>을 서로 다른 GPU에 배치해 파라미터 통신을 활성화 통신으로 맞바꾸는 방식이다."
+  },
+  {
+    "id": "p58-b2",
+    "page": 58,
+    "bbox": [
+      7.69,
+      156.91,
+      220.3,
+      249.11
+    ],
+    "font_size": 10.89,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": true,
+    "source": "For very large models, when individual layers cannot fit entirely on a single device, ten ten sor par par alalalalalalalal alalallelism takes advantage of the properties of the matrix product to decompose it into block products whose intermediate results can be combined through simple operations into the full matrix product.",
+    "target": "개별 계층조차 단일 장치에 다 들어가지 않는 초대형 모델에서는 <u>텐서 병렬화(tensor parallelism)</u>가 행렬 곱의 성질을 이용해 행렬 곱을 블록 곱으로 분해하고, 그 중간 결과를 간단한 연산으로 합쳐 전체 행렬 곱을 얻는다."
+  },
+  {
+    "id": "p58-b3",
+    "page": 58,
+    "bbox": [
+      109.18,
+      411.06,
+      117.51,
+      420.03
+    ],
+    "font_size": 8.97,
+    "is_bold": false,
+    "has_inline_math": false,
+    "allow_replace": false,
+    "source": "58",
+    "target": ""
+  }
+]
